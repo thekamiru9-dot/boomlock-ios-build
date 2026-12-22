@@ -1,0 +1,123 @@
+name: Build Unsigned iOS IPA
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: Build Unsigned IPA (Free / Sideload)
+    runs-on: macos-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check Xcode version
+        run: |
+          uname -m
+          xcodebuild -version
+          ls -la /Applications | grep Xcode || true
+
+      - name: Reassemble libiPhone-lib.a
+        run: |
+          cat Libraries/libiPhone-lib.a.part* > Libraries/libiPhone-lib.a
+          ls -lh Libraries/libiPhone-lib.a
+
+      - name: Fix script line endings and executable permissions
+        run: |
+          for f in process_symbols.sh process_symbols_il2cpp.sh validate-tbd.sh; do
+            if [ -f "$f" ]; then
+              tr -d '\r' < "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+              chmod +x "$f"
+            fi
+          done
+          chmod +x usymtool usymtoolarm64 2>/dev/null || true
+          find Il2CppOutputProject/IL2CPP/build -type f \( -name "il2cpp" -o -name "il2cpp-compile" -o -name "bee_backend" -o -name "*.dylib" -o -name "createdump" \) -exec chmod +x {} + 2>/dev/null || true
+
+      - name: Patch Windows paths for macOS Xcode build
+        run: |
+          python3 - <<'PY'
+          import os, re, plistlib
+
+          # 1. Windows'tan gelen usymtool.exe yolunu macOS ikilisiyle değiştir (yoksa kaldır)
+          pbx = "Unity-iPhone.xcodeproj/project.pbxproj"
+          with open(pbx, "r", encoding="utf-8") as f:
+              text = f.read()
+
+          patched = re.sub(
+              r'--usymtool-path=\\"[^"]*usymtool\.exe\\"\s*',
+              '',
+              text
+          )
+          # Ayrıca kaçışsız varyant ihtimaline karşı
+          patched = re.sub(
+              r'--usymtool-path="[^"]*usymtool\.exe"\s*',
+              '',
+              patched
+          )
+          if patched != text:
+              with open(pbx, "w", encoding="utf-8") as f:
+                  f.write(patched)
+              print("Patched Windows usymtool.exe path out of project.pbxproj")
+          else:
+              print("No Windows usymtool.exe path matched")
+
+          # 2. Info.plist içinde 120Hz ProMotion ve encryption ayarını doğrula
+          plist_path = "Info.plist"
+          with open(plist_path, "rb") as f:
+              data = plistlib.load(f)
+          data["CADisableMinimumFrameDurationOnPhone"] = True
+          data["ITSAppUsesNonExemptEncryption"] = False
+          with open(plist_path, "wb") as f:
+              plistlib.dump(data, f)
+          print("Verified Info.plist keys")
+          PY
+
+      - name: Build unsigned iOS .app with xcodebuild
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project Unity-iPhone.xcodeproj \
+            -scheme Unity-iPhone \
+            -destination "generic/platform=iOS" \
+            -configuration Release \
+            -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            DEVELOPMENT_TEAM="" \
+            build | tee xcodebuild.log
+
+      - name: Package .app into BoomLock-unsigned.ipa
+        run: |
+          APP_PATH=$(find DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" -type d | head -n 1)
+          if [ -z "$APP_PATH" ]; then
+            echo "ERROR: Built .app not found!"
+            ls -la DerivedData/Build/Products/Release-iphoneos || true
+            exit 1
+          fi
+          echo "Found app: $APP_PATH"
+          rm -rf Payload BoomLock-unsigned.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -ry BoomLock-unsigned.ipa Payload
+          ls -lh BoomLock-unsigned.ipa
+
+      - name: Upload BoomLock-unsigned.ipa artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BoomLock-unsigned-ipa
+          path: BoomLock-unsigned.ipa
+          retention-days: 30
+
+      - name: Upload xcodebuild log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xcodebuild-log
+          path: xcodebuild.log
+          retention-days: 7

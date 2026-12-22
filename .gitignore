@@ -1,0 +1,11 @@
+# GitHub'in 100 MB tek dosya sınırı nedeniyle parçalanıp workflow'da birleştirilir
+Libraries/libiPhone-lib.a
+
+# Geçici derleme çıktıları
+DerivedData/
+Payload/
+*.ipa
+*.xcarchive
+Il2CppTempDirArtifacts/
+boomlock mobile_BurstDebugInformation_DoNotShip/
+.DS_Store
