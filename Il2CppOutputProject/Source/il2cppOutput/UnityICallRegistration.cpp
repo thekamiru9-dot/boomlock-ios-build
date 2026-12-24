@@ -94,6 +94,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemSet();
 		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MemSet();
 
+		//System.Void Unity.Collections.LowLevel.Unsafe.UnsafeUtility::ReleaseGCObject(System.UInt64)
+		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_ReleaseGCObject();
+		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_ReleaseGCObject();
+
 		//System.Void* Unity.Collections.LowLevel.Unsafe.UnsafeUtility::Malloc(System.Int64,System.Int32,Unity.Collections.Allocator,System.IntPtr)
 		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_Malloc();
 		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_Malloc();
@@ -101,6 +105,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void* Unity.Collections.LowLevel.Unsafe.UnsafeUtility::MallocTracked(System.Int64,System.Int32,Unity.Collections.Allocator,System.Int32,System.IntPtr)
 		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MallocTracked();
 		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_MallocTracked();
+
+		//System.Void* Unity.Collections.LowLevel.Unsafe.UnsafeUtility::PinSystemArrayAndGetAddress(System.Object,System.UInt64&)
+		void Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_PinSystemArrayAndGetAddress();
+		Register_Unity_Collections_LowLevel_Unsafe_UnsafeUtility_PinSystemArrayAndGetAddress();
 
 	//End Registrations for type : Unity.Collections.LowLevel.Unsafe.UnsafeUtility
 
@@ -390,6 +398,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_Unity_Jobs_JobHandle_ScheduleBatchedJobsAndComplete();
 		Register_Unity_Jobs_JobHandle_ScheduleBatchedJobsAndComplete();
 
+		//System.Void Unity.Jobs.JobHandle::ScheduleBatchedJobsAndCompleteAll(System.Void*,System.Int32)
+		void Register_Unity_Jobs_JobHandle_ScheduleBatchedJobsAndCompleteAll();
+		Register_Unity_Jobs_JobHandle_ScheduleBatchedJobsAndCompleteAll();
+
 	//End Registrations for type : Unity.Jobs.JobHandle
 
 	//Start Registrations for type : Unity.Jobs.LowLevel.Unsafe.JobsUtility
@@ -606,6 +618,14 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AnimationCurve_set_preWrapMode_Injected();
 		Register_UnityEngine_AnimationCurve_set_preWrapMode_Injected();
 
+		//UnityEngine.WrapMode UnityEngine.AnimationCurve::get_postWrapMode_Injected(System.IntPtr)
+		void Register_UnityEngine_AnimationCurve_get_postWrapMode_Injected();
+		Register_UnityEngine_AnimationCurve_get_postWrapMode_Injected();
+
+		//UnityEngine.WrapMode UnityEngine.AnimationCurve::get_preWrapMode_Injected(System.IntPtr)
+		void Register_UnityEngine_AnimationCurve_get_preWrapMode_Injected();
+		Register_UnityEngine_AnimationCurve_get_preWrapMode_Injected();
+
 	//End Registrations for type : UnityEngine.AnimationCurve
 
 	//Start Registrations for type : UnityEngine.Animations.AnimationLayerMixerPlayable
@@ -688,6 +708,14 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.AssetBundle
 
+	//Start Registrations for type : UnityEngine.Audio.AudioMixer
+
+		//System.Boolean UnityEngine.Audio.AudioMixer::SetFloat_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&,System.Single)
+		void Register_UnityEngine_Audio_AudioMixer_SetFloat_Injected();
+		Register_UnityEngine_Audio_AudioMixer_SetFloat_Injected();
+
+	//End Registrations for type : UnityEngine.Audio.AudioMixer
+
 	//Start Registrations for type : UnityEngine.Audio.ScriptableProcessorBindings
 
 		//System.Boolean UnityEngine.Audio.ScriptableProcessorBindings::CheckProcessorExistsInternal_Injected(Unity.Audio.Handle&,System.Void*)
@@ -746,6 +774,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AudioSource_SetPitch_Injected();
 		Register_UnityEngine_AudioSource_SetPitch_Injected();
 
+		//System.Void UnityEngine.AudioSource::set_ignoreListenerPause_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_AudioSource_set_ignoreListenerPause_Injected();
+		Register_UnityEngine_AudioSource_set_ignoreListenerPause_Injected();
+
 		//System.Void UnityEngine.AudioSource::set_loop_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_AudioSource_set_loop_Injected();
 		Register_UnityEngine_AudioSource_set_loop_Injected();
@@ -758,6 +790,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_AudioSource_set_spatialBlend_Injected();
 		Register_UnityEngine_AudioSource_set_spatialBlend_Injected();
 
+		//System.Void UnityEngine.AudioSource::set_volume_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_AudioSource_set_volume_Injected();
+		Register_UnityEngine_AudioSource_set_volume_Injected();
+
 	//End Registrations for type : UnityEngine.AudioSource
 
 	//Start Registrations for type : UnityEngine.Awaitable
@@ -765,6 +801,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Int32 UnityEngine.Awaitable::IsNativeAwaitableCompleted(System.IntPtr)
 		void Register_UnityEngine_Awaitable_IsNativeAwaitableCompleted();
 		Register_UnityEngine_Awaitable_IsNativeAwaitableCompleted();
+
+		//System.Void UnityEngine.Awaitable::CancelNativeAwaitable(System.IntPtr)
+		void Register_UnityEngine_Awaitable_CancelNativeAwaitable();
+		Register_UnityEngine_Awaitable_CancelNativeAwaitable();
 
 		//System.Void UnityEngine.Awaitable::ReleaseNativeAwaitable(System.IntPtr)
 		void Register_UnityEngine_Awaitable_ReleaseNativeAwaitable();
@@ -990,6 +1030,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Camera_get_worldToCameraMatrix_Injected();
 		Register_UnityEngine_Camera_get_worldToCameraMatrix_Injected();
 
+		//System.Void UnityEngine.Camera::set_aspect_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Camera_set_aspect_Injected();
+		Register_UnityEngine_Camera_set_aspect_Injected();
+
 		//System.Void UnityEngine.Camera::set_backgroundColor_Injected(System.IntPtr,UnityEngine.Color&)
 		void Register_UnityEngine_Camera_set_backgroundColor_Injected();
 		Register_UnityEngine_Camera_set_backgroundColor_Injected();
@@ -1002,9 +1046,17 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Camera_set_depthTextureMode_Injected();
 		Register_UnityEngine_Camera_set_depthTextureMode_Injected();
 
+		//System.Void UnityEngine.Camera::set_farClipPlane_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Camera_set_farClipPlane_Injected();
+		Register_UnityEngine_Camera_set_farClipPlane_Injected();
+
 		//System.Void UnityEngine.Camera::set_fieldOfView_Injected(System.IntPtr,System.Single)
 		void Register_UnityEngine_Camera_set_fieldOfView_Injected();
 		Register_UnityEngine_Camera_set_fieldOfView_Injected();
+
+		//System.Void UnityEngine.Camera::set_nearClipPlane_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Camera_set_nearClipPlane_Injected();
+		Register_UnityEngine_Camera_set_nearClipPlane_Injected();
 
 		//System.Void UnityEngine.Camera::set_orthographicSize_Injected(System.IntPtr,System.Single)
 		void Register_UnityEngine_Camera_set_orthographicSize_Injected();
@@ -2616,14 +2668,6 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.GUIUtility
 
-	//Start Registrations for type : UnityEngine.Handheld
-
-		//System.Void UnityEngine.Handheld::Vibrate()
-		void Register_UnityEngine_Handheld_Vibrate();
-		Register_UnityEngine_Handheld_Vibrate();
-
-	//End Registrations for type : UnityEngine.Handheld
-
 	//Start Registrations for type : UnityEngine.Hash128
 
 		//System.Void UnityEngine.Hash128::ComputeFromPtr(System.IntPtr,System.Int32,System.Int32,System.Int32,UnityEngine.Hash128&)
@@ -4042,9 +4086,17 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_PlayerPrefs_TrySetInt_Injected();
 		Register_UnityEngine_PlayerPrefs_TrySetInt_Injected();
 
+		//System.Boolean UnityEngine.PlayerPrefs::TrySetSetString_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_TrySetSetString_Injected();
+		Register_UnityEngine_PlayerPrefs_TrySetSetString_Injected();
+
 		//System.Int32 UnityEngine.PlayerPrefs::GetInt_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
 		void Register_UnityEngine_PlayerPrefs_GetInt_Injected();
 		Register_UnityEngine_PlayerPrefs_GetInt_Injected();
+
+		//System.Void UnityEngine.PlayerPrefs::GetString_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_GetString_Injected();
+		Register_UnityEngine_PlayerPrefs_GetString_Injected();
 
 		//System.Void UnityEngine.PlayerPrefs::Save()
 		void Register_UnityEngine_PlayerPrefs_Save();
@@ -4154,6 +4206,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Quaternion_Internal_Inverse_Injected();
 		Register_UnityEngine_Quaternion_Internal_Inverse_Injected();
 
+		//System.Void UnityEngine.Quaternion::Internal_LerpUnclamped_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Quaternion_Internal_LerpUnclamped_Injected();
+		Register_UnityEngine_Quaternion_Internal_LerpUnclamped_Injected();
+
 		//System.Void UnityEngine.Quaternion::Internal_Lerp_Injected(UnityEngine.Quaternion&,UnityEngine.Quaternion&,System.Single,UnityEngine.Quaternion&)
 		void Register_UnityEngine_Quaternion_Internal_Lerp_Injected();
 		Register_UnityEngine_Quaternion_Internal_Lerp_Injected();
@@ -4241,6 +4297,22 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.RectOffset::Remove_Injected(System.IntPtr,UnityEngine.Rect&,UnityEngine.Rect&)
 		void Register_UnityEngine_RectOffset_Remove_Injected();
 		Register_UnityEngine_RectOffset_Remove_Injected();
+
+		//System.Void UnityEngine.RectOffset::set_bottom_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_RectOffset_set_bottom_Injected();
+		Register_UnityEngine_RectOffset_set_bottom_Injected();
+
+		//System.Void UnityEngine.RectOffset::set_left_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_RectOffset_set_left_Injected();
+		Register_UnityEngine_RectOffset_set_left_Injected();
+
+		//System.Void UnityEngine.RectOffset::set_right_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_RectOffset_set_right_Injected();
+		Register_UnityEngine_RectOffset_set_right_Injected();
+
+		//System.Void UnityEngine.RectOffset::set_top_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_RectOffset_set_top_Injected();
+		Register_UnityEngine_RectOffset_set_top_Injected();
 
 	//End Registrations for type : UnityEngine.RectOffset
 
@@ -5828,11 +5900,55 @@ void RegisterAllStrippedInternalCalls()
 
 	//End Registrations for type : UnityEngine.ResourcesAPIInternal
 
+	//Start Registrations for type : UnityEngine.Rigidbody
+
+		//System.Void UnityEngine.Rigidbody::MovePosition_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_MovePosition_Injected();
+		Register_UnityEngine_Rigidbody_MovePosition_Injected();
+
+		//System.Void UnityEngine.Rigidbody::MoveRotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_MoveRotation_Injected();
+		Register_UnityEngine_Rigidbody_MoveRotation_Injected();
+
+		//System.Void UnityEngine.Rigidbody::get_position_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_get_position_Injected();
+		Register_UnityEngine_Rigidbody_get_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_position_Injected(System.IntPtr,UnityEngine.Vector3&)
+		void Register_UnityEngine_Rigidbody_set_position_Injected();
+		Register_UnityEngine_Rigidbody_set_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody::set_rotation_Injected(System.IntPtr,UnityEngine.Quaternion&)
+		void Register_UnityEngine_Rigidbody_set_rotation_Injected();
+		Register_UnityEngine_Rigidbody_set_rotation_Injected();
+
+	//End Registrations for type : UnityEngine.Rigidbody
+
 	//Start Registrations for type : UnityEngine.Rigidbody2D
+
+		//System.Void UnityEngine.Rigidbody2D::MovePosition_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_MovePosition_Injected();
+		Register_UnityEngine_Rigidbody2D_MovePosition_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::MoveRotation_Angle_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody2D_MoveRotation_Angle_Injected();
+		Register_UnityEngine_Rigidbody2D_MoveRotation_Angle_Injected();
 
 		//System.Void UnityEngine.Rigidbody2D::get_localToWorldMatrix_Injected(System.IntPtr,UnityEngine.Matrix4x4&)
 		void Register_UnityEngine_Rigidbody2D_get_localToWorldMatrix_Injected();
 		Register_UnityEngine_Rigidbody2D_get_localToWorldMatrix_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::get_position_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_get_position_Injected();
+		Register_UnityEngine_Rigidbody2D_get_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_position_Injected(System.IntPtr,UnityEngine.Vector2&)
+		void Register_UnityEngine_Rigidbody2D_set_position_Injected();
+		Register_UnityEngine_Rigidbody2D_set_position_Injected();
+
+		//System.Void UnityEngine.Rigidbody2D::set_rotation_Injected(System.IntPtr,System.Single)
+		void Register_UnityEngine_Rigidbody2D_set_rotation_Injected();
+		Register_UnityEngine_Rigidbody2D_set_rotation_Injected();
 
 	//End Registrations for type : UnityEngine.Rigidbody2D
 
@@ -7182,6 +7298,14 @@ void RegisterAllStrippedInternalCalls()
 
 	//Start Registrations for type : UnityEngine.Time
 
+		//System.Double UnityEngine.Time::get_fixedTimeAsDouble()
+		void Register_UnityEngine_Time_get_fixedTimeAsDouble();
+		Register_UnityEngine_Time_get_fixedTimeAsDouble();
+
+		//System.Double UnityEngine.Time::get_fixedUnscaledTimeAsDouble()
+		void Register_UnityEngine_Time_get_fixedUnscaledTimeAsDouble();
+		Register_UnityEngine_Time_get_fixedUnscaledTimeAsDouble();
+
 		//System.Double UnityEngine.Time::get_realtimeSinceStartupAsDouble()
 		void Register_UnityEngine_Time_get_realtimeSinceStartupAsDouble();
 		Register_UnityEngine_Time_get_realtimeSinceStartupAsDouble();
@@ -7189,6 +7313,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Double UnityEngine.Time::get_timeAsDouble()
 		void Register_UnityEngine_Time_get_timeAsDouble();
 		Register_UnityEngine_Time_get_timeAsDouble();
+
+		//System.Double UnityEngine.Time::get_unscaledTimeAsDouble()
+		void Register_UnityEngine_Time_get_unscaledTimeAsDouble();
+		Register_UnityEngine_Time_get_unscaledTimeAsDouble();
 
 		//System.Int32 UnityEngine.Time::get_frameCount()
 		void Register_UnityEngine_Time_get_frameCount();
@@ -7310,6 +7438,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Transform_get_hasChanged_Injected();
 		Register_UnityEngine_Transform_get_hasChanged_Injected();
 
+		//System.Int32 UnityEngine.Transform::GetSiblingIndex_Injected(System.IntPtr)
+		void Register_UnityEngine_Transform_GetSiblingIndex_Injected();
+		Register_UnityEngine_Transform_GetSiblingIndex_Injected();
+
 		//System.Int32 UnityEngine.Transform::get_childCount_Injected(System.IntPtr)
 		void Register_UnityEngine_Transform_get_childCount_Injected();
 		Register_UnityEngine_Transform_get_childCount_Injected();
@@ -7338,6 +7470,10 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_Transform_SetAsFirstSibling_Injected();
 		Register_UnityEngine_Transform_SetAsFirstSibling_Injected();
 
+		//System.Void UnityEngine.Transform::SetAsLastSibling_Injected(System.IntPtr)
+		void Register_UnityEngine_Transform_SetAsLastSibling_Injected();
+		Register_UnityEngine_Transform_SetAsLastSibling_Injected();
+
 		//System.Void UnityEngine.Transform::SetLocalPositionAndRotation_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
 		void Register_UnityEngine_Transform_SetLocalPositionAndRotation_Injected();
 		Register_UnityEngine_Transform_SetLocalPositionAndRotation_Injected();
@@ -7349,6 +7485,10 @@ void RegisterAllStrippedInternalCalls()
 		//System.Void UnityEngine.Transform::SetPositionAndRotation_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Quaternion&)
 		void Register_UnityEngine_Transform_SetPositionAndRotation_Injected();
 		Register_UnityEngine_Transform_SetPositionAndRotation_Injected();
+
+		//System.Void UnityEngine.Transform::SetSiblingIndex_Injected(System.IntPtr,System.Int32)
+		void Register_UnityEngine_Transform_SetSiblingIndex_Injected();
+		Register_UnityEngine_Transform_SetSiblingIndex_Injected();
 
 		//System.Void UnityEngine.Transform::TransformDirection_Injected(System.IntPtr,UnityEngine.Vector3&,UnityEngine.Vector3&)
 		void Register_UnityEngine_Transform_TransformDirection_Injected();
