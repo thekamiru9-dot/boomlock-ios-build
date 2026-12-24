@@ -16,43 +16,36 @@ static void BoomLock_ApplyAudioSession(void)
 {
     @autoreleasepool
     {
-        @try
+        AVAudioSession *session = [AVAudioSession sharedInstance];
+        if (session == nil)
         {
-            AVAudioSession *session = [AVAudioSession sharedInstance];
-            if (session == nil)
+            return;
+        }
+
+        AVAudioSessionCategory desiredCategory = AVAudioSessionCategoryPlayback;
+        AVAudioSessionCategoryOptions desiredOptions = AVAudioSessionCategoryOptionMixWithOthers;
+
+        NSError *error = nil;
+        BOOL categoryMatches = [session.category isEqualToString:desiredCategory];
+        BOOL optionsMatch = (session.categoryOptions == desiredOptions);
+
+        // Gereksiz oturum yeniden başlatmalarını önlemek için yalnızca kategori veya seçenek farklıysa güncelle.
+        if (!categoryMatches || !optionsMatch)
+        {
+            BOOL categoryOk = [session setCategory:desiredCategory
+                                       withOptions:desiredOptions
+                                             error:&error];
+            if (!categoryOk)
             {
-                return;
-            }
-
-            AVAudioSessionCategory desiredCategory = AVAudioSessionCategoryPlayback;
-            AVAudioSessionCategoryOptions desiredOptions = AVAudioSessionCategoryOptionMixWithOthers;
-
-            NSError *error = nil;
-            BOOL categoryMatches = [session.category isEqualToString:desiredCategory];
-            BOOL optionsMatch = (session.categoryOptions == desiredOptions);
-
-            // Gereksiz oturum yeniden başlatmalarını önlemek için yalnızca kategori veya seçenek farklıysa güncelle.
-            if (!categoryMatches || !optionsMatch)
-            {
-                BOOL categoryOk = [session setCategory:desiredCategory
-                                           withOptions:desiredOptions
-                                                 error:&error];
-                if (!categoryOk)
-                {
-                    NSLog(@"[BoomLockAudioSession] setCategory hatası: %@", error);
-                    error = nil;
-                }
-            }
-
-            BOOL activeOk = [session setActive:YES error:&error];
-            if (!activeOk)
-            {
-                NSLog(@"[BoomLockAudioSession] setActive hatası: %@", error);
+                NSLog(@"[BoomLockAudioSession] setCategory hatası: %@", error);
+                error = nil;
             }
         }
-        @catch (NSException *exception)
+
+        BOOL activeOk = [session setActive:YES error:&error];
+        if (!activeOk)
         {
-            NSLog(@"[BoomLockAudioSession] Beklenmeyen ses oturumu hatası: %@", exception);
+            NSLog(@"[BoomLockAudioSession] setActive hatası: %@", error);
         }
     }
 }
