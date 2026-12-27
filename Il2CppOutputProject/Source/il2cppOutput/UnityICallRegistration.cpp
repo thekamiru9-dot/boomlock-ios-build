@@ -1234,9 +1234,17 @@ void RegisterAllStrippedInternalCalls()
 		void Register_UnityEngine_CanvasGroup_set_alpha_Injected();
 		Register_UnityEngine_CanvasGroup_set_alpha_Injected();
 
+		//System.Void UnityEngine.CanvasGroup::set_blocksRaycasts_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CanvasGroup_set_blocksRaycasts_Injected();
+		Register_UnityEngine_CanvasGroup_set_blocksRaycasts_Injected();
+
 		//System.Void UnityEngine.CanvasGroup::set_ignoreParentGroups_Injected(System.IntPtr,System.Boolean)
 		void Register_UnityEngine_CanvasGroup_set_ignoreParentGroups_Injected();
 		Register_UnityEngine_CanvasGroup_set_ignoreParentGroups_Injected();
+
+		//System.Void UnityEngine.CanvasGroup::set_interactable_Injected(System.IntPtr,System.Boolean)
+		void Register_UnityEngine_CanvasGroup_set_interactable_Injected();
+		Register_UnityEngine_CanvasGroup_set_interactable_Injected();
 
 	//End Registrations for type : UnityEngine.CanvasGroup
 
@@ -4081,6 +4089,10 @@ void RegisterAllStrippedInternalCalls()
 	//End Registrations for type : UnityEngine.PlayerConnectionInternal
 
 	//Start Registrations for type : UnityEngine.PlayerPrefs
+
+		//System.Boolean UnityEngine.PlayerPrefs::HasKey_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)
+		void Register_UnityEngine_PlayerPrefs_HasKey_Injected();
+		Register_UnityEngine_PlayerPrefs_HasKey_Injected();
 
 		//System.Boolean UnityEngine.PlayerPrefs::TrySetInt_Injected(UnityEngine.Bindings.ManagedSpanWrapper&,System.Int32)
 		void Register_UnityEngine_PlayerPrefs_TrySetInt_Injected();

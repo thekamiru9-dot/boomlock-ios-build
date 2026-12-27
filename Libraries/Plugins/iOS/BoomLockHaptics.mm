@@ -21,7 +21,7 @@ static inline void BoomLock_RunOnMainThread(dispatch_block_t block) {
     }
 }
 
-static void BoomLock_EnsureGenerators(void) {
+static void BoomLock_EnsureCoreGenerators(void) {
     if (@available(iOS 10.0, *)) {
         if (sSelectionGenerator == nil) {
             sSelectionGenerator = [[UISelectionFeedbackGenerator alloc] init];
@@ -32,25 +32,29 @@ static void BoomLock_EnsureGenerators(void) {
         if (sMediumImpactGenerator == nil) {
             sMediumImpactGenerator = [[UIImpactFeedbackGenerator alloc] initWithStyle:UIImpactFeedbackStyleMedium];
         }
-        if (sHeavyImpactGenerator == nil) {
-            sHeavyImpactGenerator = [[UIImpactFeedbackGenerator alloc] initWithStyle:UIImpactFeedbackStyleHeavy];
+        if (sNotificationGenerator == nil) {
+            sNotificationGenerator = [[UINotificationFeedbackGenerator alloc] init];
         }
-        if (sSoftImpactGenerator == nil) {
+    }
+}
+
+static void BoomLock_EnsureImpactGenerator(int style) {
+    if (@available(iOS 10.0, *)) {
+        BoomLock_EnsureCoreGenerators();
+        if (style == 2 && sHeavyImpactGenerator == nil) {
+            sHeavyImpactGenerator = [[UIImpactFeedbackGenerator alloc] initWithStyle:UIImpactFeedbackStyleHeavy];
+        } else if (style == 3 && sSoftImpactGenerator == nil) {
             if (@available(iOS 13.0, *)) {
                 sSoftImpactGenerator = [[UIImpactFeedbackGenerator alloc] initWithStyle:UIImpactFeedbackStyleSoft];
             } else {
                 sSoftImpactGenerator = sLightImpactGenerator;
             }
-        }
-        if (sRigidImpactGenerator == nil) {
+        } else if (style == 4 && sRigidImpactGenerator == nil) {
             if (@available(iOS 13.0, *)) {
                 sRigidImpactGenerator = [[UIImpactFeedbackGenerator alloc] initWithStyle:UIImpactFeedbackStyleRigid];
             } else {
                 sRigidImpactGenerator = sMediumImpactGenerator;
             }
-        }
-        if (sNotificationGenerator == nil) {
-            sNotificationGenerator = [[UINotificationFeedbackGenerator alloc] init];
         }
     }
 }
@@ -58,17 +62,11 @@ static void BoomLock_EnsureGenerators(void) {
 extern "C" void BoomLock_HapticsPrepare(void) {
     if (@available(iOS 10.0, *)) {
         BoomLock_RunOnMainThread(^{
-            BoomLock_EnsureGenerators();
+            // Taptic Engine gücünü korumak için yalnızca aktif olarak kullanılan çekirdek motorları hazırla.
+            BoomLock_EnsureCoreGenerators();
             [sSelectionGenerator prepare];
             [sLightImpactGenerator prepare];
             [sMediumImpactGenerator prepare];
-            [sHeavyImpactGenerator prepare];
-            if (sSoftImpactGenerator != sLightImpactGenerator) {
-                [sSoftImpactGenerator prepare];
-            }
-            if (sRigidImpactGenerator != sMediumImpactGenerator) {
-                [sRigidImpactGenerator prepare];
-            }
             [sNotificationGenerator prepare];
         });
     }
@@ -77,7 +75,7 @@ extern "C" void BoomLock_HapticsPrepare(void) {
 extern "C" void BoomLock_HapticsSelection(void) {
     if (@available(iOS 10.0, *)) {
         BoomLock_RunOnMainThread(^{
-            BoomLock_EnsureGenerators();
+            BoomLock_EnsureCoreGenerators();
             [sSelectionGenerator selectionChanged];
             [sSelectionGenerator prepare];
         });
@@ -87,7 +85,7 @@ extern "C" void BoomLock_HapticsSelection(void) {
 extern "C" void BoomLock_HapticsImpact(int style) {
     if (@available(iOS 10.0, *)) {
         BoomLock_RunOnMainThread(^{
-            BoomLock_EnsureGenerators();
+            BoomLock_EnsureImpactGenerator(style);
             UIImpactFeedbackGenerator *generator = nil;
             switch (style) {
                 case 0:
@@ -118,7 +116,7 @@ extern "C" void BoomLock_HapticsImpact(int style) {
 extern "C" void BoomLock_HapticsNotification(int type) {
     if (@available(iOS 10.0, *)) {
         BoomLock_RunOnMainThread(^{
-            BoomLock_EnsureGenerators();
+            BoomLock_EnsureCoreGenerators();
             UINotificationFeedbackType feedbackType;
             switch (type) {
                 case 0:

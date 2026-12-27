@@ -351,6 +351,7 @@ IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D
 IL2CPP_EXTERN_C RuntimeClass* AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* BiomePaletteU5BU5D_tAB4328E9BF88629D83753BD39B4DF73CD2A74790_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var;
 IL2CPP_EXTERN_C RuntimeClass* Comparison_1_tB7D0BE8AEE7B5E137427A69D38BAA20B4CEB9962_il2cpp_TypeInfo_var;
@@ -3448,11 +3449,13 @@ struct GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6  : public MonoBehav
 	bool ___isNewRecordThisRun;
 	int32_t ___lastLevelStarsEarned;
 	int32_t ___lastLevelScoreEarned;
+	int32_t ___lastLevelCoinsEarned;
 	int32_t ___lastScoreGained;
 	float ___comboTimer;
 	float ___remainingTime;
 	float ___levelTransitionTimer;
 	Action_1_tBC45EDD43ECFD2DAA1154D4CDF17F425BBFF80EB* ___OnGameStateChanged;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnOutOfLives;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___OnPauseStateChanged;
 	Action_2_tD7438462601D3939500ED67463331FE00CFFBDB8* ___OnScoreChanged;
 	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___OnComboChanged;
@@ -5662,6 +5665,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridManager_ApplyBiomeSpriteOverrides_m74950CD6CB0BB777479AF81DFD5AF04FBAE95730 (GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_emptyOverride, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___1_targetOverride, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___2_bridgeOverride, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___3_dataOverride, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GridManager_SetPortalSpriteOverride_m8CDF4B15ECBC08EE26A2456EEDD634E48203EDC5 (GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_portalOverride, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BlockBlastButtonLabelStyle_IsPuffyButtonSprite_m1473D11E9113CC887F0FEEAE955F5091E8D0918A (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_sprite, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Sprite_get_border_m024C8361A808BF597EC6E1849AADDA9C756B459F (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, const RuntimeMethod* method) ;
@@ -6807,7 +6811,7 @@ IL2CPP_EXTERN_C void DEFAULT_CALL BoomLock_EnsureAudioSession();
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56314
+// Method Definition Index: 56333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner_Awake_mA1CF9B064CE9C938B5E7A6139A93786AB9D9E765 (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6843,7 +6847,7 @@ IL_0019:
 		return;
 	}
 }
-// Method Definition Index: 56315
+// Method Definition Index: 56334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner_Start_mDB2445027520B669C537F7FD7A2651970634EAE0 (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, const RuntimeMethod* method) 
 {
 	{
@@ -6853,7 +6857,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner_Start_mDB2445027520B669C537
 		return;
 	}
 }
-// Method Definition Index: 56316
+// Method Definition Index: 56335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner_SpawnWave_m8AC8F814046A02ABFF2F5815D3B4740D49EA3A88 (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7076,7 +7080,7 @@ IL_00ff:
 		return;
 	}
 }
-// Method Definition Index: 56317
+// Method Definition Index: 56336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner_ClearActiveBlocks_m1CEED41DC5DDD8B71235AA8905A3AEFE460C26BE (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7162,7 +7166,7 @@ IL_003b:
 		return;
 	}
 }
-// Method Definition Index: 56318
+// Method Definition Index: 56337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* BlockSpawner_CreateBlockInstance_m81C593CEC6053FBBCA952D5406E06EDFFEFD18AA (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_spawnPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7229,7 +7233,7 @@ IL_0026:
 		return L_14;
 	}
 }
-// Method Definition Index: 56319
+// Method Definition Index: 56338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E* BlockSpawner_GetRandomValidShape_m09DBD5D6C2260CD32D27D3396D6866D97A3D0E77 (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7327,7 +7331,7 @@ IL_0049:
 		return (BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E*)NULL;
 	}
 }
-// Method Definition Index: 56320
+// Method Definition Index: 56339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner_HandleBlockPlaced_mD7B79ACEB8ACB1101D1931A2EDDAA377F4D3B8F2 (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* ___0_placedBlock, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7389,7 +7393,7 @@ IL_003b:
 		return;
 	}
 }
-// Method Definition Index: 56321
+// Method Definition Index: 56340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner__ctor_mCC5AB264D0DB7FF256FAA78F4979DAE608C6B7F4 (BlockSpawner_t958E3FE0BD39AEC8B77FB9387CBD48464E9EA683* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7417,7 +7421,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BlockSpawner__ctor_mCC5AB264D0DB7FF256FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56322
+// Method Definition Index: 56341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_add_OnBlockPlaced_m4B5B4D7D7BDFE9BF42749460F002B38ABD39DC40 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, Action_1_t60EA610CA7B048874CC7648A6808EB5126B7ADB3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7460,7 +7464,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56323
+// Method Definition Index: 56342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_remove_OnBlockPlaced_m10236AB45302A22D118056A6217D1E9F3AF5AB5E (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, Action_1_t60EA610CA7B048874CC7648A6808EB5126B7ADB3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7503,7 +7507,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56324
+// Method Definition Index: 56343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E* DraggableBlock_get_ShapeData_mF267309500C0EB449AB3D2BA7BA754A40C14B88D (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	{
@@ -7512,7 +7516,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BlockShapeData_tEC4394006ED0CA29A8CF153DD7482
 		return L_0;
 	}
 }
-// Method Definition Index: 56325
+// Method Definition Index: 56344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_Awake_m9AC3660F6081E5345E168B6D6FA4AC4280C0F1CB (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7544,7 +7548,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_Awake_m9AC3660F6081E5345E
 		return;
 	}
 }
-// Method Definition Index: 56326
+// Method Definition Index: 56345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_Initialize_mEC9365978B83526929432AE789F4433E08355DD2 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E* ___0_data, GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* ___1_manager, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_slotPosition, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___3_fallbackTilePrefab, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7655,7 +7659,7 @@ IL_006b:
 		return;
 	}
 }
-// Method Definition Index: 56327
+// Method Definition Index: 56346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_OnBeginDrag_m7B2D31C640280F57EB4EB131D2F1BC6DA4969A40 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7780,7 +7784,7 @@ IL_0069:
 		return;
 	}
 }
-// Method Definition Index: 56328
+// Method Definition Index: 56347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_OnDrag_m26D612CB5256634C22711E694AB3A36FE11824D0 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
 	{
@@ -7817,7 +7821,7 @@ IL_0011:
 		return;
 	}
 }
-// Method Definition Index: 56329
+// Method Definition Index: 56348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_OnEndDrag_mBFFBFB6CF21BC1AB362AE460E9FEC5DFC58A6D91 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7927,7 +7931,7 @@ IL_0056:
 		return;
 	}
 }
-// Method Definition Index: 56330
+// Method Definition Index: 56349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DraggableBlock_TryPlaceOnGrid_mCA842C064FD53E16818BA14A43373E41EB77CD3D (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8170,7 +8174,7 @@ IL_0103:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56331
+// Method Definition Index: 56350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_BuildBlockVisuals_m7663DC93B195974CD95494438A719ED2955B2C95 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8641,7 +8645,7 @@ IL_02ab:
 		return;
 	}
 }
-// Method Definition Index: 56332
+// Method Definition Index: 56351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_ClearExistingVisuals_mCF42105F56955193554C8B2051560F05929D3CA8 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8695,7 +8699,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 56333
+// Method Definition Index: 56352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_UpdateDragPosition_mCFF508AED390078A0C9375A03A2397929A7773B6 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPosition, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -8722,7 +8726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_UpdateDragPosition_mCFF50
 		return;
 	}
 }
-// Method Definition Index: 56334
+// Method Definition Index: 56353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 DraggableBlock_ScreenToWorldPosition_m8CD7201AF7836A445F97EC3316B8D0B204247194 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8816,7 +8820,7 @@ IL_0033:
 		return L_23;
 	}
 }
-// Method Definition Index: 56335
+// Method Definition Index: 56354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_ReturnToSlot_m448986D0D5F22F55E65DDCD54E47440BDE8B5BCC (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8864,7 +8868,7 @@ IL_0046:
 		return;
 	}
 }
-// Method Definition Index: 56336
+// Method Definition Index: 56355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DraggableBlock_ReturnToSlotRoutine_m581647ECC31AA4AA209CDFC2E7B1026CE8CAF6F7 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8883,7 +8887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DraggableBlock_ReturnToSlotRou
 		return L_1;
 	}
 }
-// Method Definition Index: 56337
+// Method Definition Index: 56356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock_SetSortingOrder_m043531A6D14A74471B49D68DDA418D61F35C1578 (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, int32_t ___0_sortingOrder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8964,7 +8968,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 56338
+// Method Definition Index: 56357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock__ctor_m3F3673AC03FF5DF8D2C0A2BC4BB05E172BEF241F (DraggableBlock_tF2307FB0D39919A7A9635CC2DE3EC0E4969F6344* __this, const RuntimeMethod* method) 
 {
 	{
@@ -8994,7 +8998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DraggableBlock__ctor_m3F3673AC03FF5DF8D2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56339
+// Method Definition Index: 56358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReturnToSlotRoutineU3Ed__35__ctor_m5F2ED9970819DE3317CAE51A1B8DEAAF9956360E (U3CReturnToSlotRoutineU3Ed__35_tFA39AC1FE630B356CE30141E5BBB645735988518* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	{
@@ -9004,14 +9008,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReturnToSlotRoutineU3Ed__35__ctor_m5F
 		return;
 	}
 }
-// Method Definition Index: 56340
+// Method Definition Index: 56359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReturnToSlotRoutineU3Ed__35_System_IDisposable_Dispose_m7182BBA9DB56261C0744FCE7F3F1AEA8E7F30F8C (U3CReturnToSlotRoutineU3Ed__35_tFA39AC1FE630B356CE30141E5BBB645735988518* __this, const RuntimeMethod* method) 
 {
 	{
 		return;
 	}
 }
-// Method Definition Index: 56341
+// Method Definition Index: 56360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CReturnToSlotRoutineU3Ed__35_MoveNext_mC91219FB6F3E34542FD22B2E2DB5493A684AD11C (U3CReturnToSlotRoutineU3Ed__35_tFA39AC1FE630B356CE30141E5BBB645735988518* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -9179,7 +9183,7 @@ IL_00f5:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56342
+// Method Definition Index: 56361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReturnToSlotRoutineU3Ed__35_System_Collections_Generic_IEnumeratorU3CSystem_ObjectU3E_get_Current_m4945C48A06980933951734EBF02D384E4A9900D6 (U3CReturnToSlotRoutineU3Ed__35_tFA39AC1FE630B356CE30141E5BBB645735988518* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9187,7 +9191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReturnToSlotRoutineU3Ed__35
 		return L_0;
 	}
 }
-// Method Definition Index: 56343
+// Method Definition Index: 56362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReturnToSlotRoutineU3Ed__35_System_Collections_IEnumerator_Reset_m54AEFAB449391A2691A435E5AE16BF279F1E7089 (U3CReturnToSlotRoutineU3Ed__35_tFA39AC1FE630B356CE30141E5BBB645735988518* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9196,7 +9200,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CReturnToSlotRoutineU3Ed__35_System_Co
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CReturnToSlotRoutineU3Ed__35_System_Collections_IEnumerator_Reset_m54AEFAB449391A2691A435E5AE16BF279F1E7089_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 56344
+// Method Definition Index: 56363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReturnToSlotRoutineU3Ed__35_System_Collections_IEnumerator_get_Current_mCBB8FE5F8516ACA1135F8EF6F0B39B10A16D19FF (U3CReturnToSlotRoutineU3Ed__35_tFA39AC1FE630B356CE30141E5BBB645735988518* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9212,7 +9216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CReturnToSlotRoutineU3Ed__35
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56345
+// Method Definition Index: 56364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_BoomLock_EnsureAudioSession_mEBCC6D613CF9642272DE1410DCE7058F2852EB48 (const RuntimeMethod* method) 
 {
 	typedef void (DEFAULT_CALL *PInvokeFunc) ();
@@ -9220,7 +9224,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_BoomLock_EnsureAudi
 	reinterpret_cast<PInvokeFunc>(BoomLock_EnsureAudioSession)();
 
 }
-// Method Definition Index: 56346
+// Method Definition Index: 56365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* AudioFeedbackManager_get_Instance_m2EF5ED0E9642B5BBE0A4677DF577F94A0ECE91FB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9235,7 +9239,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5
 		return L_0;
 	}
 }
-// Method Definition Index: 56347
+// Method Definition Index: 56366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_Instance_mCE50CCCBB4244331BD8575C6D397995719504261 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9252,7 +9256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_Instance_mCE50C
 		return;
 	}
 }
-// Method Definition Index: 56348
+// Method Definition Index: 56367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsSoundEnabled_mDE9F3718FA1B71387C3FA4C55819C0BB08FFD011 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9261,7 +9265,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsSoundEnabled_
 		return L_0;
 	}
 }
-// Method Definition Index: 56349
+// Method Definition Index: 56368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsSoundEnabled_m780C6B59F7A22626EFC25ED304B3D9DDA570A6CC (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -9271,7 +9275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsSoundEnabled_
 		return;
 	}
 }
-// Method Definition Index: 56350
+// Method Definition Index: 56369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsHapticsEnabled_m9C6E52D4B937AB36F7AB6B01F6016FCC4A0EBA2E (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9280,7 +9284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsHapticsEnable
 		return L_0;
 	}
 }
-// Method Definition Index: 56351
+// Method Definition Index: 56370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsHapticsEnabled_m0C819E1964A93DC32DF8D281E7D6F40C547F9A73 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -9290,7 +9294,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsHapticsEnable
 		return;
 	}
 }
-// Method Definition Index: 56352
+// Method Definition Index: 56371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_Awake_mC0854C801DCE6CB26A46CBA4605B4026632B4253 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9354,7 +9358,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 56353
+// Method Definition Index: 56372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_OnApplicationFocus_m462F393999435FCF9C2401C526D393B35D2C4F1C (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_hasFocus, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9387,7 +9391,7 @@ IL_0004:
 		return;
 	}
 }
-// Method Definition Index: 56354
+// Method Definition Index: 56373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_OnDestroy_m040FA6CAB3DBABF862299A82BB58A494C26D4B7F (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9446,7 +9450,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 56355
+// Method Definition Index: 56374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_SetSoundEnabled_m1BE3423D12B34A01E643E3FBC13A39AE8F5270E4 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_enabled, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9511,7 +9515,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 56356
+// Method Definition Index: 56375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_SetHapticsEnabled_mCF1F9EBFD62262DB151245A81A1BB86CD5425784 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_enabled, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9558,7 +9562,7 @@ IL_0013:
 		return;
 	}
 }
-// Method Definition Index: 56357
+// Method Definition Index: 56376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ToggleSound_m7317AC8643231E47AC1451231F7624FD3A05778D (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9570,7 +9574,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ToggleSound_m7317AC
 		return;
 	}
 }
-// Method Definition Index: 56358
+// Method Definition Index: 56377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ToggleHaptics_m9F3654F5C4F1DF814ADD5994C4B83A39AD9930A2 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9582,7 +9586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ToggleHaptics_m9F36
 		return;
 	}
 }
-// Method Definition Index: 56359
+// Method Definition Index: 56378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayTap_mD37F376B6E27C6CA85DB8EB61CD75672D09BBAA2 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9594,7 +9598,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayTap_mD37F376B6E
 		return;
 	}
 }
-// Method Definition Index: 56360
+// Method Definition Index: 56379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayBridgeMove_mF440223120DB98795A66EB9F09CFF4B89E030180 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9606,7 +9610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayBridgeMove_mF44
 		return;
 	}
 }
-// Method Definition Index: 56361
+// Method Definition Index: 56380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayDataDestroy_m7FB5E39C913E10A7935087FE6DADBB4F8E57338D (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, int32_t ___0_combo, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9704,7 +9708,7 @@ IL_003a:
 		return;
 	}
 }
-// Method Definition Index: 56362
+// Method Definition Index: 56381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayHazardHit_m70E8FA4041B380FD1F8085369AFB62D85C77A9CC (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9738,7 +9742,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56363
+// Method Definition Index: 56382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayTimeBonus_m87434715997A7F0611A41EBABBDD9C2F7A801C9B (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9772,7 +9776,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56364
+// Method Definition Index: 56383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayLevelComplete_m5545DBD54EF99B02EC7BD50FDC5FB9B8DBE21770 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9806,7 +9810,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56365
+// Method Definition Index: 56384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayGameOver_m3F5AFA4BE55051E7FB01FEA4B29A0160844DF6B9 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -9818,7 +9822,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayGameOver_m3F5AF
 		return;
 	}
 }
-// Method Definition Index: 56366
+// Method Definition Index: 56385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayCrack_m6AACD33FB8B5C8E6AD5056E2A178F062144A1787 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9852,7 +9856,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56367
+// Method Definition Index: 56386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayPortal_mFBA6329689FA3E0244EDD6586E1F2F79ED376074 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9886,7 +9890,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56368
+// Method Definition Index: 56387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_TriggerHaptic_m85BE12F52992976754F65AFAF2978F7B5F08A717 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9918,7 +9922,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 56369
+// Method Definition Index: 56388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_EnsurePlatformAudioSession_m33AF08279BE8AFD39FEB7E7A6A53BB17B582FCC5 (const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -9965,7 +9969,7 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 56370
+// Method Definition Index: 56389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_LoadPreferences_mD26BBAEECB7CC4129CDC26DEAF773D0F415F6301 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10056,7 +10060,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 56371
+// Method Definition Index: 56390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_EnsureAudioSources_m1EFC902B792763AFBF95A2EA36B148107192C411 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10114,7 +10118,7 @@ IL_002b:
 		return;
 	}
 }
-// Method Definition Index: 56372
+// Method Definition Index: 56391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ConfigureAudioSource_m1D5A021379DEF9E7B268EAFF89053192B9276637 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_source, const RuntimeMethod* method) 
 {
 	{
@@ -10142,7 +10146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ConfigureAudioSourc
 		return;
 	}
 }
-// Method Definition Index: 56373
+// Method Definition Index: 56392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_PlayClip_m0A242CC6775A7BF7B6740F6410BEF6C070262660 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_source, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_volumeScale, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10207,7 +10211,7 @@ IL_0023:
 		return;
 	}
 }
-// Method Definition Index: 56374
+// Method Definition Index: 56393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_GenerateClips_mCA506FD6E1DF23D37A5F502BC941ACC7228F5D0D (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -10260,7 +10264,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_GenerateClips_mCA50
 		return;
 	}
 }
-// Method Definition Index: 56375
+// Method Definition Index: 56394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_DestroyGeneratedClip_m18D847EBD63025EACDF76AD64464554FC8B5ADD6 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20** ___0_clip, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10299,7 +10303,7 @@ IL_0014:
 		return;
 	}
 }
-// Method Definition Index: 56376
+// Method Definition Index: 56395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateTapClip_m410C290A434D8C7575C511F099B987E55FDE8355 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10402,7 +10406,7 @@ IL_00b9:
 		return L_27;
 	}
 }
-// Method Definition Index: 56377
+// Method Definition Index: 56396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateBridgeMoveClip_m24B4E4601D8F7E74A8756565C98D2B89315BC950 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10509,7 +10513,7 @@ IL_00c3:
 		return L_28;
 	}
 }
-// Method Definition Index: 56378
+// Method Definition Index: 56397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateDestroyClip_m23F13C29FE3AF0C59E50AEB54F2F2B1D90E3CDAC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10634,7 +10638,7 @@ IL_00ec:
 		return L_34;
 	}
 }
-// Method Definition Index: 56379
+// Method Definition Index: 56398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateHazardClip_mB5C92BFF8B8A2662E2B46F5E5A2FB99CDD33016F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10743,7 +10747,7 @@ IL_00c8:
 		return L_28;
 	}
 }
-// Method Definition Index: 56380
+// Method Definition Index: 56399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateTimeBonusClip_m82DED3D72DCF7FA34D865F2873E6FA224DF197AF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10921,7 +10925,7 @@ IL_0143:
 		return L_54;
 	}
 }
-// Method Definition Index: 56381
+// Method Definition Index: 56400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateLevelCompleteClip_mC10F9750163AD3FF33B6A19E9DDB63DD1572BC91 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11092,7 +11096,7 @@ IL_0120:
 		return L_50;
 	}
 }
-// Method Definition Index: 56382
+// Method Definition Index: 56401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateGameOverClip_mAE98577460D16255AAF073B286C1BEBF3020D853 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11262,7 +11266,7 @@ IL_011d:
 		return L_49;
 	}
 }
-// Method Definition Index: 56383
+// Method Definition Index: 56402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreateCrackClip_mE1388FE138776EBCA060FAAE045EB4D8CB63FD33 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11495,7 +11499,7 @@ IL_0215:
 		return L_69;
 	}
 }
-// Method Definition Index: 56384
+// Method Definition Index: 56403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_CreatePortalClip_mB7E3C68AE40FC0AE88FC2B24E084B69EB73E373A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11700,7 +11704,7 @@ IL_01f0:
 		return L_65;
 	}
 }
-// Method Definition Index: 56385
+// Method Definition Index: 56404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager_ClampSamples_m67F45F30D159833D1C411D02C2364C80311FBD2B (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_samples, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -11745,7 +11749,7 @@ IL_001d:
 		return;
 	}
 }
-// Method Definition Index: 56386
+// Method Definition Index: 56405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioFeedbackManager_BuildClip_m45FB069577AE8892386060EF54EE357CA5B44B72 (String_t* ___0_clipName, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___1_samples, const RuntimeMethod* method) 
 {
 	{
@@ -11765,7 +11769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D
 		return L_3;
 	}
 }
-// Method Definition Index: 56387
+// Method Definition Index: 56406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager__ctor_m6B92EFE90EDFD7A633A0ADF0CF56E0E2CB5AD692 (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11787,7 +11791,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioFeedbackManager__ctor_m6B92EFE90EDF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56388
+// Method Definition Index: 56407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_Awake_mD06644D72F8E25D57D6EF4CE843FAE0A01836349 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11797,7 +11801,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_Awake_mD06644D72F8E
 		return;
 	}
 }
-// Method Definition Index: 56389
+// Method Definition Index: 56408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_OnEnable_mA1256CCFC0BA48C6F6E896CD1AFBE2E4D218CEEA (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11811,7 +11815,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_OnEnable_mA1256CCFC
 		return;
 	}
 }
-// Method Definition Index: 56390
+// Method Definition Index: 56409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_OnDisable_m45216B5040297588BDDDC7646DA372DAFAD4CBD7 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11823,7 +11827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_OnDisable_m45216B50
 		return;
 	}
 }
-// Method Definition Index: 56391
+// Method Definition Index: 56410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_OnDestroy_mB9EE01234D4FC3489CECE030473384E8FD2ED230 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11835,7 +11839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_OnDestroy_mB9EE0123
 		return;
 	}
 }
-// Method Definition Index: 56392
+// Method Definition Index: 56411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_Initialize_mFE07C7CE00DBAA6C8EAAE08C843FB73CABD09096 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11954,7 +11958,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 56393
+// Method Definition Index: 56412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ApplyBiomeForLevel_m858602537267BCFAADCA3AFBE628A67D34F9F0D6 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_level, bool ___1_immediate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12029,7 +12033,7 @@ IL_0040:
 		return;
 	}
 }
-// Method Definition Index: 56394
+// Method Definition Index: 56413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BiomeThemeController_TryGetBiomeSprites_m548D19ADFE7A85D0F222D0A099DE3CDB684F68B5 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_biomeIndex, BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683* ___1_pack, const RuntimeMethod* method) 
 {
 	{
@@ -12100,7 +12104,7 @@ IL_002b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56395
+// Method Definition Index: 56414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BiomeThemeController_HasCustomEmptyCellSprite_m4C2DA630C078413F3D715BC6D242400F00B445C4 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_biomeIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12152,7 +12156,7 @@ IL_002f:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56396
+// Method Definition Index: 56415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ResetToDefaultTheme_mA4BD8FEB80C2A4985020BAE6EA76B95435608C98 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, bool ___0_immediate, const RuntimeMethod* method) 
 {
 	{
@@ -12171,7 +12175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ResetToDefaultTheme
 		return;
 	}
 }
-// Method Definition Index: 56397
+// Method Definition Index: 56416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_SubscribeEvents_m9CB850FB0052CFA88D0B9B6FB48CE4712C1B54CA (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12229,7 +12233,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 56398
+// Method Definition Index: 56417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_UnsubscribeEvents_mA1039A0427787B1B71A84C83C5C5E1A48815BE0A (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12287,7 +12291,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 56399
+// Method Definition Index: 56418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_HandleLevelChanged_m83DA7E7519E0A6AA86C6ABDEB8080218A07AD22A (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_newLevel, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12340,7 +12344,7 @@ IL_0029:
 		return;
 	}
 }
-// Method Definition Index: 56400
+// Method Definition Index: 56419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_HandleGameStateChanged_mF523B4F7591439ADC27173F2FE3F0BE90136D5CC (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_newState, const RuntimeMethod* method) 
 {
 	{
@@ -12351,7 +12355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_HandleGameStateChan
 		return;
 	}
 }
-// Method Definition Index: 56401
+// Method Definition Index: 56420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_SyncWithCurrentGameState_mB695AB980665D56BCE12D398C6575FA9AF4DEB2B (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, bool ___0_immediate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12392,7 +12396,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 56402
+// Method Definition Index: 56421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_SyncState_m44F0A14A4C1EC2251249A63B2A7675D0F8632E13 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_state, bool ___1_immediate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12459,7 +12463,7 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 56403
+// Method Definition Index: 56422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BiomeThemeController_ShouldUseLevelBiome_m70CBB5447CE7C51121B60419D87490614EFAD7E5 (int32_t ___0_state, const RuntimeMethod* method) 
 {
 	{
@@ -12497,7 +12501,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56404
+// Method Definition Index: 56423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BiomePalette_t1D0FD4B6E5AE78428C62E60B49F47225A9EF1FF0 BiomeThemeController_GetPaletteByBiomeIndex_m9F354F7ED2477DFB71A72A9F5FCAB7FBE8DB19E2 (int32_t ___0_biomeIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12548,7 +12552,7 @@ IL_001a:
 		return L_9;
 	}
 }
-// Method Definition Index: 56405
+// Method Definition Index: 56424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_TransitionToColors_mA9D818950CBFF1B53BB4F4390FCDF3B66335D452 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_targetBackdrop, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_targetCellTint, bool ___2_immediate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12780,7 +12784,7 @@ IL_012a:
 		return;
 	}
 }
-// Method Definition Index: 56406
+// Method Definition Index: 56425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_CacheHudButtonsOnce_mC574151AF804A222FF70DA55206AE0DA37931DC6 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13004,12 +13008,13 @@ IL_0105:
 		return;
 	}
 }
-// Method Definition Index: 56407
+// Method Definition Index: 56426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ApplyBiomeSprites_mC12825844FB90DF21A8A7B26C07475ABEE23F930 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, int32_t ___0_biomeIndex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -13019,24 +13024,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ApplyBiomeSprites_m
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* V_3 = NULL;
-	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* G_B12_0 = NULL;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* G_B13_0 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B16_0 = NULL;
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B15_0 = NULL;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B14_0 = NULL;
-	int32_t G_B16_0 = 0;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B16_1 = NULL;
+	int32_t G_B17_0 = 0;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B17_1 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B19_0 = NULL;
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B18_0 = NULL;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B17_0 = NULL;
-	float G_B19_0 = 0.0f;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B19_1 = NULL;
-	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* G_B24_0 = NULL;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B27_0 = NULL;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B26_0 = NULL;
-	int32_t G_B28_0 = 0;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B28_1 = NULL;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B30_0 = NULL;
+	float G_B20_0 = 0.0f;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B20_1 = NULL;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* G_B26_0 = NULL;
 	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B29_0 = NULL;
-	float G_B31_0 = 0.0f;
-	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B31_1 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B28_0 = NULL;
+	int32_t G_B30_0 = 0;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B30_1 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B32_0 = NULL;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B31_0 = NULL;
+	float G_B33_0 = 0.0f;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* G_B33_1 = NULL;
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:375>
 		BiomeSpritePackU5BU5D_tDF7AADA284C9A753F5CF94F397A6B32A9AEF2AFA* L_0 = __this->___biomeSpritePacks;
@@ -13140,249 +13145,276 @@ IL_0077:
 		L_24 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_23, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_24)
 		{
-			goto IL_0100;
+			goto IL_0115;
+		}
+	}
+	{
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_25 = __this->___quickRestartButtonImage;
+		NullCheck(L_25);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_26;
+		L_26 = Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline(L_25, NULL);
+		il2cpp_codegen_runtime_class_init_inline(BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var);
+		bool L_27;
+		L_27 = BlockBlastButtonLabelStyle_IsPuffyButtonSprite_m1473D11E9113CC887F0FEEAE955F5091E8D0918A(L_26, NULL);
+		if (L_27)
+		{
+			goto IL_0115;
 		}
 	}
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:400>
-		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_25 = V_0;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_26 = L_25.___btnBlue;
+		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_28 = V_0;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_29 = L_28.___btnBlue;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_27;
-		L_27 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_26, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_27)
+		bool L_30;
+		L_30 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_29, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_30)
 		{
-			goto IL_009b;
+			goto IL_00b0;
 		}
 	}
 	{
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_28 = __this->___defaultBlueSprite;
-		G_B12_0 = L_28;
-		goto IL_00a1;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_31 = __this->___defaultBlueSprite;
+		G_B13_0 = L_31;
+		goto IL_00b6;
 	}
 
-IL_009b:
+IL_00b0:
 	{
-		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_29 = V_0;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_30 = L_29.___btnBlue;
-		G_B12_0 = L_30;
+		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_32 = V_0;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_33 = L_32.___btnBlue;
+		G_B13_0 = L_33;
 	}
 
-IL_00a1:
+IL_00b6:
 	{
-		V_1 = G_B12_0;
+		V_1 = G_B13_0;
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:401>
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_31 = V_1;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_34 = V_1;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_32;
-		L_32 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_31, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_32)
+		bool L_35;
+		L_35 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_34, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_35)
 		{
-			goto IL_0100;
+			goto IL_0115;
 		}
 	}
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:403>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_33 = __this->___quickRestartButtonImage;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_34 = V_1;
-		NullCheck(L_33);
-		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_33, L_34, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:404>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_35 = __this->___quickRestartButtonImage;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_36 = V_1;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_36 = __this->___quickRestartButtonImage;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_37 = V_1;
 		NullCheck(L_36);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_37;
-		L_37 = Sprite_get_border_m024C8361A808BF597EC6E1849AADDA9C756B459F(L_36, NULL);
-		V_2 = L_37;
-		float L_38;
-		L_38 = Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_inline((&V_2), NULL);
-		if ((((float)L_38) > ((float)(0.0f))))
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_36, L_37, NULL);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:404>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_38 = __this->___quickRestartButtonImage;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_39 = V_1;
+		NullCheck(L_39);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_40;
+		L_40 = Sprite_get_border_m024C8361A808BF597EC6E1849AADDA9C756B459F(L_39, NULL);
+		V_2 = L_40;
+		float L_41;
+		L_41 = Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_inline((&V_2), NULL);
+		if ((((float)L_41) > ((float)(0.0f))))
 		{
-			G_B15_0 = L_35;
-			goto IL_00d5;
+			G_B16_0 = L_38;
+			goto IL_00ea;
 		}
-		G_B14_0 = L_35;
+		G_B15_0 = L_38;
 	}
 	{
-		G_B16_0 = 0;
-		G_B16_1 = G_B14_0;
-		goto IL_00d6;
-	}
-
-IL_00d5:
-	{
-		G_B16_0 = 1;
-		G_B16_1 = G_B15_0;
+		G_B17_0 = 0;
+		G_B17_1 = G_B15_0;
+		goto IL_00eb;
 	}
 
-IL_00d6:
+IL_00ea:
 	{
-		NullCheck(G_B16_1);
-		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(G_B16_1, G_B16_0, NULL);
+		G_B17_0 = 1;
+		G_B17_1 = G_B16_0;
+	}
+
+IL_00eb:
+	{
+		NullCheck(G_B17_1);
+		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(G_B17_1, G_B17_0, NULL);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:406>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_39 = __this->___quickRestartButtonImage;
-		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_40 = V_0;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_41 = L_40.___btnBlue;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_42 = __this->___quickRestartButtonImage;
+		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_43 = V_0;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_44 = L_43.___btnBlue;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_42;
-		L_42 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_41, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_42)
+		bool L_45;
+		L_45 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_44, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_45)
 		{
-			G_B18_0 = L_39;
-			goto IL_00f6;
+			G_B19_0 = L_42;
+			goto IL_010b;
 		}
-		G_B17_0 = L_39;
+		G_B18_0 = L_42;
 	}
 	{
-		G_B19_0 = (1.0f);
-		G_B19_1 = G_B17_0;
-		goto IL_00fb;
+		G_B20_0 = (1.0f);
+		G_B20_1 = G_B18_0;
+		goto IL_0110;
 	}
 
-IL_00f6:
+IL_010b:
 	{
-		G_B19_0 = (2.4000001f);
-		G_B19_1 = G_B18_0;
+		G_B20_0 = (2.4000001f);
+		G_B20_1 = G_B19_0;
 	}
 
-IL_00fb:
+IL_0110:
 	{
-		NullCheck(G_B19_1);
-		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(G_B19_1, G_B19_0, NULL);
+		NullCheck(G_B20_1);
+		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(G_B20_1, G_B20_0, NULL);
 	}
 
-IL_0100:
+IL_0115:
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:410>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_43 = __this->___pauseButtonImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_46 = __this->___pauseButtonImage;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_44;
-		L_44 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_43, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_44)
+		bool L_47;
+		L_47 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_46, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_47)
 		{
-			goto IL_0189;
+			goto IL_01b3;
+		}
+	}
+	{
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_48 = __this->___pauseButtonImage;
+		NullCheck(L_48);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_49;
+		L_49 = Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline(L_48, NULL);
+		il2cpp_codegen_runtime_class_init_inline(BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var);
+		bool L_50;
+		L_50 = BlockBlastButtonLabelStyle_IsPuffyButtonSprite_m1473D11E9113CC887F0FEEAE955F5091E8D0918A(L_49, NULL);
+		if (L_50)
+		{
+			goto IL_01b3;
 		}
 	}
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:412>
-		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_45 = V_0;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_46 = L_45.___btnAmber;
+		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_51 = V_0;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_52 = L_51.___btnAmber;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_47;
-		L_47 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_46, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_47)
+		bool L_53;
+		L_53 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_52, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_53)
 		{
-			goto IL_0124;
+			goto IL_014e;
 		}
 	}
 	{
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_48 = __this->___defaultAmberSprite;
-		G_B24_0 = L_48;
-		goto IL_012a;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_54 = __this->___defaultAmberSprite;
+		G_B26_0 = L_54;
+		goto IL_0154;
 	}
 
-IL_0124:
+IL_014e:
 	{
-		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_49 = V_0;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_50 = L_49.___btnAmber;
-		G_B24_0 = L_50;
+		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_55 = V_0;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_56 = L_55.___btnAmber;
+		G_B26_0 = L_56;
 	}
 
-IL_012a:
+IL_0154:
 	{
-		V_3 = G_B24_0;
+		V_3 = G_B26_0;
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:413>
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_51 = V_3;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_57 = V_3;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_52;
-		L_52 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_51, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_52)
+		bool L_58;
+		L_58 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_57, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_58)
 		{
-			goto IL_0189;
+			goto IL_01b3;
 		}
 	}
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:415>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_53 = __this->___pauseButtonImage;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_54 = V_3;
-		NullCheck(L_53);
-		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_53, L_54, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:416>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_55 = __this->___pauseButtonImage;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_56 = V_3;
-		NullCheck(L_56);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_57;
-		L_57 = Sprite_get_border_m024C8361A808BF597EC6E1849AADDA9C756B459F(L_56, NULL);
-		V_2 = L_57;
-		float L_58;
-		L_58 = Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_inline((&V_2), NULL);
-		if ((((float)L_58) > ((float)(0.0f))))
-		{
-			G_B27_0 = L_55;
-			goto IL_015e;
-		}
-		G_B26_0 = L_55;
-	}
-	{
-		G_B28_0 = 0;
-		G_B28_1 = G_B26_0;
-		goto IL_015f;
-	}
-
-IL_015e:
-	{
-		G_B28_0 = 1;
-		G_B28_1 = G_B27_0;
-	}
-
-IL_015f:
-	{
-		NullCheck(G_B28_1);
-		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(G_B28_1, G_B28_0, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:418>
 		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_59 = __this->___pauseButtonImage;
-		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_60 = V_0;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_61 = L_60.___btnAmber;
-		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_62;
-		L_62 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_61, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (L_62)
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_60 = V_3;
+		NullCheck(L_59);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_59, L_60, NULL);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:416>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_61 = __this->___pauseButtonImage;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_62 = V_3;
+		NullCheck(L_62);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_63;
+		L_63 = Sprite_get_border_m024C8361A808BF597EC6E1849AADDA9C756B459F(L_62, NULL);
+		V_2 = L_63;
+		float L_64;
+		L_64 = Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_inline((&V_2), NULL);
+		if ((((float)L_64) > ((float)(0.0f))))
 		{
-			G_B30_0 = L_59;
-			goto IL_017f;
+			G_B29_0 = L_61;
+			goto IL_0188;
 		}
-		G_B29_0 = L_59;
+		G_B28_0 = L_61;
 	}
 	{
-		G_B31_0 = (1.0f);
-		G_B31_1 = G_B29_0;
-		goto IL_0184;
-	}
-
-IL_017f:
-	{
-		G_B31_0 = (2.4000001f);
-		G_B31_1 = G_B30_0;
+		G_B30_0 = 0;
+		G_B30_1 = G_B28_0;
+		goto IL_0189;
 	}
 
-IL_0184:
+IL_0188:
 	{
-		NullCheck(G_B31_1);
-		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(G_B31_1, G_B31_0, NULL);
+		G_B30_0 = 1;
+		G_B30_1 = G_B29_0;
 	}
 
 IL_0189:
+	{
+		NullCheck(G_B30_1);
+		Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(G_B30_1, G_B30_0, NULL);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:418>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_65 = __this->___pauseButtonImage;
+		BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683 L_66 = V_0;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_67 = L_66.___btnAmber;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_68;
+		L_68 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_67, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_68)
+		{
+			G_B32_0 = L_65;
+			goto IL_01a9;
+		}
+		G_B31_0 = L_65;
+	}
+	{
+		G_B33_0 = (1.0f);
+		G_B33_1 = G_B31_0;
+		goto IL_01ae;
+	}
+
+IL_01a9:
+	{
+		G_B33_0 = (2.4000001f);
+		G_B33_1 = G_B32_0;
+	}
+
+IL_01ae:
+	{
+		NullCheck(G_B33_1);
+		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(G_B33_1, G_B33_0, NULL);
+	}
+
+IL_01b3:
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:421>
 		return;
 	}
 }
-// Method Definition Index: 56408
+// Method Definition Index: 56427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_RestoreDefaultSprites_m57CCD8F2F19CA71E94AE8BD02EC2C8CA20720E33 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
 	if (!s_Il2CppMethodInitialized)
 	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var);
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
@@ -13441,7 +13473,7 @@ IL_0037:
 		L_7 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_7)
 		{
-			goto IL_0074;
+			goto IL_0086;
 		}
 	}
 	{
@@ -13451,62 +13483,88 @@ IL_0037:
 		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
 		if (!L_9)
 		{
-			goto IL_0074;
+			goto IL_0086;
+		}
+	}
+	{
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = __this->___quickRestartButtonImage;
+		NullCheck(L_10);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11;
+		L_11 = Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline(L_10, NULL);
+		il2cpp_codegen_runtime_class_init_inline(BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var);
+		bool L_12;
+		L_12 = BlockBlastButtonLabelStyle_IsPuffyButtonSprite_m1473D11E9113CC887F0FEEAE955F5091E8D0918A(L_11, NULL);
+		if (L_12)
+		{
+			goto IL_0086;
 		}
 	}
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:438>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_10 = __this->___quickRestartButtonImage;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_11 = __this->___defaultBlueSprite;
-		NullCheck(L_10);
-		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_10, L_11, NULL);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_13 = __this->___quickRestartButtonImage;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_14 = __this->___defaultBlueSprite;
+		NullCheck(L_13);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_13, L_14, NULL);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:439>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_12 = __this->___quickRestartButtonImage;
-		NullCheck(L_12);
-		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(L_12, (1.0f), NULL);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_15 = __this->___quickRestartButtonImage;
+		NullCheck(L_15);
+		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(L_15, (1.0f), NULL);
 	}
 
-IL_0074:
+IL_0086:
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:442>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_13 = __this->___pauseButtonImage;
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_16 = __this->___pauseButtonImage;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_14;
-		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_14)
+		bool L_17;
+		L_17 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_16, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_17)
 		{
-			goto IL_00b1;
+			goto IL_00d5;
 		}
 	}
 	{
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_15 = __this->___defaultAmberSprite;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_18 = __this->___defaultAmberSprite;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
-		bool L_16;
-		L_16 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_15, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
-		if (!L_16)
+		bool L_19;
+		L_19 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_18, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_19)
 		{
-			goto IL_00b1;
+			goto IL_00d5;
+		}
+	}
+	{
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_20 = __this->___pauseButtonImage;
+		NullCheck(L_20);
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_21;
+		L_21 = Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline(L_20, NULL);
+		il2cpp_codegen_runtime_class_init_inline(BlockBlastButtonLabelStyle_t5EFFED9B5CD2094412FF82953ACAAA01687D7306_il2cpp_TypeInfo_var);
+		bool L_22;
+		L_22 = BlockBlastButtonLabelStyle_IsPuffyButtonSprite_m1473D11E9113CC887F0FEEAE955F5091E8D0918A(L_21, NULL);
+		if (L_22)
+		{
+			goto IL_00d5;
 		}
 	}
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:444>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_17 = __this->___pauseButtonImage;
-		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_18 = __this->___defaultAmberSprite;
-		NullCheck(L_17);
-		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_17, L_18, NULL);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_23 = __this->___pauseButtonImage;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_24 = __this->___defaultAmberSprite;
+		NullCheck(L_23);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_23, L_24, NULL);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:445>
-		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_19 = __this->___pauseButtonImage;
-		NullCheck(L_19);
-		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(L_19, (1.0f), NULL);
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_25 = __this->___pauseButtonImage;
+		NullCheck(L_25);
+		Image_set_pixelsPerUnitMultiplier_m05DA43C7FD5B7B162FCB1ED6FCA850FD41AF7DC1(L_25, (1.0f), NULL);
 	}
 
-IL_00b1:
+IL_00d5:
 	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BiomeThemeController.cs:447>
 		return;
 	}
 }
-// Method Definition Index: 56409
+// Method Definition Index: 56428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_CancelActiveMotions_mCC2FB586183E9DF5BDDD588D33B64C7AB04BB200 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13548,7 +13606,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 56410
+// Method Definition Index: 56429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* BiomeThemeController_FindBackgroundCanvasImage_mE423E3CFF508B09A97DA76FC37E93ED7E5AA1D7F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13637,7 +13695,7 @@ IL_0037:
 		return (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E*)NULL;
 	}
 }
-// Method Definition Index: 56411
+// Method Definition Index: 56430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ApplyBackdropColor_mA490C1D10B58AD8DF8AAD92623B7A12C98E445BA (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___1_targetImage, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13671,7 +13729,7 @@ IL_0010:
 		return;
 	}
 }
-// Method Definition Index: 56412
+// Method Definition Index: 56431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController_ApplyCellTint_m851AEF27C423C286E764FDE1CA6B242D3C5165DF (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* ___1_controller, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13731,7 +13789,7 @@ IL_002b:
 		return;
 	}
 }
-// Method Definition Index: 56413
+// Method Definition Index: 56432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BiomeThemeController_ColorsApproximatelyEqual_m5151264E3226FDE50A656867C2002AB605E01019 (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -13789,7 +13847,7 @@ IL_0065:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56414
+// Method Definition Index: 56433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController__ctor_mC2681E47150D7DF0740CCA3A1C531158E2285DB7 (BiomeThemeController_t306764E574E1CBA63D4E778B5F5BF38CD2E16E00* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13807,7 +13865,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController__ctor_mC2681E47150D
 		return;
 	}
 }
-// Method Definition Index: 56415
+// Method Definition Index: 56434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomeThemeController__cctor_m0200A637591C951E811AE7F73A6872C414076EC1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14007,7 +14065,7 @@ IL2CPP_EXTERN_C void BiomeSpritePack_t747882FB4776D725061359E06BD340D64A11F683_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56416
+// Method Definition Index: 56435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BiomePalette__ctor_mD198421188CC87910753083BF152FB460A53F187 (BiomePalette_t1D0FD4B6E5AE78428C62E60B49F47225A9EF1FF0* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_backdropTint, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_cellTint, const RuntimeMethod* method) 
 {
 	{
@@ -14036,7 +14094,7 @@ IL2CPP_EXTERN_C  void BiomePalette__ctor_mD198421188CC87910753083BF152FB460A53F1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56417
+// Method Definition Index: 56436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* BoomLockJuiceFX_get_Instance_m096682EFC10AD236E4DE242A4D1C932F0A35A141 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14052,7 +14110,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C
 		return L_0;
 	}
 }
-// Method Definition Index: 56418
+// Method Definition Index: 56437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_set_Instance_m6DBB147D24BC7C0ED8EA45EEFE582C455C92E497 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14070,7 +14128,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_set_Instance_m6DBB147D24
 		return;
 	}
 }
-// Method Definition Index: 56419
+// Method Definition Index: 56438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_Awake_m05586AD7C9E0A3A2EDD676B6691179A8B557B809 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14126,7 +14184,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 56420
+// Method Definition Index: 56439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnDisable_m93E4E8F0F2A8CF642DF01C9B95AAFAC37CD82D07 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -14136,7 +14194,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnDisable_m93E4E8F0F2A8C
 		return;
 	}
 }
-// Method Definition Index: 56421
+// Method Definition Index: 56440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnDestroy_mB8FDB635F05A0DFD5D480625896194B12E95FF9E (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14239,7 +14297,7 @@ IL_0079:
 		return;
 	}
 }
-// Method Definition Index: 56422
+// Method Definition Index: 56441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_ConfigureAssets_mE40A3A25130F57985C678660B4DDD8AE02013935 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_newShardSprite, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___1_newRingSprite, TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___2_newPopupFont, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14326,7 +14384,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 56423
+// Method Definition Index: 56442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_PlayShardBurst_mC60F439B63FFCEAF57720E4C5D7FA9543DDEB1E6 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_tint, int32_t ___2_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14642,7 +14700,7 @@ IL_0244:
 		return;
 	}
 }
-// Method Definition Index: 56424
+// Method Definition Index: 56443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_PlayRingPulse_m4250ED7EB0D7D860F15C2A3FA2CDABDB63A019FB (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_tint, float ___2_maxScale, float ___3_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14820,7 +14878,7 @@ IL_0011:
 		return;
 	}
 }
-// Method Definition Index: 56425
+// Method Definition Index: 56444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_PlayCameraPunch_m629DD95B2094B85F6B2C5BA144DBA3AEC03D0606 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, float ___0_strength, float ___1_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15012,7 +15070,7 @@ IL_009f:
 		return;
 	}
 }
-// Method Definition Index: 56426
+// Method Definition Index: 56445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_PlayFloatingText_m2E222AF1E3493AF7353549162F6BC88FE885BEA0 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, String_t* ___1_text, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15254,7 +15312,7 @@ IL_0019:
 		return;
 	}
 }
-// Method Definition Index: 56427
+// Method Definition Index: 56446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_ShowHintRing_mD0FA6BCEAF11E8D7E0D4F88F2837FA7B0C0791F3 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, float ___1_cellSize, float ___2_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15418,7 +15476,7 @@ IL_0017:
 		return;
 	}
 }
-// Method Definition Index: 56428
+// Method Definition Index: 56447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_ClearEffects_mBBF802EDE4E73F8D330B17D910931C29A5B2E43F (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15565,7 +15623,7 @@ IL_0078:
 		return;
 	}
 }
-// Method Definition Index: 56429
+// Method Definition Index: 56448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_InitializePools_mF09CA7EBDDFD6C802B860DB295C7E21A37FA3D83 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16036,7 +16094,7 @@ IL_0318:
 		return;
 	}
 }
-// Method Definition Index: 56430
+// Method Definition Index: 56449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_CreateFallbackSprite_m674E266F926AC0FD0FDC3223EB39CF39E08CD8AA (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16101,7 +16159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_CreateFallbackSprite_m67
 		return;
 	}
 }
-// Method Definition Index: 56431
+// Method Definition Index: 56450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_ApplyConfiguredAssets_m7E0FC26437B029D269E931E40D1257C6F842BA7C (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16504,7 +16562,7 @@ IL_01a2:
 		return;
 	}
 }
-// Method Definition Index: 56432
+// Method Definition Index: 56451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* BoomLockJuiceFX_CreatePopupMaterial_m1EB7AE3FA681B71AEAB9076B7CA524B52D0046E1 (TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* ___0_font, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16720,7 +16778,7 @@ IL_0142:
 		return L_50;
 	}
 }
-// Method Definition Index: 56433
+// Method Definition Index: 56452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BoomLockJuiceFX_ComputeNormalizedScale_mF982D4878040A2602478C02368794AD484883758 (Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_sprite, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16787,7 +16845,7 @@ IL_0049:
 		return ((float)((1.0f)/L_12));
 	}
 }
-// Method Definition Index: 56434
+// Method Definition Index: 56453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_UpdateShard_mA0B0870F295B17EAC78A23F067C5C8406C39723F (float ___0_elapsed, ShardSlot_t8A1D6CCBF5A04A17DF7AC909DBDB9D68F6B67F62* ___1_slot, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -16922,7 +16980,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 56435
+// Method Definition Index: 56454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_SetTmpColor_m19605E0C61287BEAA57DA2D49132BD043E135F6D (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_color, TextMeshPro_t4560AB28A3EAF503895A781A9C625273D833270E* ___1_textMesh, const RuntimeMethod* method) 
 {
 	{
@@ -16935,7 +16993,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_SetTmpColor_m19605E0C612
 		return;
 	}
 }
-// Method Definition Index: 56436
+// Method Definition Index: 56455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_SetTransformPosition_m3ED104C5484D521073E6D10741D8174BC2620274 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_targetTransform, const RuntimeMethod* method) 
 {
 	{
@@ -16948,7 +17006,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_SetTransformPosition_m3E
 		return;
 	}
 }
-// Method Definition Index: 56437
+// Method Definition Index: 56456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_CancelHandle_m476FCD024E251BAF985149C9FEA7FACFCE6E0528 (MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375* ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16986,7 +17044,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 56438
+// Method Definition Index: 56457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_DeactivateShard_m156D26B375C7F4468A468DCF77D2ABF4EF6F69D3 (ShardSlot_t8A1D6CCBF5A04A17DF7AC909DBDB9D68F6B67F62* ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17056,7 +17114,7 @@ IL_0036:
 		return;
 	}
 }
-// Method Definition Index: 56439
+// Method Definition Index: 56458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_DeactivateRing_mE6949B12AD4A9833F0A719A7513D47BA72079DC6 (RingSlot_t063AD63ADD9683062DC676E2FBC62E67E976835E* ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17131,7 +17189,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 56440
+// Method Definition Index: 56459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_DeactivatePopup_m0D606C0690642F668BB5F938CB94C0D2C691AE2A (PopupSlot_tFA27D3AF8ADE1172B5E9091FBF8199081581A022* ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17211,7 +17269,7 @@ IL_004c:
 		return;
 	}
 }
-// Method Definition Index: 56441
+// Method Definition Index: 56460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnShardComplete_m7B0BD51EC5CEE99DEC91C316330F0F2DE709E3E0 (ShardSlot_t8A1D6CCBF5A04A17DF7AC909DBDB9D68F6B67F62* ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17281,7 +17339,7 @@ IL_0036:
 		return;
 	}
 }
-// Method Definition Index: 56442
+// Method Definition Index: 56461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnRingComplete_m3DEBA6739AFFBF6A7F57F078E6D9819533B64134 (RingSlot_t063AD63ADD9683062DC676E2FBC62E67E976835E* ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17358,7 +17416,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 56443
+// Method Definition Index: 56462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnPopupComplete_mDDB94DBFC04DC78BFFD5A2F589DB608B7E056DD4 (PopupSlot_tFA27D3AF8ADE1172B5E9091FBF8199081581A022* ___0_slot, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17440,7 +17498,7 @@ IL_004c:
 		return;
 	}
 }
-// Method Definition Index: 56444
+// Method Definition Index: 56463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnHintTimerComplete_m4AC05B0B6D9D15F5BBD96C1C41AE356DC0A5E7E9 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17496,7 +17554,7 @@ IL_0048:
 		return;
 	}
 }
-// Method Definition Index: 56445
+// Method Definition Index: 56464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_HideHintRing_m863C7E9C861249515A084621BA38932C56D07837 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17550,7 +17608,7 @@ IL_0048:
 		return;
 	}
 }
-// Method Definition Index: 56446
+// Method Definition Index: 56465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_OnCameraPunchComplete_m40759E8254888C0CB14DEDEA0687636EA3350774 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17597,7 +17655,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56447
+// Method Definition Index: 56466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX_RestoreCameraIfNeeded_mB410A8310B238DDB4DCE7F7AF20054802D8E1651 (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17651,7 +17709,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 56448
+// Method Definition Index: 56467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX__ctor_m57CB6B4A1B1E2F862B771FFF217931F35DE14FAE (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17663,7 +17721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX__ctor_m57CB6B4A1B1E2F862
 		return;
 	}
 }
-// Method Definition Index: 56449
+// Method Definition Index: 56468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX__cctor_mE350B094F9F0B63EEB04CDE837D2B561E277F9FB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17705,7 +17763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoomLockJuiceFX__cctor_mE350B094F9F0B63E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56450
+// Method Definition Index: 56469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShardSlot__ctor_m5B19E595574935DC92C9D95D72FD17941E73679C (ShardSlot_t8A1D6CCBF5A04A17DF7AC909DBDB9D68F6B67F62* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17721,7 +17779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShardSlot__ctor_m5B19E595574935DC92C9D95
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56451
+// Method Definition Index: 56470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RingSlot__ctor_m4FE6046556BF8E8F7450C3856AEAB15CC09DDA0A (RingSlot_t063AD63ADD9683062DC676E2FBC62E67E976835E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17737,7 +17795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RingSlot__ctor_m4FE6046556BF8E8F7450C385
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56452
+// Method Definition Index: 56471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupSlot__ctor_m392CB6E3EC5180F2D553A5385A9BA2C6B75B963B (PopupSlot_tFA27D3AF8ADE1172B5E9091FBF8199081581A022* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17753,7 +17811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PopupSlot__ctor_m392CB6E3EC5180F2D553A53
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56453
+// Method Definition Index: 56472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_0__ctor_mA3E538545855387293369F8FF4C3D72EA0A1308E (U3CU3Ec__DisplayClass62_0_t96054BBAC2953C7F72FA197B880D4654AE9D5565* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17761,7 +17819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_0__ctor_mA3E5385
 		return;
 	}
 }
-// Method Definition Index: 56454
+// Method Definition Index: 56473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_0_U3CInitializePoolsU3Eb__0_m358E5A85ECC7A4A693AB62ED0DFF488472D775C1 (U3CU3Ec__DisplayClass62_0_t96054BBAC2953C7F72FA197B880D4654AE9D5565* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17786,7 +17844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_0_U3CInitializeP
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56455
+// Method Definition Index: 56474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_1__ctor_m1F173CDFE424F95DF2E45093F9A7024974E8E38E (U3CU3Ec__DisplayClass62_1_t833C6958B7AB552B56CF8F9DA2B64D171CE8B91C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17794,7 +17852,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_1__ctor_m1F173CD
 		return;
 	}
 }
-// Method Definition Index: 56456
+// Method Definition Index: 56475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_1_U3CInitializePoolsU3Eb__1_mA9D2669CD69BDBB14E9A4C5471541DBD48A20AB9 (U3CU3Ec__DisplayClass62_1_t833C6958B7AB552B56CF8F9DA2B64D171CE8B91C* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17819,7 +17877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_1_U3CInitializeP
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56457
+// Method Definition Index: 56476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_2__ctor_mF58A03856DD189D6A434FA2E3E89E844414784B7 (U3CU3Ec__DisplayClass62_2_t7AAD73CF7D71B49093ECE92106792CB47A52E029* __this, const RuntimeMethod* method) 
 {
 	{
@@ -17827,7 +17885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_2__ctor_mF58A038
 		return;
 	}
 }
-// Method Definition Index: 56458
+// Method Definition Index: 56477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_2_U3CInitializePoolsU3Eb__2_m47C6A63F6B7871755E18E42E4C3D90F07C688263 (U3CU3Ec__DisplayClass62_2_t7AAD73CF7D71B49093ECE92106792CB47A52E029* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17852,7 +17910,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass62_2_U3CInitializeP
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56459
+// Method Definition Index: 56478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_add_OnAllDataNodesDelivered_m5D123387A7ED3B8F1742F8D03F23FDF418330C2A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17895,7 +17953,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56460
+// Method Definition Index: 56479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_remove_OnAllDataNodesDelivered_mE09C864E3BEC90700AB65C6D971DA4269A562B5F (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17938,7 +17996,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56461
+// Method Definition Index: 56480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_add_OnDataNodeDestroyed_m6741C0BA2AE1B5E0C6B7436494777E030D0987C4 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_3_t7D077EAEC0347BDE7654968488B723955CB85166* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17981,7 +18039,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56462
+// Method Definition Index: 56481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_remove_OnDataNodeDestroyed_m093672D8079FCAE10391B8A7CE9923DE86EC07CB (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_3_t7D077EAEC0347BDE7654968488B723955CB85166* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18024,7 +18082,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56463
+// Method Definition Index: 56482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_add_OnLockedDataCracked_m2A9F47955C8E30850B4522357BCA6FC37B561E4D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_1_t366B573FED07C72FF6FADEC9FA018283FB2455AF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18067,7 +18125,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56464
+// Method Definition Index: 56483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_remove_OnLockedDataCracked_m82FEAB5CF1D176BEC8185FF0B18FEE598B9C1515 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_1_t366B573FED07C72FF6FADEC9FA018283FB2455AF* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18110,7 +18168,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56465
+// Method Definition Index: 56484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_add_OnHazardTriggered_mDB2D19A85CC5855CBFE0C9F352B978304475A603 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18153,7 +18211,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56466
+// Method Definition Index: 56485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_remove_OnHazardTriggered_m3D16E93AE028C4534E553720D2A62FD17C4B55F0 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18196,7 +18254,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56467
+// Method Definition Index: 56486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_add_OnHintMessage_mA438565FCC0A65E3DA07DA0CAD910064A210C5AF (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18239,7 +18297,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56468
+// Method Definition Index: 56487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_remove_OnHintMessage_m2AAA4C9AB5CC5EE93779194908891D5062AC420B (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18282,7 +18340,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56469
+// Method Definition Index: 56488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_add_OnTimeBonusCollected_mC840E21F72C19A18355F4ADABDF19BA39C30320C (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_2_tD895D21C6BDB0633C23B7400E2D88B35DD590BC3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18325,7 +18383,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56470
+// Method Definition Index: 56489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_remove_OnTimeBonusCollected_mAE3E46AA9CE26C98F903BEB472A25E32DA1DF7C9 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Action_2_tD895D21C6BDB0633C23B7400E2D88B35DD590BC3* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18368,7 +18426,7 @@ IL_0007:
 		return;
 	}
 }
-// Method Definition Index: 56471
+// Method Definition Index: 56490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsAnimating_m9A3D745E86FB7A6966B33A9969BD9339EC73DE7A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18377,7 +18435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsAnimating_m9A3
 		return L_0;
 	}
 }
-// Method Definition Index: 56472
+// Method Definition Index: 56491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsInputEnabled_mBDCFCAA033C362F913DF87E59F0F36BFC3671506 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18386,7 +18444,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsInputEnabled_m
 		return L_0;
 	}
 }
-// Method Definition Index: 56473
+// Method Definition Index: 56492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_RemainingDataNodeCount_mF21F27D2B0430D5EBA36924CED31179646C0597D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18404,7 +18462,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_RemainingData
 		return L_1;
 	}
 }
-// Method Definition Index: 56474
+// Method Definition Index: 56493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_ActiveTimeBonusCount_m40B3AF3FB52AC3300EBBB394A931778FDE7DBE5A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18422,7 +18480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_ActiveTimeBon
 		return L_1;
 	}
 }
-// Method Definition Index: 56475
+// Method Definition Index: 56494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_TimeBonusesSpawnedThisLevel_m23C55DE42B5D1673B048FC5F405E6C4C805D4987 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18431,7 +18489,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_TimeBonusesSp
 		return L_0;
 	}
 }
-// Method Definition Index: 56476
+// Method Definition Index: 56495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_MaxTimeBonusesThisLevel_mE16BEA8B2CAEE5A757E9DB38BC5313E7A5043653 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -18440,7 +18498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_get_MaxTimeBonuse
 		return L_0;
 	}
 }
-// Method Definition Index: 56477
+// Method Definition Index: 56496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_Awake_m74F01E75588615ADED2A75BD62DC4EAC091BD673 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18490,7 +18548,7 @@ IL_0024:
 		return;
 	}
 }
-// Method Definition Index: 56478
+// Method Definition Index: 56497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_Start_mD4F5B0960C756E7475E0C145F868F0FC53658334 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18566,7 +18624,7 @@ IL_0058:
 		return;
 	}
 }
-// Method Definition Index: 56479
+// Method Definition Index: 56498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetInputEnabled_mEE12DE484E0FF6148375DDEEA5FA4DDFE14D2229 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, bool ___0_enabled, const RuntimeMethod* method) 
 {
 	{
@@ -18603,7 +18661,7 @@ IL_0025:
 		return;
 	}
 }
-// Method Definition Index: 56480
+// Method Definition Index: 56499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsAdjacentOnlyLevel_m2390F6BAA5C0610048BDFD6156118B4E5D4B8550 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18622,7 +18680,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsAdjacentOnlyLevel_
 		return L_2;
 	}
 }
-// Method Definition Index: 56481
+// Method Definition Index: 56500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsTimeBonusEnabledForLevel_mAF4BA91EB3C4B32DC1BDB38C24E93BD838716217 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18641,7 +18699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsTimeBonusEnabledFo
 		return L_2;
 	}
 }
-// Method Definition Index: 56482
+// Method Definition Index: 56501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BridgePuzzleManager_GetDifficultyLabel_mD0D1853093B76684EFA565A73D439F3AA006E5C3 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18726,7 +18784,7 @@ IL_0040:
 		return _stringLiteral4E6DEF25EF9C916FF018E028E31FD7906AD8F37D;
 	}
 }
-// Method Definition Index: 56483
+// Method Definition Index: 56502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetupLevel_mD73512652C7D38598AB5646AD52754490FCC5381 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_level, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19936,7 +19994,7 @@ IL_06ab:
 		return;
 	}
 }
-// Method Definition Index: 56484
+// Method Definition Index: 56503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetupPuzzle_mC4F438DC9732EFD80839C4613FA039656287410C (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20255,7 +20313,7 @@ IL_0248:
 		return;
 	}
 }
-// Method Definition Index: 56485
+// Method Definition Index: 56504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HandleCellClicked_m55912C00A601CC615009F5F7FE4FCC03D27F4A35 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_clickedPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20536,7 +20594,7 @@ IL_011a:
 		return;
 	}
 }
-// Method Definition Index: 56486
+// Method Definition Index: 56505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_HandleCellDragBegin_m3E71FBDC442DC285BF17B02BA4A01E2EB3AE9076 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_startPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20801,7 +20859,7 @@ IL_0160:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56487
+// Method Definition Index: 56506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HandleCellDrag_m50B5BD4DD754C91AD42F0505D4AD401CF914C2BB (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20944,7 +21002,7 @@ IL_0099:
 		return;
 	}
 }
-// Method Definition Index: 56488
+// Method Definition Index: 56507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HandleCellDragEnd_m090407B870F7EB61A00EAA6347941EC8E49B8DD6 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_startPos, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_pressScreenPosition, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_releaseScreenPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21494,7 +21552,7 @@ IL_0294:
 		return;
 	}
 }
-// Method Definition Index: 56489
+// Method Definition Index: 56508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CancelActiveDrag_m4D7A1208E2055D846E059005EAF2FFA11D38F46D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21642,7 +21700,7 @@ IL_00cf:
 		return;
 	}
 }
-// Method Definition Index: 56490
+// Method Definition Index: 56509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_RefreshVisualStates_mCD33CAFDF1BF88986188399C0AB76C39D9E40191 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21925,7 +21983,7 @@ IL_014f:
 		return;
 	}
 }
-// Method Definition Index: 56491
+// Method Definition Index: 56510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_MoveBridgeRoutine_m76BA2AF8ADB92BB3F6103806B4B6F9C0E504168D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_destinationPos, bool ___1_isPortalWarpStep, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21952,7 +22010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_MoveBridge
 		return L_4;
 	}
 }
-// Method Definition Index: 56492
+// Method Definition Index: 56511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_PullDataNodeThroughBridgeRoutine_mD4537A923A2B6BC2ECE3F63348CD8A8140121D5F (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_dataPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21975,7 +22033,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_PullDataNo
 		return L_2;
 	}
 }
-// Method Definition Index: 56493
+// Method Definition Index: 56512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* BridgePuzzleManager_PreviewPullPath_m61FC7330943D643710D53DE7775E60206FF9CFF6 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_dataPos, bool* ___1_reachesTarget, bool* ___2_swapWithBridge, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -21989,7 +22047,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB56F1028A724D2CE4E84861619D1CF68C68C9
 		return L_3;
 	}
 }
-// Method Definition Index: 56494
+// Method Definition Index: 56513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* BridgePuzzleManager_CalculateDataPullPath_mB8542029DAE5941620165889934A783E6B4BF600 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_dataPos, bool* ___1_reachesTarget, bool* ___2_swapWithBridge, bool* ___3_usedExtendedBridge, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22102,7 +22160,7 @@ IL_0076:
 		return L_29;
 	}
 }
-// Method Definition Index: 56495
+// Method Definition Index: 56514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_CanBridgeReachTargetWithoutData_m1A926FD2717C92CB7D2343160BA83D09DA647F36 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22295,7 +22353,7 @@ IL_00ad:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56496
+// Method Definition Index: 56515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_CalculateBfsDistanceToTarget_m79BD109F9FD3BFEA1665A77CD3186148C5F1F9AA (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_startPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22539,7 +22597,7 @@ IL_00e1:
 		return ((int32_t)2147483647LL);
 	}
 }
-// Method Definition Index: 56497
+// Method Definition Index: 56516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* BridgePuzzleManager_FindBlockPathFromBridgeToTarget_m160147474C04D5B9F9F5B0BBDEFEA0D0D63B32D7 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22799,7 +22857,7 @@ IL_00f8:
 		return (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)NULL;
 	}
 }
-// Method Definition Index: 56498
+// Method Definition Index: 56517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetBridgeSelected_m6DFADED3F79F9CCF9BDB78A1319E3D490A6EFB0C (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, bool ___0_selected, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22918,7 +22976,7 @@ IL_008b:
 		return;
 	}
 }
-// Method Definition Index: 56499
+// Method Definition Index: 56518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ApplyBridgeSelectionVisual_mF8776BA49BFD59A7DB15E1BC8D39F736D334A105 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, bool ___0_selected, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23032,7 +23090,7 @@ IL_0066:
 		return;
 	}
 }
-// Method Definition Index: 56500
+// Method Definition Index: 56519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_CanMoveBridgeTo_m47F906FBB101B3CF26E790D5C3873962C9AB6A47 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_destinationPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23155,7 +23213,7 @@ IL_0061:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56501
+// Method Definition Index: 56520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_GetActiveMoveHintColors_m25276F729EBE961C94698A9BFC29856A6AC7E8B1 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___0_validTint, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_hoverTint, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___2_frameColor, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___3_hoverFrameColor, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23258,7 +23316,7 @@ IL_009c:
 		return;
 	}
 }
-// Method Definition Index: 56502
+// Method Definition Index: 56521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ShowMoveHints_m20EE1D0163FD10538C0E1562B144002968F39D96 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23383,7 +23441,7 @@ IL_0079:
 		return;
 	}
 }
-// Method Definition Index: 56503
+// Method Definition Index: 56522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ShowMoveHintFrameAt_m8AFCDEF17C3D727083A53A06D3B606574ABD9F7D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_poolIndex, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_pos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_frameColor, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23573,7 +23631,7 @@ IL_00a9:
 		return;
 	}
 }
-// Method Definition Index: 56504
+// Method Definition Index: 56523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_UpdateMoveHintFrameAppearance_mCE150A0FD9C189CC0C653FAC47E4C7829188C3ED (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_color, float ___2_scaleMultiplier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23729,7 +23787,7 @@ IL_0099:
 		return;
 	}
 }
-// Method Definition Index: 56505
+// Method Definition Index: 56524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetMoveHintFrameColor_mE6ABBA7B84DF1D321DAF2515B30080D8EA2757D7 (MoveHintFrame_t306A67629E9C152627854E8B9331A0451EFE7C03* ___0_frame, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23827,7 +23885,7 @@ IL_0032:
 		return;
 	}
 }
-// Method Definition Index: 56506
+// Method Definition Index: 56525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HideAllMoveHintFrames_m899A4E7B3E89B26E63890386431C902CC73E8543 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23917,7 +23975,7 @@ IL_003f:
 		return;
 	}
 }
-// Method Definition Index: 56507
+// Method Definition Index: 56526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ClearMoveHints_mF84146B53FAED322407A053A546A53E23778E909 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24038,7 +24096,7 @@ IL_005a:
 		return;
 	}
 }
-// Method Definition Index: 56508
+// Method Definition Index: 56527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StartActivePulse_mBA199AE14B82834FEEF8CC16867B6817E05E3659 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24067,7 +24125,7 @@ IL_0009:
 		return;
 	}
 }
-// Method Definition Index: 56509
+// Method Definition Index: 56528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StopActivePulse_mA07B49D56D4C7DD2D09B69BCC0166925FB6A9D67 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24095,7 +24153,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 56510
+// Method Definition Index: 56529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetActiveDataNodeScales_mDB708E05D30BBB3FF75104A39C8212865C338B0A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24233,7 +24291,7 @@ IL_007e:
 		return;
 	}
 }
-// Method Definition Index: 56511
+// Method Definition Index: 56530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_PulseActiveDataNodesRoutine_m6F9FA1827E41EE21A6AD0BB462E49FDC51218229 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24252,7 +24310,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_PulseActiv
 		return L_1;
 	}
 }
-// Method Definition Index: 56512
+// Method Definition Index: 56531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_AttachCellPointerHandlers_mDD3357B60EAC8E368074C7E0CF29F5F584072FBD (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24413,7 +24471,7 @@ IL_007d:
 		return;
 	}
 }
-// Method Definition Index: 56513
+// Method Definition Index: 56532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateReusableVisualIndicators_m591A799D209E32E3953B43047C086FF349E844A3 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24872,7 +24930,7 @@ IL_04b5:
 		return;
 	}
 }
-// Method Definition Index: 56514
+// Method Definition Index: 56533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_EnsureInitializedForLevelSetup_m49E8399EFE32B29FC4A8450775FED3F4E7282E4B (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24905,7 +24963,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 56515
+// Method Definition Index: 56534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ClearEntireBoard_m198208A0D48A5AD870A931DF35824853E5B6B1FE (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -24973,7 +25031,7 @@ IL_002c:
 		return;
 	}
 }
-// Method Definition Index: 56516
+// Method Definition Index: 56535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* BridgePuzzleManager_CollectOuterCandidateCells_m2AB513CEA4651A0040F0DC85189D53B71CD4A504 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25098,7 +25156,7 @@ IL_005f:
 		return L_22;
 	}
 }
-// Method Definition Index: 56517
+// Method Definition Index: 56536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ShuffleList_m98DE8B9A9D1330B3F3137E770287C8A7FCB2E1AE (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___0_list, Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* ___1_rng, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25196,7 +25254,7 @@ IL_0046:
 		return;
 	}
 }
-// Method Definition Index: 56518
+// Method Definition Index: 56537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_TriggerPillarFeedback_m2301D6FAC159DBF15E62CDA67D28E3A03FBBCAD5 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pillarPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25315,7 +25373,7 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 56519
+// Method Definition Index: 56538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_TriggerHazardFeedback_mC7A87E559289BD17044CB0C36DDBA579049120EC (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_hazardPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25530,7 +25588,7 @@ IL_00f5:
 		return;
 	}
 }
-// Method Definition Index: 56520
+// Method Definition Index: 56539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_HazardFeedbackRoutine_mB516A7155D5FF39E0CAE2C443B446D882682F733 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_hazardPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25553,7 +25611,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_HazardFeed
 		return L_2;
 	}
 }
-// Method Definition Index: 56521
+// Method Definition Index: 56540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetHazardVisualState_mA8EAAF7DC428F3E21FB07DB95DF819B5D3E94B70 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25737,7 +25795,7 @@ IL_00fb:
 		return;
 	}
 }
-// Method Definition Index: 56522
+// Method Definition Index: 56541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_PlayBridgePop_m6F16A9A1C8B57E70FFBF5A913E92231F17AE84BB (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_bridgeCellPos, const RuntimeMethod* method) 
 {
 	{
@@ -25770,7 +25828,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 56523
+// Method Definition Index: 56542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_BridgePopRoutine_m46E7C897E73AB791737D42FFAF354A8E6EF7675B (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_bridgeCellPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25793,7 +25851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_BridgePopR
 		return L_2;
 	}
 }
-// Method Definition Index: 56524
+// Method Definition Index: 56543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetBridgePopVisualState_m126361C071BA0FD6A57C7B76D8258FEEEAF17D86 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25878,7 +25936,7 @@ IL_005f:
 		return;
 	}
 }
-// Method Definition Index: 56525
+// Method Definition Index: 56544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_PlayTargetCellPop_mA28FC96A66B7C76CCB25337AF5460B312E1D3D18 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -25910,7 +25968,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 56526
+// Method Definition Index: 56545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TargetCellPopRoutine_m7110F5A086B2414C40A6AF5D297234B58A608A4A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25929,7 +25987,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TargetCell
 		return L_1;
 	}
 }
-// Method Definition Index: 56527
+// Method Definition Index: 56546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetTargetCellScale_m93F62FFDDF835957BF9190AE7B22F16102059774 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26007,7 +26065,7 @@ IL_005f:
 		return;
 	}
 }
-// Method Definition Index: 56528
+// Method Definition Index: 56547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetBridgeArrowsScale_m10F30485DA8B17273D1F73A05CD72D939B58F6AF (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26045,7 +26103,7 @@ IL_0023:
 		return;
 	}
 }
-// Method Definition Index: 56529
+// Method Definition Index: 56548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StopAllFeedbackCoroutines_m7876D83C04374F22DCE30BECD2B039F3972EA254 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26196,7 +26254,7 @@ IL_00e8:
 		return;
 	}
 }
-// Method Definition Index: 56530
+// Method Definition Index: 56549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A BridgePuzzleManager_ChooseSafeBridgePosition_m1D6329A6A4D3419ED1C526A9AB0DA470EA794C6F (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_safeTargetPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26307,7 +26365,7 @@ IL_0066:
 		return L_25;
 	}
 }
-// Method Definition Index: 56531
+// Method Definition Index: 56550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_PlayTargetBurst_mBE65ACFBA7FCD9E7D1A1726FAD9133A9C9FA0C1C (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26374,7 +26432,7 @@ IL_0031:
 		return;
 	}
 }
-// Method Definition Index: 56532
+// Method Definition Index: 56551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TargetBurstRoutine_mB8C0D88FEDEAA990D473AE684EDC9BF508D37797 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_color, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26401,7 +26459,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TargetBurs
 		return L_4;
 	}
 }
-// Method Definition Index: 56533
+// Method Definition Index: 56552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ShowHazardMarkerAt_m9DEBE86B1CA5F7D473B67F3639E73C597427D142 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_index, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_gridPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26549,7 +26607,7 @@ IL_00bc:
 		return;
 	}
 }
-// Method Definition Index: 56534
+// Method Definition Index: 56553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A BridgePuzzleManager_ChooseSafeCrackedTeleportCell_m34F881E7A561E6303C655FBD66BBAD50110DBD45 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_originPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27117,7 +27175,7 @@ IL_0261:
 		return L_117;
 	}
 }
-// Method Definition Index: 56535
+// Method Definition Index: 56554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HideAllHazardMarkers_mFC70F6F240FF35ACCE1BA1C8F8DD8FBE45B321FD (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27200,7 +27258,7 @@ IL_0049:
 		return;
 	}
 }
-// Method Definition Index: 56536
+// Method Definition Index: 56555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HideAllSpecialMarkers_m0EA4C0B1A3573CD94B89B79BA12887E8CF71F627 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27376,7 +27434,7 @@ IL_009e:
 		return;
 	}
 }
-// Method Definition Index: 56537
+// Method Definition Index: 56556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_RefreshLockedOverlays_m7BF706E2D4DDFB8DD8143C97F213BF8AB9A949BB (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27642,7 +27700,7 @@ IL_0176:
 		return;
 	}
 }
-// Method Definition Index: 56538
+// Method Definition Index: 56557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetLockedOverlayVisibleAt_m466D000A088E72E4E35079E48EDC0AEFB8302824 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, bool ___1_visible, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27742,7 +27800,7 @@ IL_0057:
 		return;
 	}
 }
-// Method Definition Index: 56539
+// Method Definition Index: 56558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_RefreshPillarMarkers_m718F09AF42394BCEE4B4467201E4F26BD68A9CF1 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28091,7 +28149,7 @@ IL_022c:
 		return;
 	}
 }
-// Method Definition Index: 56540
+// Method Definition Index: 56559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_RefreshPortalMarkers_mD8892072C64661B8FEFB614651311BDB5FBE525E (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28430,7 +28488,7 @@ IL_0286:
 		return;
 	}
 }
-// Method Definition Index: 56541
+// Method Definition Index: 56560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateMarkerRect_mE547F53886DB00723E731F82F98E7B66B103C6D8 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_objName, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_localPos, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___3_localScale, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___4_color, int32_t ___5_sortingOrder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28496,7 +28554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateMarkerRect_mE5
 		return;
 	}
 }
-// Method Definition Index: 56542
+// Method Definition Index: 56561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateFrameShape_mB898A10D806527780CCA43CAEC6E8781AB4EE019 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, float ___1_size, float ___2_thickness, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___3_color, float ___4_rotZ, int32_t ___5_sortingOrder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28694,7 +28752,7 @@ IL_0159:
 		return;
 	}
 }
-// Method Definition Index: 56543
+// Method Definition Index: 56562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateDiagonalBar_m42A7293F9FCB2B6EEC4D28D61BF2A5D65CEC05AF (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_objName, float ___2_rotationZ, float ___3_length, float ___4_thickness, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28776,7 +28834,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateDiagonalBar_m4
 		return;
 	}
 }
-// Method Definition Index: 56544
+// Method Definition Index: 56563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateArrowTip_mDE3E1FD57D26BD52CD4C2462CAA79715B762BC83 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_objName, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_localPos, float ___3_rotationZ, float ___4_size, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28856,7 +28914,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateArrowTip_mDE3E
 		return;
 	}
 }
-// Method Definition Index: 56545
+// Method Definition Index: 56564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateBar_m9837613E2E87FE5EFEE90ACF98F5CC031CD8EA3D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, String_t* ___1_objName, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_localScale, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28923,7 +28981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_CreateBar_m9837613E2
 		return;
 	}
 }
-// Method Definition Index: 56546
+// Method Definition Index: 56565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ShowMovingToken_m826E2393641AA9330520F86ECF38FD9FB2E9B162 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_color, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___2_customSprite, float ___3_scaleMultiplier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29062,7 +29120,7 @@ IL_00b8:
 		return;
 	}
 }
-// Method Definition Index: 56547
+// Method Definition Index: 56566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ShowMovingBridge_m0487332CD2285629CB0512BA5C4C43656EA0BDE6 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_color, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___2_customSprite, float ___3_scaleMultiplier, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29201,7 +29259,7 @@ IL_00b8:
 		return;
 	}
 }
-// Method Definition Index: 56548
+// Method Definition Index: 56567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ConfigureMobileEventSystemThreshold_m19C829E3B71FD659BA9561E64222746C93649AD2 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29299,7 +29357,7 @@ IL_0046:
 		return;
 	}
 }
-// Method Definition Index: 56549
+// Method Definition Index: 56568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BridgePuzzleManager_GetEffectiveStepDuration_mD83F59973724644EC1C213F5E07CC9FEB1B23F21 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29311,7 +29369,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BridgePuzzleManager_GetEffectiveStepDur
 		return L_2;
 	}
 }
-// Method Definition Index: 56550
+// Method Definition Index: 56569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BridgePuzzleManager_ApplyDragGhostOffset_m6E10871FAB794D34CC76B607F01DC5E0E469E587 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29362,7 +29420,7 @@ IL_0020:
 		return L_9;
 	}
 }
-// Method Definition Index: 56551
+// Method Definition Index: 56570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_SetCellDragAlpha_m368F3F8A49873E550E4CC934C35C36D2871F329F (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, float ___1_alpha, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29450,7 +29508,7 @@ IL_0041:
 		return;
 	}
 }
-// Method Definition Index: 56552
+// Method Definition Index: 56571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_UpdateHoveredHintCell_m160A3F0048BE8717642DB887A924E3EEA8A2AAD1 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_candidate, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29544,7 +29602,7 @@ IL_0067:
 		return;
 	}
 }
-// Method Definition Index: 56553
+// Method Definition Index: 56572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_CanPlayHaptic_mE1E4F693FF0FE2AFE3CB0CF7485711D251CC8E2B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29579,7 +29637,7 @@ IL_0018:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56554
+// Method Definition Index: 56573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ClearHoveredHintCell_mAD12C9F8793CBA59179DC95478BE4CB5B02060F7 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29699,7 +29757,7 @@ IL_009a:
 		return;
 	}
 }
-// Method Definition Index: 56555
+// Method Definition Index: 56574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_QueueClick_m4E61BC84E04263182DDAB4565D679A0BE68BDC32 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, const RuntimeMethod* method) 
 {
 	{
@@ -29717,7 +29775,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_QueueClick_m4E61BC84
 		return;
 	}
 }
-// Method Definition Index: 56556
+// Method Definition Index: 56575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ClearQueuedClick_mDFE6A5DC15EA891BF4F0486392B91DAB056ECE37 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -29732,7 +29790,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ClearQueuedClick_mDF
 		return;
 	}
 }
-// Method Definition Index: 56557
+// Method Definition Index: 56576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_TryConsumeQueuedClick_mD2A489835B100E9B9B8323B1D6F2B5B1443F982E (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29827,7 +29885,7 @@ IL_0063:
 		return;
 	}
 }
-// Method Definition Index: 56558
+// Method Definition Index: 56577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_HideMovingToken_mB95624057091B4BEE939E3A51F28BE226AAC2E74 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29879,7 +29937,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 56559
+// Method Definition Index: 56578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_UpdateBridgeArrowsPosition_m67C21191348CA5D57B6F93B2CE8A1AABC50A6F8E (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29916,7 +29974,7 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 56560
+// Method Definition Index: 56579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_UpdateTargetVisualPosition_mE8602F9549D38A38F7A0D8A50CC95061309E46E3 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -29967,7 +30025,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 56561
+// Method Definition Index: 56580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ClearPreviousPuzzleNodes_m5609DFE44F1D52BC6B895B0E9230F24594D3D900 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -30114,7 +30172,7 @@ IL_005b:
 		return;
 	}
 }
-// Method Definition Index: 56562
+// Method Definition Index: 56581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_RestoreUnderlyingEmptyOrPortal_mB7C3427DB10B5D531EAACB48C1F48E77BE521E27 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, const RuntimeMethod* method) 
 {
 	{
@@ -30167,7 +30225,7 @@ IL_0033:
 		return;
 	}
 }
-// Method Definition Index: 56563
+// Method Definition Index: 56582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsDataLike_mF54587514B95EB95C7AC69277F4EF4E4B6705901 (int32_t ___0_type, const RuntimeMethod* method) 
 {
 	{
@@ -30188,7 +30246,7 @@ IL_0009:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56564
+// Method Definition Index: 56583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_UpdateDataNodePosition_m3FAF4DCDFDA5363BA89A6CFA0130FFE2DF3E286B (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_oldPos, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_newPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30236,7 +30294,7 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 56565
+// Method Definition Index: 56584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsDataNodeActive_mBCCFD13DEF2C40E85E6909EAD0F126C971BEC755 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30255,7 +30313,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsDataNodeActive_mBC
 		return L_2;
 	}
 }
-// Method Definition Index: 56566
+// Method Definition Index: 56585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_LateUpdate_m518AFD7670812C9F26C949B28C072E54DAE81931 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30348,7 +30406,7 @@ IL_0069:
 		return;
 	}
 }
-// Method Definition Index: 56567
+// Method Definition Index: 56586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_RefreshCameraFraming_m68CA66AF410B078BC1216F516AC1C297126675DB (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30383,7 +30441,7 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 56568
+// Method Definition Index: 56587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float BridgePuzzleManager_ComputeResponsiveOrthoSize_m7D94C2DF89A2353D439428AEFC5B102252356490 (int32_t ___0_gridWidth, int32_t ___1_gridHeight, float ___2_cellSize, float ___3_cellSpacing, float ___4_screenWidth, float ___5_screenHeight, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___6_safeArea, float ___7_sidePaddingWorld, float ___8_playableBottomSafeFrac, float ___9_playableTopSafeFrac, float ___10_hudReservedUnits, float ___11_canvasReferenceHeight, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -30539,7 +30597,7 @@ IL_00fc:
 		return L_44;
 	}
 }
-// Method Definition Index: 56569
+// Method Definition Index: 56588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_UpdateCameraSizeForGrid_m5DFB64DA3D9E82218AAD37E7D8047669F659B53C (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_gridSize, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31044,7 +31102,7 @@ IL_02ea:
 		return;
 	}
 }
-// Method Definition Index: 56570
+// Method Definition Index: 56589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_AreEightWayAdjacent_m5037BF794618AE4FEBE3C8F5B119B36831172248 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -31091,7 +31149,7 @@ IL_0039:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56571
+// Method Definition Index: 56590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BridgePuzzleManager_ScreenToWorldPosition_m802393BC282516304D47B0A87E074942ED998727 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPosition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31182,7 +31240,7 @@ IL_002d:
 		return L_22;
 	}
 }
-// Method Definition Index: 56572
+// Method Definition Index: 56591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A BridgePuzzleManager_ClampToGrid_mD1F469ADFAB34F561E12A7511D696CF3CEB806F5 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -31214,7 +31272,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3
 		return L_9;
 	}
 }
-// Method Definition Index: 56573
+// Method Definition Index: 56592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_ValidateCurrentBoardSolvable_mF0222184DE671BD4D573BB7785FC0BCB418E0131 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31271,7 +31329,7 @@ IL_0010:
 		return L_12;
 	}
 }
-// Method Definition Index: 56574
+// Method Definition Index: 56593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryBuildOnboardingLayout_m163A0908A0C50D80F3F8D97E7189E72852A02B7C (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_safeLevel, LevelConfig_t3C4A0EA6D6D8F23313ED8D6E64EEF4AA5226C90E ___1_cfg, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** ___2_lockedList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** ___3_normalList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** ___4_hazardList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** ___5_pillarList, bool* ___6_usePortal, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___7_pA, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___8_pB, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31324,9 +31382,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryBuildOnboardingLa
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_11 = L_12;
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3425>
 		int32_t L_13 = ___0_safeLevel;
-		if ((!(((uint32_t)L_13) == ((uint32_t)8))))
+		if ((!(((uint32_t)L_13) == ((uint32_t)((int32_t)16)))))
 		{
-			goto IL_00ab;
+			goto IL_00f1;
 		}
 	}
 	{
@@ -31336,7 +31394,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryBuildOnboardingLa
 		L_15 = GridManager_get_Width_mA377F63677055878C7F92900CE614BA2CD156CCC_inline(L_14, NULL);
 		if ((!(((uint32_t)L_15) == ((uint32_t)7))))
 		{
-			goto IL_00ab;
+			goto IL_00f1;
 		}
 	}
 	{
@@ -31346,7 +31404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryBuildOnboardingLa
 		L_17 = GridManager_get_Height_mADFD4B9526CD1E4B2762F9D038F48F18CB20483E_inline(L_16, NULL);
 		if ((!(((uint32_t)L_17) == ((uint32_t)7))))
 		{
-			goto IL_00ab;
+			goto IL_00f1;
 		}
 	}
 	{
@@ -31383,243 +31441,363 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryBuildOnboardingLa
 		NullCheck(L_28);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_28, L_29, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3432>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_30 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_30 = ___3_normalList;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_31 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_30);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_32;
 		memset((&L_32), 0, sizeof(L_32));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_32), 0, 6, NULL);
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_32), 3, 0, NULL);
 		NullCheck(L_31);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_31, L_32, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3433>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_33 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_34 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_33);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_35;
+		memset((&L_35), 0, sizeof(L_35));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_35), 0, 3, NULL);
+		NullCheck(L_34);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_34, L_35, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3434>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_36 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_37 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_36);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_38;
+		memset((&L_38), 0, sizeof(L_38));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_38), 0, 6, NULL);
+		NullCheck(L_37);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_37, L_38, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3435>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_39 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_40 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_39);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_41;
+		memset((&L_41), 0, sizeof(L_41));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_41), 6, 6, NULL);
+		NullCheck(L_40);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_40, L_41, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3436>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_42 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_43 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_42);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_44;
+		memset((&L_44), 0, sizeof(L_44));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_44), 6, 0, NULL);
+		NullCheck(L_43);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_43, L_44, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3437>
 		return (bool)1;
 	}
 
-IL_00ab:
+IL_00f1:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3436>
-		int32_t L_33 = ___0_safeLevel;
-		if ((!(((uint32_t)L_33) == ((uint32_t)((int32_t)12)))))
-		{
-			goto IL_014b;
-		}
-	}
-	{
-		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_34 = __this->___gridManager;
-		NullCheck(L_34);
-		int32_t L_35;
-		L_35 = GridManager_get_Width_mA377F63677055878C7F92900CE614BA2CD156CCC_inline(L_34, NULL);
-		if ((!(((uint32_t)L_35) == ((uint32_t)7))))
-		{
-			goto IL_014b;
-		}
-	}
-	{
-		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_36 = __this->___gridManager;
-		NullCheck(L_36);
-		int32_t L_37;
-		L_37 = GridManager_get_Height_mADFD4B9526CD1E4B2762F9D038F48F18CB20483E_inline(L_36, NULL);
-		if ((!(((uint32_t)L_37) == ((uint32_t)7))))
-		{
-			goto IL_014b;
-		}
-	}
-	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3439>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_38 = ___2_lockedList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_39 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_38);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_40;
-		memset((&L_40), 0, sizeof(L_40));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_40), 1, 3, NULL);
-		NullCheck(L_39);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_39, L_40, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3440>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_41 = ___3_normalList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_42 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_41);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_43;
-		memset((&L_43), 0, sizeof(L_43));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_43), 5, 3, NULL);
-		NullCheck(L_42);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_42, L_43, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3441>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_44 = ___3_normalList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_45 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_44);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_46;
-		memset((&L_46), 0, sizeof(L_46));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_46), 3, 5, NULL);
-		NullCheck(L_45);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_45, L_46, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3442>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_47 = ___3_normalList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_48 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_47);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_49;
-		memset((&L_49), 0, sizeof(L_49));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_49), 4, 0, NULL);
+		int32_t L_45 = ___0_safeLevel;
+		if ((!(((uint32_t)L_45) == ((uint32_t)((int32_t)31)))))
+		{
+			goto IL_01ce;
+		}
+	}
+	{
+		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_46 = __this->___gridManager;
+		NullCheck(L_46);
+		int32_t L_47;
+		L_47 = GridManager_get_Width_mA377F63677055878C7F92900CE614BA2CD156CCC_inline(L_46, NULL);
+		if ((!(((uint32_t)L_47) == ((uint32_t)7))))
+		{
+			goto IL_01ce;
+		}
+	}
+	{
+		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_48 = __this->___gridManager;
 		NullCheck(L_48);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_48, L_49, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		int32_t L_49;
+		L_49 = GridManager_get_Height_mADFD4B9526CD1E4B2762F9D038F48F18CB20483E_inline(L_48, NULL);
+		if ((!(((uint32_t)L_49) == ((uint32_t)7))))
+		{
+			goto IL_01ce;
+		}
+	}
+	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3443>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_50 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_50 = ___2_lockedList;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_51 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_50);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_52;
 		memset((&L_52), 0, sizeof(L_52));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_52), 0, 1, NULL);
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_52), 1, 3, NULL);
 		NullCheck(L_51);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_51, L_52, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3444>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_53 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_53 = ___2_lockedList;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_54 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_53);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_55;
 		memset((&L_55), 0, sizeof(L_55));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_55), 6, 6, NULL);
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_55), 5, 3, NULL);
 		NullCheck(L_54);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_54, L_55, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3445>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_56 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_56 = ___2_lockedList;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_57 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_56);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_58;
 		memset((&L_58), 0, sizeof(L_58));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_58), 0, 6, NULL);
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_58), 3, 5, NULL);
 		NullCheck(L_57);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_57, L_58, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3446>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_59 = ___5_pillarList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_59 = ___3_normalList;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_60 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_59);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_61;
 		memset((&L_61), 0, sizeof(L_61));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_61), 2, 4, NULL);
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_61), 4, 0, NULL);
 		NullCheck(L_60);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_60, L_61, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3447>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_62 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_63 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_62);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_64;
+		memset((&L_64), 0, sizeof(L_64));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_64), 0, 1, NULL);
+		NullCheck(L_63);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_63, L_64, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3448>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_65 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_66 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_65);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_67;
+		memset((&L_67), 0, sizeof(L_67));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_67), 6, 1, NULL);
+		NullCheck(L_66);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_66, L_67, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3449>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_68 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_69 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_68);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_70;
+		memset((&L_70), 0, sizeof(L_70));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_70), 2, 6, NULL);
+		NullCheck(L_69);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_69, L_70, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3450>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_71 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_72 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_71);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_73;
+		memset((&L_73), 0, sizeof(L_73));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_73), 6, 6, NULL);
+		NullCheck(L_72);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_72, L_73, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3451>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_74 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_75 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_74);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_76;
+		memset((&L_76), 0, sizeof(L_76));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_76), 0, 6, NULL);
+		NullCheck(L_75);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_75, L_76, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3452>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_77 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_78 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_77);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_79;
+		memset((&L_79), 0, sizeof(L_79));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_79), 0, 0, NULL);
+		NullCheck(L_78);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_78, L_79, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3453>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_80 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_81 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_80);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_82;
+		memset((&L_82), 0, sizeof(L_82));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_82), 6, 0, NULL);
+		NullCheck(L_81);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_81, L_82, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3454>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_83 = ___5_pillarList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_84 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_83);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_85;
+		memset((&L_85), 0, sizeof(L_85));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_85), 2, 4, NULL);
+		NullCheck(L_84);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_84, L_85, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3455>
 		return (bool)1;
 	}
 
-IL_014b:
+IL_01ce:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3450>
-		int32_t L_62 = ___0_safeLevel;
-		if ((!(((uint32_t)L_62) == ((uint32_t)((int32_t)16)))))
-		{
-			goto IL_0218;
-		}
-	}
-	{
-		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_63 = __this->___gridManager;
-		NullCheck(L_63);
-		int32_t L_64;
-		L_64 = GridManager_get_Width_mA377F63677055878C7F92900CE614BA2CD156CCC_inline(L_63, NULL);
-		if ((!(((uint32_t)L_64) == ((uint32_t)7))))
-		{
-			goto IL_0218;
-		}
-	}
-	{
-		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_65 = __this->___gridManager;
-		NullCheck(L_65);
-		int32_t L_66;
-		L_66 = GridManager_get_Height_mADFD4B9526CD1E4B2762F9D038F48F18CB20483E_inline(L_65, NULL);
-		if ((!(((uint32_t)L_66) == ((uint32_t)7))))
-		{
-			goto IL_0218;
-		}
-	}
-	{
-		LevelConfig_t3C4A0EA6D6D8F23313ED8D6E64EEF4AA5226C90E L_67 = ___1_cfg;
-		bool L_68 = L_67.___hasPortalPair;
-		if (!L_68)
-		{
-			goto IL_0218;
-		}
-	}
-	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3453>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_69 = ___2_lockedList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_70 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_69);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_71;
-		memset((&L_71), 0, sizeof(L_71));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_71), 1, 5, NULL);
-		NullCheck(L_70);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_70, L_71, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3454>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_72 = ___2_lockedList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_73 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_72);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_74;
-		memset((&L_74), 0, sizeof(L_74));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_74), 5, 1, NULL);
-		NullCheck(L_73);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_73, L_74, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3455>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_75 = ___3_normalList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_76 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_75);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_77;
-		memset((&L_77), 0, sizeof(L_77));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_77), 6, 3, NULL);
-		NullCheck(L_76);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_76, L_77, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3456>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_78 = ___3_normalList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_79 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_78);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_80;
-		memset((&L_80), 0, sizeof(L_80));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_80), 0, 1, NULL);
-		NullCheck(L_79);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_79, L_80, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3457>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_81 = ___3_normalList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_82 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_81);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_83;
-		memset((&L_83), 0, sizeof(L_83));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_83), 3, 6, NULL);
-		NullCheck(L_82);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_82, L_83, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3458>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_84 = ___4_hazardList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_85 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_84);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_86;
-		memset((&L_86), 0, sizeof(L_86));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_86), 0, 6, NULL);
-		NullCheck(L_85);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_85, L_86, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3459>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_87 = ___4_hazardList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_88 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_87);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_89;
-		memset((&L_89), 0, sizeof(L_89));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_89), 6, 0, NULL);
-		NullCheck(L_88);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_88, L_89, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3460>
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_90 = ___5_pillarList;
-		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_91 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_90);
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_92;
-		memset((&L_92), 0, sizeof(L_92));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_92), 3, 5, NULL);
-		NullCheck(L_91);
-		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_91, L_92, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		int32_t L_86 = ___0_safeLevel;
+		if ((!(((uint32_t)L_86) == ((uint32_t)((int32_t)46)))))
+		{
+			goto IL_0302;
+		}
+	}
+	{
+		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_87 = __this->___gridManager;
+		NullCheck(L_87);
+		int32_t L_88;
+		L_88 = GridManager_get_Width_mA377F63677055878C7F92900CE614BA2CD156CCC_inline(L_87, NULL);
+		if ((!(((uint32_t)L_88) == ((uint32_t)7))))
+		{
+			goto IL_0302;
+		}
+	}
+	{
+		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_89 = __this->___gridManager;
+		NullCheck(L_89);
+		int32_t L_90;
+		L_90 = GridManager_get_Height_mADFD4B9526CD1E4B2762F9D038F48F18CB20483E_inline(L_89, NULL);
+		if ((!(((uint32_t)L_90) == ((uint32_t)7))))
+		{
+			goto IL_0302;
+		}
+	}
+	{
+		LevelConfig_t3C4A0EA6D6D8F23313ED8D6E64EEF4AA5226C90E L_91 = ___1_cfg;
+		bool L_92 = L_91.___hasPortalPair;
+		if (!L_92)
+		{
+			goto IL_0302;
+		}
+	}
+	{
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3461>
-		bool* L_93 = ___6_usePortal;
-		*((int8_t*)L_93) = (int8_t)1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3462>
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_94 = ___7_pA;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_93 = ___2_lockedList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_94 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_93);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_95;
 		memset((&L_95), 0, sizeof(L_95));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_95), 1, 3, NULL);
-		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_94 = L_95;
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_95), 1, 5, NULL);
+		NullCheck(L_94);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_94, L_95, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3462>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_96 = ___2_lockedList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_97 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_96);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_98;
+		memset((&L_98), 0, sizeof(L_98));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_98), 5, 1, NULL);
+		NullCheck(L_97);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_97, L_98, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3463>
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_96 = ___8_pB;
-		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_97;
-		memset((&L_97), 0, sizeof(L_97));
-		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_97), 5, 3, NULL);
-		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_96 = L_97;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_99 = ___2_lockedList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_100 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_99);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_101;
+		memset((&L_101), 0, sizeof(L_101));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_101), 0, 2, NULL);
+		NullCheck(L_100);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_100, L_101, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
 		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3464>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_102 = ___2_lockedList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_103 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_102);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_104;
+		memset((&L_104), 0, sizeof(L_104));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_104), 6, 4, NULL);
+		NullCheck(L_103);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_103, L_104, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3465>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_105 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_106 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_105);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_107;
+		memset((&L_107), 0, sizeof(L_107));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_107), 6, 3, NULL);
+		NullCheck(L_106);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_106, L_107, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3466>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_108 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_109 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_108);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_110;
+		memset((&L_110), 0, sizeof(L_110));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_110), 0, 4, NULL);
+		NullCheck(L_109);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_109, L_110, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3467>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_111 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_112 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_111);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_113;
+		memset((&L_113), 0, sizeof(L_113));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_113), 3, 6, NULL);
+		NullCheck(L_112);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_112, L_113, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3468>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_114 = ___3_normalList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_115 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_114);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_116;
+		memset((&L_116), 0, sizeof(L_116));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_116), 3, 0, NULL);
+		NullCheck(L_115);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_115, L_116, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3469>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_117 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_118 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_117);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_119;
+		memset((&L_119), 0, sizeof(L_119));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_119), 0, 6, NULL);
+		NullCheck(L_118);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_118, L_119, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3470>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_120 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_121 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_120);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_122;
+		memset((&L_122), 0, sizeof(L_122));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_122), 6, 0, NULL);
+		NullCheck(L_121);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_121, L_122, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3471>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_123 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_124 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_123);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_125;
+		memset((&L_125), 0, sizeof(L_125));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_125), 0, 0, NULL);
+		NullCheck(L_124);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_124, L_125, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3472>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_126 = ___4_hazardList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_127 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_126);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_128;
+		memset((&L_128), 0, sizeof(L_128));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_128), 6, 6, NULL);
+		NullCheck(L_127);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_127, L_128, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3473>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_129 = ___5_pillarList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_130 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_129);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_131;
+		memset((&L_131), 0, sizeof(L_131));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_131), 3, 5, NULL);
+		NullCheck(L_130);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_130, L_131, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3474>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_132 = ___5_pillarList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_133 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_132);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_134;
+		memset((&L_134), 0, sizeof(L_134));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_134), 3, 1, NULL);
+		NullCheck(L_133);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_133, L_134, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3475>
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D** L_135 = ___5_pillarList;
+		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_136 = *((List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D**)L_135);
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_137;
+		memset((&L_137), 0, sizeof(L_137));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_137), 2, 4, NULL);
+		NullCheck(L_136);
+		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_136, L_137, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3476>
+		bool* L_138 = ___6_usePortal;
+		*((int8_t*)L_138) = (int8_t)1;
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3477>
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_139 = ___7_pA;
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_140;
+		memset((&L_140), 0, sizeof(L_140));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_140), 1, 3, NULL);
+		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_139 = L_140;
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3478>
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_141 = ___8_pB;
+		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_142;
+		memset((&L_142), 0, sizeof(L_142));
+		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_142), 5, 3, NULL);
+		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_141 = L_142;
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3479>
 		return (bool)1;
 	}
 
-IL_0218:
+IL_0302:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3467>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3482>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56575
+// Method Definition Index: 56594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ApplyGeneratedLayout_mBB310DB7CD638F52252C5D532967A350949AE348 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___0_lockedList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___1_normalList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___2_hazardList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___3_pillarList, bool ___4_usePortal, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___5_pA, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___6_pB, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31643,38 +31821,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ApplyGeneratedLayout
 	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A V_7;
 	memset((&V_7), 0, sizeof(V_7));
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3479>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3494>
 		V_0 = 0;
 		goto IL_0029;
 	}
 
 IL_0004:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3481>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3496>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_0 = ___0_lockedList;
 		int32_t L_1 = V_0;
 		NullCheck(L_0);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_2;
 		L_2 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_0, L_1, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_1 = L_2;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3482>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3497>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_3 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_4 = V_1;
 		NullCheck(L_3);
 		GridManager_SetCellType_m119E1B09038C6EC9A14E99DB320EEF7DC2D5B264(L_3, L_4, 7, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3483>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3498>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_5 = __this->___dataNodePositions;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_6 = V_1;
 		NullCheck(L_5);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_5, L_6, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3479>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3494>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0029:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3479>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3494>
 		int32_t L_8 = V_0;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_9 = ___0_lockedList;
 		NullCheck(L_9);
@@ -31686,38 +31864,38 @@ IL_0029:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3486>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3501>
 		V_2 = 0;
 		goto IL_005b;
 	}
 
 IL_0036:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3488>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3503>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_11 = ___1_normalList;
 		int32_t L_12 = V_2;
 		NullCheck(L_11);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_13;
 		L_13 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_11, L_12, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_3 = L_13;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3489>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3504>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_14 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_15 = V_3;
 		NullCheck(L_14);
 		GridManager_SetCellType_m119E1B09038C6EC9A14E99DB320EEF7DC2D5B264(L_14, L_15, 4, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3490>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3505>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_16 = __this->___dataNodePositions;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_17 = V_3;
 		NullCheck(L_16);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_16, L_17, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3486>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3501>
 		int32_t L_18 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_005b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3486>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3501>
 		int32_t L_19 = V_2;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_20 = ___1_normalList;
 		NullCheck(L_20);
@@ -31729,42 +31907,42 @@ IL_005b:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3493>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3508>
 		V_4 = 0;
 		goto IL_009e;
 	}
 
 IL_0069:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3495>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3510>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_22 = ___2_hazardList;
 		int32_t L_23 = V_4;
 		NullCheck(L_22);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_24;
 		L_24 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_22, L_23, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_5 = L_24;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3496>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3511>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_25 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_26 = V_5;
 		NullCheck(L_25);
 		GridManager_SetCellType_m119E1B09038C6EC9A14E99DB320EEF7DC2D5B264(L_25, L_26, 5, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3497>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3512>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_27 = __this->___hazardNodePositions;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_28 = V_5;
 		NullCheck(L_27);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_27, L_28, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3498>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3513>
 		int32_t L_29 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_30 = V_5;
 		BridgePuzzleManager_ShowHazardMarkerAt_m9DEBE86B1CA5F7D473B67F3639E73C597427D142(__this, L_29, L_30, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3493>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3508>
 		int32_t L_31 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_31, 1));
 	}
 
 IL_009e:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3493>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3508>
 		int32_t L_32 = V_4;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_33 = ___2_hazardList;
 		NullCheck(L_33);
@@ -31776,38 +31954,38 @@ IL_009e:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3501>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3516>
 		V_6 = 0;
 		goto IL_00d9;
 	}
 
 IL_00ad:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3503>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3518>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_35 = ___3_pillarList;
 		int32_t L_36 = V_6;
 		NullCheck(L_35);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_37;
 		L_37 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_35, L_36, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_7 = L_37;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3504>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3519>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_38 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_39 = V_7;
 		NullCheck(L_38);
 		GridManager_SetCellType_m119E1B09038C6EC9A14E99DB320EEF7DC2D5B264(L_38, L_39, 8, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3505>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3520>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_40 = __this->___pillarNodePositions;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_41 = V_7;
 		NullCheck(L_40);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_40, L_41, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3501>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3516>
 		int32_t L_42 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 	}
 
 IL_00d9:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3501>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3516>
 		int32_t L_43 = V_6;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_44 = ___3_pillarList;
 		NullCheck(L_44);
@@ -31819,7 +31997,7 @@ IL_00d9:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3508>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3523>
 		bool L_46 = ___4_usePortal;
 		if (!L_46)
 		{
@@ -31859,20 +32037,20 @@ IL_00d9:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3510>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3525>
 		__this->___hasPortalPair = (bool)1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3511>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3526>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_56 = ___5_pA;
 		__this->___portalPosA = L_56;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3512>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3527>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_57 = ___6_pB;
 		__this->___portalPosB = L_57;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3513>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3528>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_58 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_59 = ___5_pA;
 		NullCheck(L_58);
 		GridManager_SetCellType_m119E1B09038C6EC9A14E99DB320EEF7DC2D5B264(L_58, L_59, ((int32_t)9), NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3514>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3529>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_60 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_61 = ___6_pB;
 		NullCheck(L_60);
@@ -31882,23 +32060,23 @@ IL_00d9:
 
 IL_0147:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3518>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3533>
 		__this->___hasPortalPair = (bool)0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3519>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3534>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_62;
 		memset((&L_62), 0, sizeof(L_62));
 		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_62), (-1), (-1), NULL);
 		__this->___portalPosA = L_62;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3520>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3535>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_63;
 		memset((&L_63), 0, sizeof(L_63));
 		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_63), (-1), (-1), NULL);
 		__this->___portalPosB = L_63;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3522>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3537>
 		return;
 	}
 }
-// Method Definition Index: 56576
+// Method Definition Index: 56595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickPortalPair_mBCFE1A66656EC294244EA6C417787B64DBCD81E2 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, int32_t ___0_width, int32_t ___1_height, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_targetPos, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___3_bridgePos, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___4_dataList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___5_hazardList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___6_pillarList, Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* ___7_rng, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___8_outA, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___9_outB, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31956,30 +32134,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickPortalPair_mB
 		(&V_0)->___width = L_0;
 		int32_t L_1 = ___1_height;
 		(&V_0)->___height = L_1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3536>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3551>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_2 = ___8_outA;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_3), (-1), (-1), NULL);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_2 = L_3;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3537>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3552>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_4 = ___9_outB;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_5), (-1), (-1), NULL);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_4 = L_5;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3541>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3556>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_6 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_6, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_1 = L_6;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3542>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3557>
 		V_6 = 0;
 		goto IL_004d;
 	}
 
 IL_0037:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3542>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3557>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_7 = V_1;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_8 = ___5_hazardList;
 		int32_t L_9 = V_6;
@@ -31989,14 +32167,14 @@ IL_0037:
 		NullCheck(L_7);
 		bool L_11;
 		L_11 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_7, L_10, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3542>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3557>
 		int32_t L_12 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_004d:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3542>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3557>
 		int32_t L_13 = V_6;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_14 = ___5_hazardList;
 		NullCheck(L_14);
@@ -32008,14 +32186,14 @@ IL_004d:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3543>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
 		V_7 = 0;
 		goto IL_0073;
 	}
 
 IL_005d:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3543>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_16 = V_1;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_17 = ___6_pillarList;
 		int32_t L_18 = V_7;
@@ -32025,14 +32203,14 @@ IL_005d:
 		NullCheck(L_16);
 		bool L_20;
 		L_20 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_16, L_19, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3543>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
 		int32_t L_21 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_0073:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3543>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
 		int32_t L_22 = V_7;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_23 = ___6_pillarList;
 		NullCheck(L_23);
@@ -32044,19 +32222,19 @@ IL_0073:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3545>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3560>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_25 = V_1;
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_26 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_mA80D4A347BEBBBF940A7BE6E5B0989989484BD5B(L_26, L_25, HashSet_1__ctor_mA80D4A347BEBBBF940A7BE6E5B0989989484BD5B_RuntimeMethod_var);
 		V_2 = L_26;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3546>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3561>
 		V_8 = 0;
 		goto IL_00a0;
 	}
 
 IL_008a:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3546>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3561>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_27 = V_2;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_28 = ___4_dataList;
 		int32_t L_29 = V_8;
@@ -32066,14 +32244,14 @@ IL_008a:
 		NullCheck(L_27);
 		bool L_31;
 		L_31 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_27, L_30, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3546>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3561>
 		int32_t L_32 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
 IL_00a0:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3546>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3561>
 		int32_t L_33 = V_8;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_34 = ___4_dataList;
 		NullCheck(L_34);
@@ -32085,32 +32263,32 @@ IL_00a0:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3547>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3562>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_36 = V_2;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_37 = ___2_targetPos;
 		NullCheck(L_36);
 		bool L_38;
 		L_38 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_36, L_37, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3548>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3563>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_39 = V_2;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_40 = ___3_bridgePos;
 		NullCheck(L_39);
 		bool L_41;
 		L_41 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_39, L_40, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3550>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3565>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_42 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_42, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_3 = L_42;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3551>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3566>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_43 = (Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875*)il2cpp_codegen_object_new(Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875_il2cpp_TypeInfo_var);
 		Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E(L_43, Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E_RuntimeMethod_var);
 		V_4 = L_43;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3552>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3567>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_44 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_45 = ___3_bridgePos;
 		NullCheck(L_44);
 		Queue_1_Enqueue_m8507576A07092ADD61289B4C7F248A6C94944EFB(L_44, L_45, Queue_1_Enqueue_m8507576A07092ADD61289B4C7F248A6C94944EFB_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3553>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3568>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_46 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_47 = ___3_bridgePos;
 		NullCheck(L_46);
@@ -32121,20 +32299,20 @@ IL_00a0:
 
 IL_00dd:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3557>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3572>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_49 = V_4;
 		NullCheck(L_49);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_50;
 		L_50 = Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB(L_49, Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB_RuntimeMethod_var);
 		V_9 = L_50;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3573>
 		V_10 = 0;
 		goto IL_0141;
 	}
 
 IL_00eb:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3560>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3575>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_51 = V_9;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_52 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -32145,7 +32323,7 @@ IL_00eb:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_56;
 		L_56 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_51, L_55, NULL);
 		V_11 = L_56;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3561>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3576>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_57 = V_11;
 		bool L_58;
 		L_58 = BridgePuzzleManager_U3CTryPickPortalPairU3Eg__InBoundsU7C224_0_m4C642153ED15388AD7ADF36523BA9F58895B779F(L_57, (&V_0), NULL);
@@ -32187,13 +32365,13 @@ IL_00eb:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3566>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3581>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_68 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_69 = V_11;
 		NullCheck(L_68);
 		bool L_70;
 		L_70 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_68, L_69, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3567>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3582>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_71 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_72 = V_11;
 		NullCheck(L_71);
@@ -32202,14 +32380,14 @@ IL_00eb:
 
 IL_013b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3573>
 		int32_t L_73 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_73, 1));
 	}
 
 IL_0141:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3558>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3573>
 		int32_t L_74 = V_10;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_75 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -32222,7 +32400,7 @@ IL_0141:
 
 IL_014c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3555>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3570>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_76 = V_4;
 		NullCheck(L_76);
 		int32_t L_77;
@@ -32233,11 +32411,11 @@ IL_014c:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3571>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3586>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_78 = (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)il2cpp_codegen_object_new(List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D_il2cpp_TypeInfo_var);
 		List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF(L_78, List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF_RuntimeMethod_var);
 		V_5 = L_78;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3572>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3587>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_79 = V_3;
 		NullCheck(L_79);
 		Enumerator_tCE902EED9262869C7CEE5CEB7EDE635B7E0C7E01 L_80;
@@ -32262,11 +32440,11 @@ FINALLY_018e:
 
 IL_0167_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3572>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3587>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_81;
 				L_81 = Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_inline((&V_12), Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_RuntimeMethod_var);
 				V_13 = L_81;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3574>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3589>
 				HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_82 = V_2;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_83 = V_13;
 				NullCheck(L_82);
@@ -32278,7 +32456,7 @@ IL_0167_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3576>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3591>
 				List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_85 = V_5;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_86 = V_13;
 				NullCheck(L_85);
@@ -32287,7 +32465,7 @@ IL_0167_1:
 
 IL_0183_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3572>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3587>
 				bool L_87;
 				L_87 = Enumerator_MoveNext_m47F0E9DE690411C35D942E12B21CE80E7045CBCB((&V_12), Enumerator_MoveNext_m47F0E9DE690411C35D942E12B21CE80E7045CBCB_RuntimeMethod_var);
 				if (L_87)
@@ -32307,7 +32485,7 @@ IL_0183_1:
 
 IL_019c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3580>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3595>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_88 = V_5;
 		NullCheck(L_88);
 		int32_t L_89;
@@ -32318,24 +32496,24 @@ IL_019c:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3582>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3597>
 		return (bool)0;
 	}
 
 IL_01a8:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3585>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3600>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_90 = V_5;
 		Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* L_91 = ___7_rng;
 		BridgePuzzleManager_ShuffleList_m98DE8B9A9D1330B3F3137E770287C8A7FCB2E1AE(__this, L_90, L_91, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3588>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3603>
 		V_14 = 0;
 		goto IL_022c;
 	}
 
 IL_01b7:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3590>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3605>
 		int32_t L_92 = V_14;
 		V_15 = ((int32_t)il2cpp_codegen_add(L_92, 1));
 		goto IL_021b;
@@ -32343,7 +32521,7 @@ IL_01b7:
 
 IL_01bf:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3592>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3607>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_93 = V_5;
 		int32_t L_94 = V_14;
 		NullCheck(L_93);
@@ -32383,7 +32561,7 @@ IL_01bf:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3594>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3609>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_108 = ___8_outA;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_109 = V_5;
 		int32_t L_110 = V_14;
@@ -32391,7 +32569,7 @@ IL_01bf:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_111;
 		L_111 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_109, L_110, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_108 = L_111;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3595>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3610>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_112 = ___9_outB;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_113 = V_5;
 		int32_t L_114 = V_15;
@@ -32399,20 +32577,20 @@ IL_01bf:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_115;
 		L_115 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_113, L_114, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_112 = L_115;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3596>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3611>
 		return (bool)1;
 	}
 
 IL_0215:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3590>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3605>
 		int32_t L_116 = V_15;
 		V_15 = ((int32_t)il2cpp_codegen_add(L_116, 1));
 	}
 
 IL_021b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3590>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3605>
 		int32_t L_117 = V_15;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_118 = V_5;
 		NullCheck(L_118);
@@ -32424,14 +32602,14 @@ IL_021b:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3588>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3603>
 		int32_t L_120 = V_14;
 		V_14 = ((int32_t)il2cpp_codegen_add(L_120, 1));
 	}
 
 IL_022c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3588>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3603>
 		int32_t L_121 = V_14;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_122 = V_5;
 		NullCheck(L_122);
@@ -32443,14 +32621,14 @@ IL_022c:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3602>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3617>
 		V_16 = 0;
 		goto IL_02b1;
 	}
 
 IL_023c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3604>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3619>
 		int32_t L_124 = V_16;
 		V_17 = ((int32_t)il2cpp_codegen_add(L_124, 1));
 		goto IL_02a0;
@@ -32458,7 +32636,7 @@ IL_023c:
 
 IL_0244:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3606>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3621>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_125 = V_5;
 		int32_t L_126 = V_16;
 		NullCheck(L_125);
@@ -32498,7 +32676,7 @@ IL_0244:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3608>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3623>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_140 = ___8_outA;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_141 = V_5;
 		int32_t L_142 = V_16;
@@ -32506,7 +32684,7 @@ IL_0244:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_143;
 		L_143 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_141, L_142, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_140 = L_143;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3609>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3624>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_144 = ___9_outB;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_145 = V_5;
 		int32_t L_146 = V_17;
@@ -32514,20 +32692,20 @@ IL_0244:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_147;
 		L_147 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_145, L_146, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_144 = L_147;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3610>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3625>
 		return (bool)1;
 	}
 
 IL_029a:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3604>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3619>
 		int32_t L_148 = V_17;
 		V_17 = ((int32_t)il2cpp_codegen_add(L_148, 1));
 	}
 
 IL_02a0:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3604>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3619>
 		int32_t L_149 = V_17;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_150 = V_5;
 		NullCheck(L_150);
@@ -32539,14 +32717,14 @@ IL_02a0:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3602>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3617>
 		int32_t L_152 = V_16;
 		V_16 = ((int32_t)il2cpp_codegen_add(L_152, 1));
 	}
 
 IL_02b1:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3602>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3617>
 		int32_t L_153 = V_16;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_154 = V_5;
 		NullCheck(L_154);
@@ -32558,14 +32736,14 @@ IL_02b1:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3616>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3631>
 		V_18 = 0;
 		goto IL_031c;
 	}
 
 IL_02c1:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3618>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3633>
 		int32_t L_156 = V_18;
 		V_19 = ((int32_t)il2cpp_codegen_add(L_156, 1));
 		goto IL_030b;
@@ -32573,7 +32751,7 @@ IL_02c1:
 
 IL_02c9:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3620>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3635>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_157 = V_5;
 		int32_t L_158 = V_18;
 		NullCheck(L_157);
@@ -32593,7 +32771,7 @@ IL_02c9:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3622>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3637>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_164 = ___8_outA;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_165 = V_5;
 		int32_t L_166 = V_18;
@@ -32601,7 +32779,7 @@ IL_02c9:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_167;
 		L_167 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_165, L_166, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_164 = L_167;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3623>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3638>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_168 = ___9_outB;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_169 = V_5;
 		int32_t L_170 = V_19;
@@ -32609,20 +32787,20 @@ IL_02c9:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_171;
 		L_171 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_169, L_170, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_168 = L_171;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3624>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3639>
 		return (bool)1;
 	}
 
 IL_0305:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3618>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3633>
 		int32_t L_172 = V_19;
 		V_19 = ((int32_t)il2cpp_codegen_add(L_172, 1));
 	}
 
 IL_030b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3618>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3633>
 		int32_t L_173 = V_19;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_174 = V_5;
 		NullCheck(L_174);
@@ -32634,14 +32812,14 @@ IL_030b:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3616>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3631>
 		int32_t L_176 = V_18;
 		V_18 = ((int32_t)il2cpp_codegen_add(L_176, 1));
 	}
 
 IL_031c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3616>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3631>
 		int32_t L_177 = V_18;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_178 = V_5;
 		NullCheck(L_178);
@@ -32653,11 +32831,11 @@ IL_031c:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3630>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3645>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56577
+// Method Definition Index: 56596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_AreInSameQuadrant_mC6688C1ABF3661FCB8A2B81A4E0045363C2A2CE9 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_origin, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32677,7 +32855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_AreInSameQuadrant_mC
 	int32_t G_B12_0 = 0;
 	int32_t G_B12_1 = 0;
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3635>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3650>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_a), NULL);
 		int32_t L_1;
@@ -32699,7 +32877,7 @@ IL_0013:
 
 IL_0014:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3636>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3651>
 		int32_t L_2;
 		L_2 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline((&___0_a), NULL);
 		int32_t L_3;
@@ -32726,7 +32904,7 @@ IL_0027:
 IL_0028:
 	{
 		V_0 = G_B6_0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3637>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3652>
 		int32_t L_4;
 		L_4 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___1_b), NULL);
 		int32_t L_5;
@@ -32753,7 +32931,7 @@ IL_003c:
 IL_003d:
 	{
 		V_1 = G_B9_0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3638>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3653>
 		int32_t L_6;
 		L_6 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline((&___1_b), NULL);
 		int32_t L_7;
@@ -32780,7 +32958,7 @@ IL_0051:
 IL_0052:
 	{
 		V_2 = G_B12_0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3639>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3654>
 		int32_t L_8 = V_1;
 		if ((!(((uint32_t)G_B12_1) == ((uint32_t)L_8))))
 		{
@@ -32798,7 +32976,7 @@ IL_005b:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56578
+// Method Definition Index: 56597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsLayoutSolvable_mDDA313C6F318212E29F4B9068C8CA57FC98A378C (int32_t ___0_width, int32_t ___1_height, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_targetPos, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___3_bridgePos, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___4_dataList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___5_hazardList, bool ___6_adjacentBridgeOnly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -32808,7 +32986,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsLayoutSolvable_mDD
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3655>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3670>
 		int32_t L_0 = ___0_width;
 		int32_t L_1 = ___1_height;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_2 = ___2_targetPos;
@@ -32822,7 +33000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsLayoutSolvable_mDD
 		return L_7;
 	}
 }
-// Method Definition Index: 56579
+// Method Definition Index: 56598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsLayoutSolvable_mB947D403FA2C687C4E9728D0FC760034C1B2CFE0 (int32_t ___0_width, int32_t ___1_height, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_targetPos, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___3_bridgePos, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___4_dataList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___5_hazardList, bool ___6_adjacentBridgeOnly, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___7_pillarList, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -32915,7 +33093,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsLayoutSolvable_mB9
 		(&V_0)->___width = L_0;
 		int32_t L_1 = ___1_height;
 		(&V_0)->___height = L_1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3672>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3687>
 		U3CU3Ec__DisplayClass227_0_t1843F6483A091A98C30A10935806EDBB02C2BFC9 L_2 = V_0;
 		int32_t L_3 = L_2.___width;
 		if ((((int32_t)L_3) <= ((int32_t)0)))
@@ -32948,13 +33126,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsLayoutSolvable_mB9
 
 IL_002a:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3674>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3689>
 		return (bool)0;
 	}
 
 IL_002c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3679>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3694>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_8 = ___2_targetPos;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		bool L_9;
@@ -32987,31 +33165,31 @@ IL_002c:
 
 IL_0049:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3681>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3696>
 		return (bool)0;
 	}
 
 IL_004b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3684>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3699>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_15 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_15, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_1 = L_15;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3685>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3700>
 		V_8 = 0;
 		goto IL_0092;
 	}
 
 IL_0056:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3687>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3702>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_16 = ___5_hazardList;
 		int32_t L_17 = V_8;
 		NullCheck(L_16);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_18;
 		L_18 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_16, L_17, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_9 = L_18;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3688>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3703>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_19 = V_9;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		bool L_20;
@@ -33055,20 +33233,20 @@ IL_0056:
 
 IL_008a:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3690>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3705>
 		return (bool)0;
 	}
 
 IL_008c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3685>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3700>
 		int32_t L_30 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_0092:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3685>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3700>
 		int32_t L_31 = V_8;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_32 = ___5_hazardList;
 		NullCheck(L_32);
@@ -33080,7 +33258,7 @@ IL_0092:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3694>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3709>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_34 = ___7_pillarList;
 		if (!L_34)
 		{
@@ -33088,21 +33266,21 @@ IL_0092:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3696>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3711>
 		V_10 = 0;
 		goto IL_00e2;
 	}
 
 IL_00a6:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3698>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3713>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_35 = ___7_pillarList;
 		int32_t L_36 = V_10;
 		NullCheck(L_35);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_37;
 		L_37 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_35, L_36, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_11 = L_37;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3699>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3714>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_38 = V_11;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		bool L_39;
@@ -33146,20 +33324,20 @@ IL_00a6:
 
 IL_00da:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3701>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3716>
 		return (bool)0;
 	}
 
 IL_00dc:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3696>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3711>
 		int32_t L_49 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_00e2:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3696>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3711>
 		int32_t L_50 = V_10;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_51 = ___7_pillarList;
 		NullCheck(L_51);
@@ -33173,25 +33351,25 @@ IL_00e2:
 
 IL_00ed:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3706>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3721>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_53 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_53, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_2 = L_53;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3707>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3722>
 		V_12 = 0;
 		goto IL_013e;
 	}
 
 IL_00f8:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3709>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3724>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_54 = ___4_dataList;
 		int32_t L_55 = V_12;
 		NullCheck(L_54);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_56;
 		L_56 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_54, L_55, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_13 = L_56;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3710>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3725>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_57 = V_13;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		bool L_58;
@@ -33246,20 +33424,20 @@ IL_00f8:
 
 IL_0136:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3712>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3727>
 		return (bool)0;
 	}
 
 IL_0138:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3707>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3722>
 		int32_t L_71 = V_12;
 		V_12 = ((int32_t)il2cpp_codegen_add(L_71, 1));
 	}
 
 IL_013e:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3707>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3722>
 		int32_t L_72 = V_12;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_73 = ___4_dataList;
 		NullCheck(L_73);
@@ -33271,20 +33449,20 @@ IL_013e:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3717>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3732>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_75 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_75, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_3 = L_75;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3718>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3733>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_76 = (Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875*)il2cpp_codegen_object_new(Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875_il2cpp_TypeInfo_var);
 		Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E(L_76, Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E_RuntimeMethod_var);
 		V_4 = L_76;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3719>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3734>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_77 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_78 = ___3_bridgePos;
 		NullCheck(L_77);
 		Queue_1_Enqueue_m8507576A07092ADD61289B4C7F248A6C94944EFB(L_77, L_78, Queue_1_Enqueue_m8507576A07092ADD61289B4C7F248A6C94944EFB_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3720>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3735>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_79 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_80 = ___3_bridgePos;
 		NullCheck(L_79);
@@ -33295,20 +33473,20 @@ IL_013e:
 
 IL_0168:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3724>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3739>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_82 = V_4;
 		NullCheck(L_82);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_83;
 		L_83 = Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB(L_82, Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB_RuntimeMethod_var);
 		V_14 = L_83;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3725>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3740>
 		V_15 = 0;
 		goto IL_01cc;
 	}
 
 IL_0176:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3727>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3742>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_84 = V_14;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_85 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -33319,7 +33497,7 @@ IL_0176:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_89;
 		L_89 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_84, L_88, NULL);
 		V_16 = L_89;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3728>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3743>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_90 = V_16;
 		bool L_91;
 		L_91 = BridgePuzzleManager_U3CIsLayoutSolvableU3Eg__InBoundsU7C227_0_mFCAFC3F34359F2C1494C8DFC7870C1E434F51992(L_90, (&V_0), NULL);
@@ -33361,13 +33539,13 @@ IL_0176:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3733>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3748>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_101 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_102 = V_16;
 		NullCheck(L_101);
 		bool L_103;
 		L_103 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_101, L_102, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3734>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3749>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_104 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_105 = V_16;
 		NullCheck(L_104);
@@ -33376,14 +33554,14 @@ IL_0176:
 
 IL_01c6:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3725>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3740>
 		int32_t L_106 = V_15;
 		V_15 = ((int32_t)il2cpp_codegen_add(L_106, 1));
 	}
 
 IL_01cc:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3725>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3740>
 		int32_t L_107 = V_15;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_108 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -33396,7 +33574,7 @@ IL_01cc:
 
 IL_01d7:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3722>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3737>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_109 = V_4;
 		NullCheck(L_109);
 		int32_t L_110;
@@ -33407,16 +33585,16 @@ IL_01d7:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3738>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3753>
 		V_5 = 0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3739>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3754>
 		V_17 = 0;
 		goto IL_0213;
 	}
 
 IL_01e9:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3741>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3756>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_111 = ___2_targetPos;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_112 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -33427,7 +33605,7 @@ IL_01e9:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_116;
 		L_116 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_111, L_115, NULL);
 		V_18 = L_116;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3742>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3757>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_117 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_118 = V_18;
 		NullCheck(L_117);
@@ -33439,21 +33617,21 @@ IL_01e9:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3744>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3759>
 		int32_t L_120 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_120, 1));
 	}
 
 IL_020d:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3739>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3754>
 		int32_t L_121 = V_17;
 		V_17 = ((int32_t)il2cpp_codegen_add(L_121, 1));
 	}
 
 IL_0213:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3739>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3754>
 		int32_t L_122 = V_17;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_123 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -33464,7 +33642,7 @@ IL_0213:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3748>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3763>
 		int32_t L_124 = V_5;
 		if ((((int32_t)L_124) >= ((int32_t)2)))
 		{
@@ -33472,22 +33650,22 @@ IL_0213:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3750>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3765>
 		return (bool)0;
 	}
 
 IL_0225:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3754>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3769>
 		V_6 = (bool)0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3755>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3770>
 		V_19 = 0;
 		goto IL_029e;
 	}
 
 IL_022d:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3757>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3772>
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_125 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___EightDirections;
 		int32_t L_126 = V_19;
@@ -33495,13 +33673,13 @@ IL_022d:
 		int32_t L_127 = L_126;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_128 = (L_125)->GetAt(static_cast<il2cpp_array_size_t>(L_127));
 		V_20 = L_128;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3758>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3773>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_129 = ___2_targetPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_130 = V_20;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_131;
 		L_131 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_129, L_130, NULL);
 		V_21 = L_131;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3759>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3774>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_132 = ___2_targetPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_133 = V_20;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_134;
@@ -33509,9 +33687,9 @@ IL_022d:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_135;
 		L_135 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_132, L_134, NULL);
 		V_22 = L_135;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3760>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3761>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3762>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3775>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3776>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3777>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_136 = V_21;
 		bool L_137;
 		L_137 = BridgePuzzleManager_U3CIsLayoutSolvableU3Eg__InBoundsU7C227_0_mFCAFC3F34359F2C1494C8DFC7870C1E434F51992(L_136, (&V_0), NULL);
@@ -33575,22 +33753,22 @@ IL_022d:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3764>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3779>
 		V_6 = (bool)1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3765>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3780>
 		goto IL_02a9;
 	}
 
 IL_0298:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3755>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3770>
 		int32_t L_152 = V_19;
 		V_19 = ((int32_t)il2cpp_codegen_add(L_152, 1));
 	}
 
 IL_029e:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3755>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3770>
 		int32_t L_153 = V_19;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_154 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___EightDirections;
@@ -33603,7 +33781,7 @@ IL_029e:
 
 IL_02a9:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3769>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3784>
 		bool L_155 = V_6;
 		if (L_155)
 		{
@@ -33611,13 +33789,13 @@ IL_02a9:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3771>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3786>
 		return (bool)0;
 	}
 
 IL_02af:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3775>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3790>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_156 = V_2;
 		NullCheck(L_156);
 		Enumerator_tCE902EED9262869C7CEE5CEB7EDE635B7E0C7E01 L_157;
@@ -33642,11 +33820,11 @@ FINALLY_03f4:
 
 IL_02bc_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3775>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3790>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_158;
 				L_158 = Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_inline((&V_23), Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_RuntimeMethod_var);
 				V_24 = L_158;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3777>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3792>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_159 = V_24;
 				U3CU3Ec__DisplayClass227_0_t1843F6483A091A98C30A10935806EDBB02C2BFC9 L_160 = V_0;
 				int32_t L_161 = L_160.___width;
@@ -33661,14 +33839,14 @@ IL_02bc_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3779>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3794>
 				V_28 = (bool)0;
 				goto IL_0573;
 			}
 
 IL_02e2_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3782>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3797>
 				HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_165 = V_3;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_166 = V_24;
 				NullCheck(L_165);
@@ -33680,23 +33858,23 @@ IL_02e2_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3784>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3799>
 				V_28 = (bool)0;
 				goto IL_0573;
 			}
 
 IL_02f4_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3787>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3802>
 				V_25 = 0;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3788>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3803>
 				V_29 = 0;
 				goto IL_0346_1;
 			}
 
 IL_02fc_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3790>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3805>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_168 = V_24;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_169 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -33707,7 +33885,7 @@ IL_02fc_1:
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_173;
 				L_173 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_168, L_172, NULL);
 				V_30 = L_173;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3791>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3806>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_174 = V_30;
 				bool L_175;
 				L_175 = BridgePuzzleManager_U3CIsLayoutSolvableU3Eg__InBoundsU7C227_0_mFCAFC3F34359F2C1494C8DFC7870C1E434F51992(L_174, (&V_0), NULL);
@@ -33749,21 +33927,21 @@ IL_02fc_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3793>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3808>
 				int32_t L_185 = V_25;
 				V_25 = ((int32_t)il2cpp_codegen_add(L_185, 1));
 			}
 
 IL_0340_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3788>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3803>
 				int32_t L_186 = V_29;
 				V_29 = ((int32_t)il2cpp_codegen_add(L_186, 1));
 			}
 
 IL_0346_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3788>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3803>
 				int32_t L_187 = V_29;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_188 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -33774,16 +33952,16 @@ IL_0346_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3798>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3813>
 				V_26 = 0;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3799>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3814>
 				V_31 = 0;
 				goto IL_038f_1;
 			}
 
 IL_0359_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3801>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3816>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_189 = V_24;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_190 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___EightDirections;
@@ -33794,7 +33972,7 @@ IL_0359_1:
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_194;
 				L_194 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_189, L_193, NULL);
 				V_32 = L_194;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3802>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3817>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_195 = V_32;
 				bool L_196;
 				L_196 = BridgePuzzleManager_U3CIsLayoutSolvableU3Eg__InBoundsU7C227_0_mFCAFC3F34359F2C1494C8DFC7870C1E434F51992(L_195, (&V_0), NULL);
@@ -33817,21 +33995,21 @@ IL_0359_1:
 
 IL_0383_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3804>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3819>
 				int32_t L_200 = V_26;
 				V_26 = ((int32_t)il2cpp_codegen_add(L_200, 1));
 			}
 
 IL_0389_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3799>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3814>
 				int32_t L_201 = V_31;
 				V_31 = ((int32_t)il2cpp_codegen_add(L_201, 1));
 			}
 
 IL_038f_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3799>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3814>
 				int32_t L_202 = V_31;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_203 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___EightDirections;
@@ -33842,7 +34020,7 @@ IL_038f_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3808>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3823>
 				int32_t L_204 = V_26;
 				if ((((int32_t)L_204) < ((int32_t)5)))
 				{
@@ -33850,16 +34028,16 @@ IL_038f_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3810>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3825>
 				V_28 = (bool)0;
 				goto IL_0573;
 			}
 
 IL_03a7_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3813>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3828>
 				V_27 = (bool)0;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3814>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3829>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_205 = V_24;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_206 = ___3_bridgePos;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
@@ -33871,7 +34049,7 @@ IL_03a7_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3816>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3831>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_208 = ___3_bridgePos;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_209 = ___3_bridgePos;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_210 = V_24;
@@ -33879,7 +34057,7 @@ IL_03a7_1:
 				L_211 = Vector2Int_op_Subtraction_m5C9A4D049F8EE288878F37C991CA1BBB738D8059_inline(L_209, L_210, NULL);
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_212;
 				L_212 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_208, L_211, NULL);
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3817>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3832>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_213 = ___2_targetPos;
 				bool L_214;
 				L_214 = Vector2Int_op_Equality_mD80F6ED22EA1200C4F408440D02FE61388C7D6BA_inline(L_212, L_213, NULL);
@@ -33889,13 +34067,13 @@ IL_03a7_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3819>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3834>
 				V_27 = (bool)1;
 			}
 
 IL_03cd_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3823>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3838>
 				int32_t L_215 = V_25;
 				if (!L_215)
 				{
@@ -33926,14 +34104,14 @@ IL_03cd_1:
 
 IL_03de_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3825>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3840>
 				V_28 = (bool)0;
 				goto IL_0573;
 			}
 
 IL_03e6_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3775>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3790>
 				bool L_219;
 				L_219 = Enumerator_MoveNext_m47F0E9DE690411C35D942E12B21CE80E7045CBCB((&V_23), Enumerator_MoveNext_m47F0E9DE690411C35D942E12B21CE80E7045CBCB_RuntimeMethod_var);
 				if (L_219)
@@ -33953,29 +34131,29 @@ IL_03e6_1:
 
 IL_0402:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3830>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3845>
 		V_7 = (bool)1;
 		goto IL_0559;
 	}
 
 IL_040a:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3833>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3848>
 		V_7 = (bool)0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3835>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3850>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_220 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_220, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_33 = L_220;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3836>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3851>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_221 = (Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875*)il2cpp_codegen_object_new(Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875_il2cpp_TypeInfo_var);
 		Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E(L_221, Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E_RuntimeMethod_var);
 		V_34 = L_221;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3837>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3852>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_222 = V_34;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_223 = ___3_bridgePos;
 		NullCheck(L_222);
 		Queue_1_Enqueue_m8507576A07092ADD61289B4C7F248A6C94944EFB(L_222, L_223, Queue_1_Enqueue_m8507576A07092ADD61289B4C7F248A6C94944EFB_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3838>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3853>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_224 = V_33;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_225 = ___3_bridgePos;
 		NullCheck(L_224);
@@ -33986,20 +34164,20 @@ IL_040a:
 
 IL_042e:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3842>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3857>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_227 = V_34;
 		NullCheck(L_227);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_228;
 		L_228 = Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB(L_227, Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB_RuntimeMethod_var);
 		V_36 = L_228;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3843>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3858>
 		V_37 = 0;
 		goto IL_049e;
 	}
 
 IL_043c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3845>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3860>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_229 = V_36;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_230 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -34010,7 +34188,7 @@ IL_043c:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_234;
 		L_234 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_229, L_233, NULL);
 		V_38 = L_234;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3846>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3861>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_235 = V_38;
 		bool L_236;
 		L_236 = BridgePuzzleManager_U3CIsLayoutSolvableU3Eg__InBoundsU7C227_0_mFCAFC3F34359F2C1494C8DFC7870C1E434F51992(L_235, (&V_0), NULL);
@@ -34063,13 +34241,13 @@ IL_043c:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3851>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3866>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_249 = V_33;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_250 = V_38;
 		NullCheck(L_249);
 		bool L_251;
 		L_251 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_249, L_250, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3852>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3867>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_252 = V_34;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_253 = V_38;
 		NullCheck(L_252);
@@ -34078,14 +34256,14 @@ IL_043c:
 
 IL_0498:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3843>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3858>
 		int32_t L_254 = V_37;
 		V_37 = ((int32_t)il2cpp_codegen_add(L_254, 1));
 	}
 
 IL_049e:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3843>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3858>
 		int32_t L_255 = V_37;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_256 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -34098,7 +34276,7 @@ IL_049e:
 
 IL_04a9:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3840>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3855>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_257 = V_34;
 		NullCheck(L_257);
 		int32_t L_258;
@@ -34109,11 +34287,11 @@ IL_04a9:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3857>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3872>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_259 = (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)il2cpp_codegen_object_new(List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D_il2cpp_TypeInfo_var);
 		List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF(L_259, List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF_RuntimeMethod_var);
 		V_35 = L_259;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3858>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3873>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_260 = V_2;
 		NullCheck(L_260);
 		Enumerator_tCE902EED9262869C7CEE5CEB7EDE635B7E0C7E01 L_261;
@@ -34138,18 +34316,18 @@ FINALLY_0518:
 
 IL_04c7_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3858>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3873>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_262;
 				L_262 = Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_inline((&V_23), Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_RuntimeMethod_var);
 				V_39 = L_262;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3860>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3875>
 				V_40 = 0;
 				goto IL_0502_1;
 			}
 
 IL_04d5_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3862>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3877>
 				HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_263 = V_33;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_264 = V_39;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
@@ -34169,25 +34347,25 @@ IL_04d5_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3864>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3879>
 				List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_271 = V_35;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_272 = V_39;
 				NullCheck(L_271);
 				List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_271, L_272, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3865>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3880>
 				goto IL_050d_1;
 			}
 
 IL_04fc_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3860>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3875>
 				int32_t L_273 = V_40;
 				V_40 = ((int32_t)il2cpp_codegen_add(L_273, 1));
 			}
 
 IL_0502_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3860>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3875>
 				int32_t L_274 = V_40;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_275 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -34200,7 +34378,7 @@ IL_0502_1:
 
 IL_050d_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3858>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3873>
 				bool L_276;
 				L_276 = Enumerator_MoveNext_m47F0E9DE690411C35D942E12B21CE80E7045CBCB((&V_23), Enumerator_MoveNext_m47F0E9DE690411C35D942E12B21CE80E7045CBCB_RuntimeMethod_var);
 				if (L_276)
@@ -34220,7 +34398,7 @@ IL_050d_1:
 
 IL_0526:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3870>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3885>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_277 = V_35;
 		NullCheck(L_277);
 		int32_t L_278;
@@ -34231,14 +34409,14 @@ IL_0526:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3872>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3887>
 		V_41 = 0;
 		goto IL_054b;
 	}
 
 IL_0535:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3874>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3889>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_279 = V_2;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_280 = V_35;
 		int32_t L_281 = V_41;
@@ -34248,14 +34426,14 @@ IL_0535:
 		NullCheck(L_279);
 		bool L_283;
 		L_283 = HashSet_1_Remove_mCCF6A3C3379839374CC8D2E71D821EEF84FA80AB(L_279, L_282, HashSet_1_Remove_mCCF6A3C3379839374CC8D2E71D821EEF84FA80AB_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3872>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3887>
 		int32_t L_284 = V_41;
 		V_41 = ((int32_t)il2cpp_codegen_add(L_284, 1));
 	}
 
 IL_054b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3872>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3887>
 		int32_t L_285 = V_41;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_286 = V_35;
 		NullCheck(L_286);
@@ -34267,13 +34445,13 @@ IL_054b:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3876>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3891>
 		V_7 = (bool)1;
 	}
 
 IL_0559:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3831>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3846>
 		bool L_288 = V_7;
 		if (!L_288)
 		{
@@ -34293,7 +34471,7 @@ IL_0559:
 
 IL_0569:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3880>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3895>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_291 = V_2;
 		NullCheck(L_291);
 		int32_t L_292;
@@ -34303,16 +34481,16 @@ IL_0569:
 
 IL_0573:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3881>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3896>
 		bool L_293 = V_28;
 		return L_293;
 	}
 }
-// Method Definition Index: 56580
+// Method Definition Index: 56599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_IsCornerCell_m369F4BE24456BB55FC39BCFDBBE1E19B385F0864 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, int32_t ___1_width, int32_t ___2_height, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3888>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3903>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_pos), NULL);
 		if (!L_0)
@@ -34356,7 +34534,7 @@ IL_002d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56581
+// Method Definition Index: 56600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_BuildFallbackSolvableLayout_m368015940F19904C22DB75F6D72D18192ED23E2A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___0_candidates, int32_t ___1_dataCount, int32_t ___2_hazardCount, int32_t ___3_pillarCount, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___4_outData, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___5_outHazards, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___6_outPillars, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -34385,37 +34563,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_BuildFallbackSolvabl
 	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3900>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3915>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_0 = ___4_outData;
 		NullCheck(L_0);
 		List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_inline(L_0, List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3901>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3916>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_1 = ___5_outHazards;
 		NullCheck(L_1);
 		List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_inline(L_1, List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3902>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3917>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_2 = ___6_outPillars;
 		NullCheck(L_2);
 		List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_inline(L_2, List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3905>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3920>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_3 = ___0_candidates;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_4 = (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)il2cpp_codegen_object_new(List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D_il2cpp_TypeInfo_var);
 		List_1__ctor_m4B0BCC3798E3518F875AF4670048DD9F329FE73B(L_4, L_3, List_1__ctor_m4B0BCC3798E3518F875AF4670048DD9F329FE73B_RuntimeMethod_var);
 		V_0 = L_4;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3906>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3921>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_5 = V_0;
 		Comparison_1_tB7D0BE8AEE7B5E137427A69D38BAA20B4CEB9962* L_6 = (Comparison_1_tB7D0BE8AEE7B5E137427A69D38BAA20B4CEB9962*)il2cpp_codegen_object_new(Comparison_1_tB7D0BE8AEE7B5E137427A69D38BAA20B4CEB9962_il2cpp_TypeInfo_var);
 		Comparison_1__ctor_m7B1C4B259546E9F51CE32E39DD642C24767CF496(L_6, __this, (intptr_t)((void*)BridgePuzzleManager_U3CBuildFallbackSolvableLayoutU3Eb__229_0_m1D08FDA40DFA401480135FFC39894CE59E0B3643_RuntimeMethod_var), NULL);
 		NullCheck(L_5);
 		List_1_Sort_m1D7F842399BE58A64B203BC4B0D419CADB750266(L_5, L_6, List_1_Sort_m1D7F842399BE58A64B203BC4B0D419CADB750266_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3908>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3923>
 		V_1 = 0;
 		goto IL_0068;
 	}
 
 IL_0032:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3910>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3925>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_7 = V_0;
 		int32_t L_8 = V_1;
 		NullCheck(L_7);
@@ -34438,7 +34616,7 @@ IL_0032:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3915>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3930>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_15 = ___4_outData;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_16 = V_0;
 		int32_t L_17 = V_1;
@@ -34451,14 +34629,14 @@ IL_0032:
 
 IL_0064:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3908>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3923>
 		int32_t L_19 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0068:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3908>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3923>
 		int32_t L_20 = V_1;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_21 = V_0;
 		NullCheck(L_21);
@@ -34483,7 +34661,7 @@ IL_0068:
 
 IL_007b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3919>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3934>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_26 = V_0;
 		NullCheck(L_26);
 		int32_t L_27;
@@ -34494,14 +34672,14 @@ IL_007b:
 
 IL_0086:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3921>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3936>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_28 = V_0;
 		int32_t L_29 = V_2;
 		NullCheck(L_28);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_30;
 		L_30 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_28, L_29, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_3 = L_30;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3922>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3937>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_31 = ___4_outData;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_32 = V_3;
 		NullCheck(L_31);
@@ -34513,12 +34691,12 @@ IL_0086:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3927>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3942>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_34 = ___5_outHazards;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_35 = V_3;
 		NullCheck(L_34);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_34, L_35, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3928>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3943>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_36 = __this->___gridManager;
 		NullCheck(L_36);
 		int32_t L_37;
@@ -34542,7 +34720,7 @@ IL_0086:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3930>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3945>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_47 = ___5_outHazards;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_48 = ___5_outHazards;
 		NullCheck(L_48);
@@ -34554,14 +34732,14 @@ IL_0086:
 
 IL_00e5:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3919>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3934>
 		int32_t L_50 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_50, 1));
 	}
 
 IL_00e9:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3919>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3934>
 		int32_t L_51 = V_2;
 		if ((((int32_t)L_51) < ((int32_t)0)))
 		{
@@ -34582,7 +34760,7 @@ IL_00e9:
 
 IL_00f7:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3935>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3950>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_55 = V_0;
 		NullCheck(L_55);
 		int32_t L_56;
@@ -34593,14 +34771,14 @@ IL_00f7:
 
 IL_0103:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3937>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3952>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_57 = V_0;
 		int32_t L_58 = V_4;
 		NullCheck(L_57);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_59;
 		L_59 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_57, L_58, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		V_5 = L_59;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3938>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3953>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_60 = ___4_outData;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_61 = V_5;
 		NullCheck(L_60);
@@ -34623,12 +34801,12 @@ IL_0103:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3943>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3958>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_66 = ___6_outPillars;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_67 = V_5;
 		NullCheck(L_66);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_66, L_67, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3944>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3959>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_68 = __this->___gridManager;
 		NullCheck(L_68);
 		int32_t L_69;
@@ -34652,7 +34830,7 @@ IL_0103:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3946>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3961>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_79 = ___6_outPillars;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_80 = ___6_outPillars;
 		NullCheck(L_80);
@@ -34664,14 +34842,14 @@ IL_0103:
 
 IL_0171:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3935>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3950>
 		int32_t L_82 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_subtract(L_82, 1));
 	}
 
 IL_0177:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3935>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3950>
 		int32_t L_83 = V_4;
 		if ((((int32_t)L_83) < ((int32_t)0)))
 		{
@@ -34692,11 +34870,11 @@ IL_0177:
 
 IL_018a:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3949>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3964>
 		return;
 	}
 }
-// Method Definition Index: 56582
+// Method Definition Index: 56601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickValidTimeBonusCell_m4B019AAABD814074B706CE14C039DC33D7AB32B2 (int32_t ___0_width, int32_t ___1_height, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_targetPos, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___3_bridgePos, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___4_dataList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___5_hazardList, int32_t ___6_minChebyshevFromBridge, int32_t ___7_minChebyshevFromTarget, int32_t ___8_preferredMinSteps, int32_t ___9_preferredMaxSteps, bool ___10_strictAvoidDataInPath, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___11_chosenPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -34706,21 +34884,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickValidTimeBonu
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3970>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3971>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3972>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3973>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3974>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3975>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3976>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3977>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3978>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3979>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3980>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3981>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3982>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3983>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3984>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3985>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3986>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3987>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3988>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3989>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3990>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3991>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3992>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3993>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3994>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3995>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3996>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3997>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3998>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3999>
 		int32_t L_0 = ___0_width;
 		int32_t L_1 = ___1_height;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_2 = ___2_targetPos;
@@ -34739,7 +34917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickValidTimeBonu
 		return L_12;
 	}
 }
-// Method Definition Index: 56583
+// Method Definition Index: 56602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickValidTimeBonusCell_mE35E9BD3EF42E2CAD61669DB9335A6DF2B561313 (int32_t ___0_width, int32_t ___1_height, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___2_targetPos, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___3_bridgePos, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___4_dataList, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___5_hazardList, int32_t ___6_minChebyshevFromBridge, int32_t ___7_minChebyshevFromTarget, int32_t ___8_preferredMinSteps, int32_t ___9_preferredMaxSteps, bool ___10_strictAvoidDataInPath, List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* ___11_extraBlockedList, Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* ___12_rng, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___13_chosenPos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -34810,13 +34988,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickValidTimeBonu
 		(&V_0)->___width = L_0;
 		int32_t L_1 = ___1_height;
 		(&V_0)->___height = L_1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4006>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4021>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_2 = ___13_chosenPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_3), (-1), (-1), NULL);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_2 = L_3;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4007>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4022>
 		U3CU3Ec__DisplayClass231_0_tBB1DCEE457BF08E1863B4C8D574A7288572EF2DC L_4 = V_0;
 		int32_t L_5 = L_4.___width;
 		if ((((int32_t)L_5) <= ((int32_t)0)))
@@ -34835,17 +35013,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TryPickValidTimeBonu
 
 IL_0030:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4009>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4024>
 		return (bool)0;
 	}
 
 IL_0032:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4014>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4029>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_8 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_8, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_1 = L_8;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4015>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4030>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_9 = ___5_hazardList;
 		if (!L_9)
 		{
@@ -34853,14 +35031,14 @@ IL_0032:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4017>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4032>
 		V_9 = 0;
 		goto IL_0057;
 	}
 
 IL_0041:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4017>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4032>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_10 = V_1;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_11 = ___5_hazardList;
 		int32_t L_12 = V_9;
@@ -34870,14 +35048,14 @@ IL_0041:
 		NullCheck(L_10);
 		bool L_14;
 		L_14 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_10, L_13, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4017>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4032>
 		int32_t L_15 = V_9;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0057:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4017>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4032>
 		int32_t L_16 = V_9;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_17 = ___5_hazardList;
 		NullCheck(L_17);
@@ -34891,7 +35069,7 @@ IL_0057:
 
 IL_0062:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4019>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4034>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_19 = ___11_extraBlockedList;
 		if (!L_19)
 		{
@@ -34899,14 +35077,14 @@ IL_0062:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4021>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4036>
 		V_10 = 0;
 		goto IL_0081;
 	}
 
 IL_006b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4021>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4036>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_20 = V_1;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_21 = ___11_extraBlockedList;
 		int32_t L_22 = V_10;
@@ -34916,14 +35094,14 @@ IL_006b:
 		NullCheck(L_20);
 		bool L_24;
 		L_24 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_20, L_23, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4021>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4036>
 		int32_t L_25 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_0081:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4021>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4036>
 		int32_t L_26 = V_10;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_27 = ___11_extraBlockedList;
 		NullCheck(L_27);
@@ -34937,11 +35115,11 @@ IL_0081:
 
 IL_008c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4024>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4039>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_29 = (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406*)il2cpp_codegen_object_new(HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB(L_29, HashSet_1__ctor_m0E27874668BB3B3160062D69799276CFEF8072AB_RuntimeMethod_var);
 		V_2 = L_29;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4025>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4040>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_30 = ___4_dataList;
 		if (!L_30)
 		{
@@ -34949,14 +35127,14 @@ IL_008c:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4027>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4042>
 		V_11 = 0;
 		goto IL_00b1;
 	}
 
 IL_009b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4027>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4042>
 		HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* L_31 = V_2;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_32 = ___4_dataList;
 		int32_t L_33 = V_11;
@@ -34966,14 +35144,14 @@ IL_009b:
 		NullCheck(L_31);
 		bool L_35;
 		L_35 = HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6(L_31, L_34, HashSet_1_Add_m517B9238E386530A854B4286891358CC8327A7B6_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4027>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4042>
 		int32_t L_36 = V_11;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_36, 1));
 	}
 
 IL_00b1:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4027>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4042>
 		int32_t L_37 = V_11;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_38 = ___4_dataList;
 		NullCheck(L_38);
@@ -34987,20 +35165,20 @@ IL_00b1:
 
 IL_00bc:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4031>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4046>
 		Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C* L_40 = (Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C*)il2cpp_codegen_object_new(Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mDC4BBC66BF050369D1F9D1C6365EECDFA1BC0745(L_40, Dictionary_2__ctor_mDC4BBC66BF050369D1F9D1C6365EECDFA1BC0745_RuntimeMethod_var);
 		V_3 = L_40;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4032>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4047>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_41 = (Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875*)il2cpp_codegen_object_new(Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875_il2cpp_TypeInfo_var);
 		Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E(L_41, Queue_1__ctor_m262194FC7D76E5DB95E022130A30E64125C0A90E_RuntimeMethod_var);
 		V_4 = L_41;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4033>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4048>
 		Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C* L_42 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_43 = ___3_bridgePos;
 		NullCheck(L_42);
 		Dictionary_2_set_Item_m10094B65E19E231467C653D3E313C27AEF934258(L_42, L_43, 0, Dictionary_2_set_Item_m10094B65E19E231467C653D3E313C27AEF934258_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4034>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4049>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_44 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_45 = ___3_bridgePos;
 		NullCheck(L_44);
@@ -35010,27 +35188,27 @@ IL_00bc:
 
 IL_00de:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4038>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4053>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_46 = V_4;
 		NullCheck(L_46);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_47;
 		L_47 = Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB(L_46, Queue_1_Dequeue_mD30377AD154F6A542F280578B393102A1D5378EB_RuntimeMethod_var);
 		V_12 = L_47;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4039>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4054>
 		Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C* L_48 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_49 = V_12;
 		NullCheck(L_48);
 		int32_t L_50;
 		L_50 = Dictionary_2_get_Item_m806F46E70DF18CEF0D1AE872DD7E04DBBA5CF1EF(L_48, L_49, Dictionary_2_get_Item_m806F46E70DF18CEF0D1AE872DD7E04DBBA5CF1EF_RuntimeMethod_var);
 		V_13 = ((int32_t)il2cpp_codegen_add(L_50, 1));
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4041>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4056>
 		V_14 = 0;
 		goto IL_015d;
 	}
 
 IL_00f8:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4043>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4058>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_51 = V_12;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_52 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -35041,7 +35219,7 @@ IL_00f8:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_56;
 		L_56 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_51, L_55, NULL);
 		V_15 = L_56;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4044>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4059>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_57 = V_15;
 		bool L_58;
 		L_58 = BridgePuzzleManager_U3CTryPickValidTimeBonusCellU3Eg__InBoundsU7C231_0_m8DC0FEE6F3A6FBE1AD8A0AC99E01F0E5B117893B(L_57, (&V_0), NULL);
@@ -35083,7 +35261,7 @@ IL_00f8:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4049>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4064>
 		bool L_68 = ___10_strictAvoidDataInPath;
 		if (!L_68)
 		{
@@ -35104,13 +35282,13 @@ IL_00f8:
 
 IL_0144:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4054>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4069>
 		Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C* L_72 = V_3;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_73 = V_15;
 		int32_t L_74 = V_13;
 		NullCheck(L_72);
 		Dictionary_2_set_Item_m10094B65E19E231467C653D3E313C27AEF934258(L_72, L_73, L_74, Dictionary_2_set_Item_m10094B65E19E231467C653D3E313C27AEF934258_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4055>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4070>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_75 = V_4;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_76 = V_15;
 		NullCheck(L_75);
@@ -35119,14 +35297,14 @@ IL_0144:
 
 IL_0157:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4041>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4056>
 		int32_t L_77 = V_14;
 		V_14 = ((int32_t)il2cpp_codegen_add(L_77, 1));
 	}
 
 IL_015d:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4041>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4056>
 		int32_t L_78 = V_14;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 		Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_79 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -35139,7 +35317,7 @@ IL_015d:
 
 IL_0168:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4036>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4051>
 		Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* L_80 = V_4;
 		NullCheck(L_80);
 		int32_t L_81;
@@ -35150,15 +35328,15 @@ IL_0168:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4059>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4074>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_82 = (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)il2cpp_codegen_object_new(List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D_il2cpp_TypeInfo_var);
 		List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF(L_82, List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF_RuntimeMethod_var);
 		V_5 = L_82;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4060>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4075>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_83 = (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)il2cpp_codegen_object_new(List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D_il2cpp_TypeInfo_var);
 		List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF(L_83, List_1__ctor_mE1D9FD9DA1EF2CAC4F99EF4E013F05BB8C3507EF_RuntimeMethod_var);
 		V_6 = L_83;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4062>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4077>
 		Dictionary_2_tC6ED96B018034F4204FBB6A0A4D1EB5BB84B921C* L_84 = V_3;
 		NullCheck(L_84);
 		Enumerator_t67AE1CB4FDFF8BCD72A102A6815860005C565911 L_85;
@@ -35183,19 +35361,19 @@ FINALLY_0298:
 
 IL_0190_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4062>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4077>
 				KeyValuePair_2_tC518A7EA0E2AE01FFC4E5C3C161437F57A3E5E19 L_86;
 				L_86 = Enumerator_get_Current_m374FDC6C2D9B6DBCB72C792A1726FAC67ABB77E9_inline((&V_16), Enumerator_get_Current_m374FDC6C2D9B6DBCB72C792A1726FAC67ABB77E9_RuntimeMethod_var);
 				V_17 = L_86;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4064>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4079>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_87;
 				L_87 = KeyValuePair_2_get_Key_m08D7A3DBA3699FED319326314B8A81116FE9F732_inline((&V_17), KeyValuePair_2_get_Key_m08D7A3DBA3699FED319326314B8A81116FE9F732_RuntimeMethod_var);
 				V_18 = L_87;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4065>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4080>
 				int32_t L_88;
 				L_88 = KeyValuePair_2_get_Value_m9F43AE87BF0E70478E512CE18D8F085161D425A9_inline((&V_17), KeyValuePair_2_get_Value_m9F43AE87BF0E70478E512CE18D8F085161D425A9_RuntimeMethod_var);
 				V_19 = L_88;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4067>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4082>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_89 = V_18;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_90 = ___2_targetPos;
 				bool L_91;
@@ -35238,7 +35416,7 @@ IL_0190_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4073>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4088>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_101 = V_18;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_102 = ___3_bridgePos;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
@@ -35251,7 +35429,7 @@ IL_0190_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4078>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4093>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_105 = V_18;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_106 = ___2_targetPos;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
@@ -35264,16 +35442,16 @@ IL_0190_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4084>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4099>
 				V_20 = 0;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4085>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4100>
 				V_21 = 0;
 				goto IL_024f_1;
 			}
 
 IL_0205_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4087>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4102>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_109 = V_18;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_110 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -35284,7 +35462,7 @@ IL_0205_1:
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_114;
 				L_114 = Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline(L_109, L_113, NULL);
 				V_22 = L_114;
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4088>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4103>
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_115 = V_22;
 				bool L_116;
 				L_116 = BridgePuzzleManager_U3CTryPickValidTimeBonusCellU3Eg__InBoundsU7C231_0_m8DC0FEE6F3A6FBE1AD8A0AC99E01F0E5B117893B(L_115, (&V_0), NULL);
@@ -35326,21 +35504,21 @@ IL_0205_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4090>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4105>
 				int32_t L_126 = V_20;
 				V_20 = ((int32_t)il2cpp_codegen_add(L_126, 1));
 			}
 
 IL_0249_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4085>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4100>
 				int32_t L_127 = V_21;
 				V_21 = ((int32_t)il2cpp_codegen_add(L_127, 1));
 			}
 
 IL_024f_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4085>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4100>
 				int32_t L_128 = V_21;
 				il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
 				Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* L_129 = ((BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_StaticFields*)il2cpp_codegen_static_fields_for(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var))->___CardinalDirections;
@@ -35351,7 +35529,7 @@ IL_024f_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4094>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4109>
 				int32_t L_130 = V_20;
 				if ((((int32_t)L_130) < ((int32_t)2)))
 				{
@@ -35359,7 +35537,7 @@ IL_024f_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4099>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4114>
 				int32_t L_131 = V_19;
 				int32_t L_132 = ___8_preferredMinSteps;
 				if ((((int32_t)L_131) < ((int32_t)L_132)))
@@ -35387,7 +35565,7 @@ IL_024f_1:
 				}
 			}
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4101>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4116>
 				List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_138 = V_5;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_139 = V_18;
 				NullCheck(L_138);
@@ -35397,7 +35575,7 @@ IL_024f_1:
 
 IL_0281_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4105>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4120>
 				List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_140 = V_6;
 				Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_141 = V_18;
 				NullCheck(L_140);
@@ -35406,7 +35584,7 @@ IL_0281_1:
 
 IL_028a_1:
 			{
-				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4062>
+				//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4077>
 				bool L_142;
 				L_142 = Enumerator_MoveNext_mF4B8678E04DA18701DFCCCC8FAABF4976E078AC3((&V_16), Enumerator_MoveNext_mF4B8678E04DA18701DFCCCC8FAABF4976E078AC3_RuntimeMethod_var);
 				if (L_142)
@@ -35426,7 +35604,7 @@ IL_028a_1:
 
 IL_02a6:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4109>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4124>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_143 = V_5;
 		NullCheck(L_143);
 		int32_t L_144;
@@ -35451,7 +35629,7 @@ IL_02b4:
 IL_02b6:
 	{
 		V_7 = G_B55_0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4110>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4125>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_147 = V_7;
 		NullCheck(L_147);
 		int32_t L_148;
@@ -35462,13 +35640,13 @@ IL_02b6:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4112>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4127>
 		return (bool)0;
 	}
 
 IL_02c3:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4115>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4130>
 		Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* L_149 = ___12_rng;
 		if (L_149)
 		{
@@ -35502,7 +35680,7 @@ IL_02d6:
 IL_02e5:
 	{
 		V_8 = G_B60_0;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4116>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4131>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_157 = ___13_chosenPos;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_158 = V_7;
 		int32_t L_159 = V_8;
@@ -35510,11 +35688,11 @@ IL_02e5:
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_160;
 		L_160 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_158, L_159, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_157 = L_160;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4117>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4132>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56584
+// Method Definition Index: 56603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TrySpawnTimeBonusNode_m17F15DD85F492D0969BF3FCB9044EBA7684C5D4D (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, bool ___0_isMidLevelSpawn, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* ___1_spawnedPos, Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* ___2_rng, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -35534,16 +35712,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TrySpawnTimeBonusNod
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B15_0 = NULL;
 	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B14_0 = NULL;
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4122>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4137>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_0 = ___1_spawnedPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&L_1), (-1), (-1), NULL);
 		*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_0 = L_1;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4123>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4124>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4125>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4126>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4138>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4139>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4140>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4141>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_2 = __this->___gridManager;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_3;
@@ -35583,18 +35761,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_TrySpawnTimeBonusNod
 
 IL_0045:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4128>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4143>
 		return (bool)0;
 	}
 
 IL_0047:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4131>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4146>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_10 = __this->___pillarNodePositions;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_11 = (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D*)il2cpp_codegen_object_new(List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D_il2cpp_TypeInfo_var);
 		List_1__ctor_m4B0BCC3798E3518F875AF4670048DD9F329FE73B(L_11, L_10, List_1__ctor_m4B0BCC3798E3518F875AF4670048DD9F329FE73B_RuntimeMethod_var);
 		V_0 = L_11;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4132>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4147>
 		bool L_12 = __this->___hasPortalPair;
 		if (!L_12)
 		{
@@ -35602,12 +35780,12 @@ IL_0047:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4134>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4149>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_13 = V_0;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_14 = __this->___portalPosA;
 		NullCheck(L_13);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_13, L_14, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4135>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4150>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_15 = V_0;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_16 = __this->___portalPosB;
 		NullCheck(L_15);
@@ -35616,21 +35794,21 @@ IL_0047:
 
 IL_0073:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4138>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4139>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4140>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4141>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4142>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4143>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4144>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4145>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4146>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4147>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4148>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4149>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4150>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4151>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4152>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4153>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4154>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4155>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4156>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4157>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4158>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4159>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4160>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4161>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4162>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4163>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4164>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4165>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4166>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4167>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_17 = __this->___gridManager;
 		NullCheck(L_17);
 		int32_t L_18;
@@ -35655,7 +35833,7 @@ IL_0073:
 		bool L_33;
 		L_33 = BridgePuzzleManager_TryPickValidTimeBonusCell_mE35E9BD3EF42E2CAD61669DB9335A6DF2B561313(L_18, L_20, L_21, L_22, L_23, L_24, L_25, L_26, L_27, L_28, L_29, L_30, L_31, L_32, NULL);
 		V_1 = L_33;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4154>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4169>
 		bool L_34 = V_1;
 		bool L_35 = ___0_isMidLevelSpawn;
 		if (!((int32_t)(((((int32_t)L_34) == ((int32_t)0))? 1 : 0)&(int32_t)L_35)))
@@ -35664,21 +35842,21 @@ IL_0073:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4157>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4158>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4159>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4160>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4161>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4162>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4163>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4164>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4165>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4166>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4167>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4168>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4169>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4170>
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4171>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4172>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4173>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4174>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4175>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4176>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4177>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4178>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4179>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4180>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4181>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4182>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4183>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4184>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4185>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4186>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_36 = __this->___gridManager;
 		NullCheck(L_36);
 		int32_t L_37;
@@ -35706,7 +35884,7 @@ IL_0073:
 
 IL_011b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4174>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4189>
 		bool L_52 = V_1;
 		if (!L_52)
 		{
@@ -35728,30 +35906,30 @@ IL_011b:
 
 IL_0131:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4176>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4191>
 		return (bool)0;
 	}
 
 IL_0133:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4179>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4194>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_57 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_58 = ___1_spawnedPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_59 = (*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_58);
 		NullCheck(L_57);
 		GridManager_SetCellType_m119E1B09038C6EC9A14E99DB320EEF7DC2D5B264(L_57, L_59, 6, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4180>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4195>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_60 = __this->___timeBonusPositions;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_61 = ___1_spawnedPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_62 = (*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_61);
 		NullCheck(L_60);
 		List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_inline(L_60, L_62, List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_RuntimeMethod_var);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4181>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4196>
 		int32_t L_63 = __this->___timeBonusesSpawnedThisLevel;
 		__this->___timeBonusesSpawnedThisLevel = ((int32_t)il2cpp_codegen_add(L_63, 1));
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4182>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4197>
 		BridgePuzzleManager_StartTimeBonusPulse_mB6A1D63ECC6379FF4D191DB40D929E37A16F197A(__this, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4184>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4199>
 		bool L_64 = ___0_isMidLevelSpawn;
 		if (!L_64)
 		{
@@ -35759,7 +35937,7 @@ IL_0133:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4186>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4201>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_65 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* L_66 = ___1_spawnedPos;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_67 = (*(Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A*)L_66);
@@ -35768,7 +35946,7 @@ IL_0133:
 		L_68 = GridManager_GridToWorldPosition_mA102E4D888B82036EBE27F50C1D4EED850A21B60(L_65, L_67, NULL);
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_69 = __this->___timeBonusBurstColor;
 		BridgePuzzleManager_PlayTargetBurst_mBE65ACFBA7FCD9E7D1A1726FAD9133A9C9FA0C1C(__this, L_68, L_69, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4187>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4202>
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_70 = __this->___OnHintMessage;
 		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_71 = L_70;
 		if (L_71)
@@ -35790,15 +35968,15 @@ IL_0196:
 
 IL_01a0:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4190>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4205>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56585
+// Method Definition Index: 56604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StartTimeBonusRespawnTimer_m5CC7A1D5E6F8A989D1675BD8B600E45FE35170C4 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4195>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4210>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___timeBonusRespawnCoroutine;
 		if (!L_0)
 		{
@@ -35806,25 +35984,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StartTimeBonusRespaw
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4197>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4212>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___timeBonusRespawnCoroutine;
 		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
 	}
 
 IL_0014:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4200>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4215>
 		RuntimeObject* L_2;
 		L_2 = BridgePuzzleManager_TimeBonusRespawnRoutine_m4729BD28980EE5C6E8D5539D0B2170B72E683020(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_3;
 		L_3 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_2, NULL);
 		__this->___timeBonusRespawnCoroutine = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___timeBonusRespawnCoroutine), (void*)L_3);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4201>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4216>
 		return;
 	}
 }
-// Method Definition Index: 56586
+// Method Definition Index: 56605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TimeBonusRespawnRoutine_m4729BD28980EE5C6E8D5539D0B2170B72E683020 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -35843,7 +36021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TimeBonusR
 		return L_1;
 	}
 }
-// Method Definition Index: 56587
+// Method Definition Index: 56606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StartTimeBonusPulse_mB6A1D63ECC6379FF4D191DB40D929E37A16F197A (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -35853,7 +36031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StartTimeBonusPulse_
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4237>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4252>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___timeBonusPulseCoroutine;
 		if (L_0)
 		{
@@ -35873,28 +36051,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StartTimeBonusPulse_
 
 IL_0015:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4239>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4254>
 		return;
 	}
 
 IL_0016:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4242>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4257>
 		RuntimeObject* L_3;
 		L_3 = BridgePuzzleManager_TimeBonusPulseRoutine_m4AA2F74CCB7E3B463BC94B7864449B33CC168C71(__this, NULL);
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_4;
 		L_4 = MonoBehaviour_StartCoroutine_m4CAFF732AA28CD3BDC5363B44A863575530EC812(__this, L_3, NULL);
 		__this->___timeBonusPulseCoroutine = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___timeBonusPulseCoroutine), (void*)L_4);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4243>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4258>
 		return;
 	}
 }
-// Method Definition Index: 56588
+// Method Definition Index: 56607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StopTimeBonusPulse_m190C698746E08F896989BEC0807C7017562B5B96 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4247>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4262>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_0 = __this->___timeBonusPulseCoroutine;
 		if (!L_0)
 		{
@@ -35902,21 +36080,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_StopTimeBonusPulse_m
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4249>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4264>
 		Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* L_1 = __this->___timeBonusPulseCoroutine;
 		MonoBehaviour_StopCoroutine_mB0FC91BE84203BD8E360B3FBAE5B958B4C5ED22A(__this, L_1, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4250>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4265>
 		__this->___timeBonusPulseCoroutine = (Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___timeBonusPulseCoroutine), (void*)(Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B*)NULL);
 	}
 
 IL_001b:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4252>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4267>
 		return;
 	}
 }
-// Method Definition Index: 56589
+// Method Definition Index: 56608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TimeBonusPulseRoutine_m4AA2F74CCB7E3B463BC94B7864449B33CC168C71 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -35935,7 +36113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* BridgePuzzleManager_TimeBonusP
 		return L_1;
 	}
 }
-// Method Definition Index: 56590
+// Method Definition Index: 56609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetTimeBonusScales_m8F4936972617353A005C15EEC24D83736A5EC3D4 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -35948,7 +36126,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetTimeBonusScales
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4287>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4302>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_0 = __this->___gridManager;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -35959,34 +36137,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetTimeBonusScales
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4289>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4304>
 		return;
 	}
 
 IL_000f:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4292>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4307>
 		V_0 = 0;
 		goto IL_0029;
 	}
 
 IL_0013:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4294>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4309>
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_2 = __this->___timeBonusPositions;
 		int32_t L_3 = V_0;
 		NullCheck(L_2);
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_4;
 		L_4 = List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A(L_2, L_3, List_1_get_Item_mC90712CBD530245E4BC68D4AB87DDC53EE6C117A_RuntimeMethod_var);
 		BridgePuzzleManager_ResetSingleCellScale_m62E1CF718B144C071855D4986316442DB5C1EEEF(__this, L_4, NULL);
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4292>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4307>
 		int32_t L_5 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 	}
 
 IL_0029:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4292>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4307>
 		int32_t L_6 = V_0;
 		List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* L_7 = __this->___timeBonusPositions;
 		NullCheck(L_7);
@@ -35998,11 +36176,11 @@ IL_0029:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4296>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4311>
 		return;
 	}
 }
-// Method Definition Index: 56591
+// Method Definition Index: 56610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetSingleCellScale_m62E1CF718B144C071855D4986316442DB5C1EEEF (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_pos, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36014,7 +36192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetSingleCellScale
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
 	float V_1 = 0.0f;
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4300>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4315>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_0 = __this->___gridManager;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_1;
@@ -36038,20 +36216,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager_ResetSingleCellScale
 
 IL_001c:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4302>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4317>
 		return;
 	}
 
 IL_001d:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4305>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4320>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_5 = __this->___gridManager;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_6 = ___0_pos;
 		NullCheck(L_5);
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
 		L_7 = GridManager_GetCellObject_m1C86BBB9CDA8F84EF16B9FDB5B25078753F8A19E(L_5, L_6, NULL);
 		V_0 = L_7;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4306>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4321>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = V_0;
 		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
 		bool L_9;
@@ -36062,13 +36240,13 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4308>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4323>
 		GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* L_10 = __this->___gridManager;
 		NullCheck(L_10);
 		float L_11;
 		L_11 = GridManager_get_CellSize_m6001EA9EBC69516F49B45BD62C63E8A62EC39E88_inline(L_10, NULL);
 		V_1 = L_11;
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4309>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4324>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = V_0;
 		NullCheck(L_12);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
@@ -36084,15 +36262,15 @@ IL_001d:
 
 IL_0056:
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4311>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4326>
 		return;
 	}
 }
-// Method Definition Index: 56592
+// Method Definition Index: 56611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_ChebyshevDistance_m98939DF700D9BDC12BC67981B306255862C49038 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4315>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4330>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_a), NULL);
 		int32_t L_1;
@@ -36110,7 +36288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_ChebyshevDistance
 		return L_6;
 	}
 }
-// Method Definition Index: 56593
+// Method Definition Index: 56612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_AreOrthogonallyAdjacent_mF5B2E991ED23F68127D11D82902A17F6E640A7C1 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36120,7 +36298,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_AreOrthogonallyAdjac
 		s_Il2CppMethodInitialized = true;
 	}
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4320>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4335>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_0 = ___0_a;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_1 = ___1_b;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
@@ -36129,11 +36307,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_AreOrthogonallyAdjac
 		return (bool)((((int32_t)L_2) == ((int32_t)1))? 1 : 0);
 	}
 }
-// Method Definition Index: 56594
+// Method Definition Index: 56613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_ManhattanDistance_m51BAC3624BEAAF31A5971AA6926A7E5D95D6ACCD (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4325>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4340>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_a), NULL);
 		int32_t L_1;
@@ -36149,7 +36327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_ManhattanDistance
 		return ((int32_t)il2cpp_codegen_add(L_2, L_5));
 	}
 }
-// Method Definition Index: 56595
+// Method Definition Index: 56614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager__ctor_mABFE85A3BA8833D012D116E86A9BDA798A13657B (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36382,7 +36560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager__ctor_mABFE85A3BA883
 		return;
 	}
 }
-// Method Definition Index: 56596
+// Method Definition Index: 56615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager__cctor_m8F1345994F3A9C7774EE398A742CEB64ACD2908F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36484,7 +36662,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BridgePuzzleManager__cctor_m8F1345994F3A
 		return;
 	}
 }
-// Method Definition Index: 56597
+// Method Definition Index: 56616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_U3CChooseSafeCrackedTeleportCellU3Eg__InBoundsU7C182_0_m756B513E90853CA45504F31C94590E17CA9E4B56 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_p, U3CU3Ec__DisplayClass182_0_t363715CEDD1A57620F6A9899150EF09C87B2872E* ___1_p, const RuntimeMethod* method) 
 {
 	{
@@ -36527,11 +36705,11 @@ IL_0033:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56598
+// Method Definition Index: 56617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_U3CTryPickPortalPairU3Eg__InBoundsU7C224_0_m4C642153ED15388AD7ADF36523BA9F58895B779F (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_p, U3CU3Ec__DisplayClass224_0_t28AD5BCBF33C33FF54F39D57FC6DB985A55FE3EA* ___1_p, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3539>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3554>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_p), NULL);
 		if ((((int32_t)L_0) < ((int32_t)0)))
@@ -36570,11 +36748,11 @@ IL_0033:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56599
+// Method Definition Index: 56618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_U3CIsLayoutSolvableU3Eg__InBoundsU7C227_0_mFCAFC3F34359F2C1494C8DFC7870C1E434F51992 (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_p, U3CU3Ec__DisplayClass227_0_t1843F6483A091A98C30A10935806EDBB02C2BFC9* ___1_p, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3677>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3692>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_p), NULL);
 		if ((((int32_t)L_0) < ((int32_t)0)))
@@ -36613,7 +36791,7 @@ IL_0033:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56600
+// Method Definition Index: 56619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_U3CBuildFallbackSolvableLayoutU3Eb__229_0_m1D08FDA40DFA401480135FFC39894CE59E0B3643 (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36624,7 +36802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_U3CBuildFallbackS
 	}
 	int32_t V_0 = 0;
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3906>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:3921>
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_0 = ___0_a;
 		Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A L_1 = __this->___targetPosition;
 		il2cpp_codegen_runtime_class_init_inline(BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948_il2cpp_TypeInfo_var);
@@ -36640,11 +36818,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BridgePuzzleManager_U3CBuildFallbackS
 		return L_6;
 	}
 }
-// Method Definition Index: 56601
+// Method Definition Index: 56620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BridgePuzzleManager_U3CTryPickValidTimeBonusCellU3Eg__InBoundsU7C231_0_m8DC0FEE6F3A6FBE1AD8A0AC99E01F0E5B117893B (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_p, U3CU3Ec__DisplayClass231_0_tBB1DCEE457BF08E1863B4C8D574A7288572EF2DC* ___1_p, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4012>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/BridgePuzzleManager.cs:4027>
 		int32_t L_0;
 		L_0 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&___0_p), NULL);
 		if ((((int32_t)L_0) < ((int32_t)0)))
@@ -36686,7 +36864,7 @@ IL_0033:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 56776
+// Method Definition Index: 56800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BlockShapeData_get_BlockName_mA4300BB37CB959354FF58328FA059C17B565B8BF_inline (BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36695,7 +36873,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* BlockShapeData_get_Bloc
 		return L_0;
 	}
 }
-// Method Definition Index: 35304
+// Method Definition Index: 35320
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36709,7 +36887,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_0;
 	}
 }
-// Method Definition Index: 35267
+// Method Definition Index: 35283
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36723,7 +36901,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 35277
+// Method Definition Index: 35293
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -36746,7 +36924,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 56471
+// Method Definition Index: 56490
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsAnimating_m9A3D745E86FB7A6966B33A9969BD9339EC73DE7A_inline (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36755,7 +36933,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsAn
 		return L_0;
 	}
 }
-// Method Definition Index: 56472
+// Method Definition Index: 56491
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsInputEnabled_mBDCFCAA033C362F913DF87E59F0F36BFC3671506_inline (BridgePuzzleManager_tBB7451BBF76F703D8F2E2B40C28B3ABB54075948* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36764,7 +36942,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BridgePuzzleManager_get_IsIn
 		return L_0;
 	}
 }
-// Method Definition Index: 63612
+// Method Definition Index: 63918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36773,7 +36951,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 56778
+// Method Definition Index: 56802
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* BlockShapeData_get_CellOffsets_mA4C413738A2CFCC3E2F6730397ED421BA3A3EE2E_inline (BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36782,7 +36960,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2IntU5BU5D_tF9E2BDAC11B246D
 		return L_0;
 	}
 }
-// Method Definition Index: 35438
+// Method Definition Index: 35455
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_op_Subtraction_m5C9A4D049F8EE288878F37C991CA1BBB738D8059_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -36800,7 +36978,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_8;
 	}
 }
-// Method Definition Index: 35437
+// Method Definition Index: 35454
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_op_Addition_m6358133A28BA913D2080FD44472D1FD1CE1AC28F_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -36818,7 +36996,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_8;
 	}
 }
-// Method Definition Index: 56777
+// Method Definition Index: 56801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F BlockShapeData_get_BlockColor_mD60CFA6AAED508B0A0E5F44B2AD9D1FFDCDC2951_inline (BlockShapeData_tEC4394006ED0CA29A8CF153DD748260640DC420E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36827,7 +37005,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 56723
+// Method Definition Index: 56747
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GridManager_get_CellSize_m6001EA9EBC69516F49B45BD62C63E8A62EC39E88_inline (GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36836,7 +37014,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GridManager_get_CellSize_m6
 		return L_0;
 	}
 }
-// Method Definition Index: 56724
+// Method Definition Index: 56748
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GridManager_get_CellSpacing_m81ABE6610CAA5652C6F3792D53CA59F46553D4E5_inline (GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36845,7 +37023,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GridManager_get_CellSpacing
 		return L_0;
 	}
 }
-// Method Definition Index: 35435
+// Method Definition Index: 35452
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2Int_op_Implicit_m5B9FB268943E6CAB6E40E13D30BA49A9AC7D2059_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -36862,7 +37040,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 35408
+// Method Definition Index: 35425
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -36883,7 +37061,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_8;
 	}
 }
-// Method Definition Index: 35412
+// Method Definition Index: 35429
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -36902,7 +37080,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_6;
 	}
 }
-// Method Definition Index: 35428
+// Method Definition Index: 35445
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36910,7 +37088,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1
 		return L_0;
 	}
 }
-// Method Definition Index: 35430
+// Method Definition Index: 35447
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -36918,7 +37096,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m4845416
 		return L_0;
 	}
 }
-// Method Definition Index: 35239
+// Method Definition Index: 35255
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	{
@@ -36931,7 +37109,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999E
 		return;
 	}
 }
-// Method Definition Index: 35419
+// Method Definition Index: 35436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -36945,7 +37123,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_0;
 	}
 }
-// Method Definition Index: 35350
+// Method Definition Index: 35366
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -36982,7 +37160,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 35387
+// Method Definition Index: 35404
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -36993,7 +37171,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFF
 		return;
 	}
 }
-// Method Definition Index: 35366
+// Method Definition Index: 35382
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -37041,7 +37219,7 @@ IL_002d:
 		return L_5;
 	}
 }
-// Method Definition Index: 35233
+// Method Definition Index: 35249
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -37088,7 +37266,7 @@ IL_0064:
 		return L_24;
 	}
 }
-// Method Definition Index: 56346
+// Method Definition Index: 56365
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* AudioFeedbackManager_get_Instance_m2EF5ED0E9642B5BBE0A4677DF577F94A0ECE91FB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37103,7 +37281,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioFeedbackManager_tAE6FFC4E439
 		return L_0;
 	}
 }
-// Method Definition Index: 56347
+// Method Definition Index: 56366
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_Instance_mCE50CCCBB4244331BD8575C6D397995719504261_inline (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37120,7 +37298,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_Ins
 		return;
 	}
 }
-// Method Definition Index: 56349
+// Method Definition Index: 56368
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsSoundEnabled_m780C6B59F7A22626EFC25ED304B3D9DDA570A6CC_inline (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -37130,7 +37308,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsS
 		return;
 	}
 }
-// Method Definition Index: 56351
+// Method Definition Index: 56370
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsHapticsEnabled_m0C819E1964A93DC32DF8D281E7D6F40C547F9A73_inline (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -37140,7 +37318,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioFeedbackManager_set_IsH
 		return;
 	}
 }
-// Method Definition Index: 56348
+// Method Definition Index: 56367
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsSoundEnabled_mDE9F3718FA1B71387C3FA4C55819C0BB08FFD011_inline (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37149,7 +37327,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsS
 		return L_0;
 	}
 }
-// Method Definition Index: 56350
+// Method Definition Index: 56369
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsHapticsEnabled_m9C6E52D4B937AB36F7AB6B01F6016FCC4A0EBA2E_inline (AudioFeedbackManager_tAE6FFC4E4390B43B68EC9A5EAB167A5BC6C9F166* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37158,7 +37336,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool AudioFeedbackManager_get_IsH
 		return L_0;
 	}
 }
-// Method Definition Index: 35351
+// Method Definition Index: 35367
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Max_m7FA442918DE37E3A00106D1F2E789D65829792B8_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -37195,7 +37373,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 35364
+// Method Definition Index: 35380
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -37246,7 +37424,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 35360
+// Method Definition Index: 35376
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_CeilToInt_mF2BF9F4261B3431DC20E10A46CFEEED103C48963_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37271,7 +37449,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 35367
+// Method Definition Index: 35383
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -37292,7 +37470,7 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 35362
+// Method Definition Index: 35378
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_RoundToInt_m60F8B66CF27F1FA75AA219342BD184B75771EB4B_inline (float ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37317,7 +37495,7 @@ IL_000c:
 		return L_2;
 	}
 }
-// Method Definition Index: 35349
+// Method Definition Index: 35365
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -37354,7 +37532,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 35122
+// Method Definition Index: 35138
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
 	{
@@ -37364,25 +37542,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED02
 		return L_0;
 	}
 }
-// Method Definition Index: 56657
+// Method Definition Index: 56676
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GameManager_get_CurrentState_mC2103C2E5446FD23281AB658D348A4720B08F845_inline (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/GameManager.cs:84>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/GameManager.cs:85>
 		int32_t L_0 = __this->___currentState;
 		return L_0;
 	}
 }
-// Method Definition Index: 56669
+// Method Definition Index: 56689
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GameManager_get_CurrentLevel_m52290305CE1EABA4DC69930F589C4F592EE80EC3_inline (GameManager_tFE129A0017AF5BBD30FDCD4403B9CCEAE064C6B6* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/GameManager.cs:96>
+		//<source_info:C:/Users/theka/OneDrive/Desktop/vucut oyunu/boomlock mobile/Assets/Scripts/Core/GameManager.cs:98>
 		int32_t L_0 = __this->___currentLevel;
 		return L_0;
 	}
 }
-// Method Definition Index: 67721
+// Method Definition Index: 68027
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E LMotion_Create_m8065923572DCD9524BAE89BC98359A60B7F5CB35_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_from, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37399,7 +37577,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668
 		return L_1;
 	}
 }
-// Method Definition Index: 62317
+// Method Definition Index: 62623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Image_get_sprite_mB2AA377708722E100574F6F75BC102513BB3BCB1_inline (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37408,7 +37586,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F
 		return L_0;
 	}
 }
-// Method Definition Index: 35498
+// Method Definition Index: 35515
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector4_get_sqrMagnitude_m864A2908BCF9E060BA73DE3DD259EC06F47F913C_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37417,7 +37595,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector4_get_sqrMagnitude_m8
 		return L_0;
 	}
 }
-// Method Definition Index: 67867
+// Method Definition Index: 68173
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionHandleExtensions_IsActive_m33A1DAE84888047637F589CFF54E458F2CC0EED2_inline (MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	{
@@ -37428,7 +37606,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionHandleExtensions_IsAct
 		return L_1;
 	}
 }
-// Method Definition Index: 67873
+// Method Definition Index: 68179
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionHandleExtensions_Cancel_m5579E51C6A834B5ABB60E24ABA3335FB5B20FB1A_inline (MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	{
@@ -37439,7 +37617,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionHandleExtensions_Cance
 		return;
 	}
 }
-// Method Definition Index: 35092
+// Method Definition Index: 35108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
 	{
@@ -37454,7 +37632,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 		return;
 	}
 }
-// Method Definition Index: 56417
+// Method Definition Index: 56436
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* BoomLockJuiceFX_get_Instance_m096682EFC10AD236E4DE242A4D1C932F0A35A141_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37470,7 +37648,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BoomLockJuiceFX_t90A8F0FE7083B4FA
 		return L_0;
 	}
 }
-// Method Definition Index: 56418
+// Method Definition Index: 56437
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BoomLockJuiceFX_set_Instance_m6DBB147D24BC7C0ED8EA45EEFE582C455C92E497_inline (BoomLockJuiceFX_t90A8F0FE7083B4FA93EC05CCF51C57C4638716C4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37488,7 +37666,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BoomLockJuiceFX_set_Instance
 		return;
 	}
 }
-// Method Definition Index: 35365
+// Method Definition Index: 35381
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline (int32_t ___0_value, int32_t ___1_min, int32_t ___2_max, const RuntimeMethod* method) 
 {
 	bool V_0 = false;
@@ -37539,7 +37717,7 @@ IL_001d:
 		return L_9;
 	}
 }
-// Method Definition Index: 35105
+// Method Definition Index: 35121
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_Lerp_mE79F87889843ECDC188E4CB5B5E1F1B2256E5EBE_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_a, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___1_b, float ___2_t, const RuntimeMethod* method) 
 {
 	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
@@ -37595,7 +37773,7 @@ IL_0089:
 		return L_31;
 	}
 }
-// Method Definition Index: 35313
+// Method Definition Index: 35329
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -37613,7 +37791,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_3;
 	}
 }
-// Method Definition Index: 67713
+// Method Definition Index: 68019
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC LMotion_Create_m884E0C4AC225B788D89F2B25D83F7EB2E7FE1E98_inline (float ___0_from, float ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37630,7 +37808,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C3
 		return L_1;
 	}
 }
-// Method Definition Index: 67718
+// Method Definition Index: 68024
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E LMotion_Create_m83753C8E7B5BF9ABF78650B5F836D07021CD5946_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37647,7 +37825,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640
 		return L_1;
 	}
 }
-// Method Definition Index: 35266
+// Method Definition Index: 35282
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37661,7 +37839,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 35270
+// Method Definition Index: 35286
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37675,7 +37853,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_0;
 	}
 }
-// Method Definition Index: 35274
+// Method Definition Index: 35290
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -37701,7 +37879,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 67920
+// Method Definition Index: 68226
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionSequenceBuilder_t3B710483DAD2366040FF0EF98BB4AA3C2D520DFF MotionSequenceBuilder_Append_m1B1458BF99FA0A758F5202BCAFCF1FDB6397407F_inline (MotionSequenceBuilder_t3B710483DAD2366040FF0EF98BB4AA3C2D520DFF* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	{
@@ -37717,7 +37895,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionSequenceBuilder_t3B710483DA
 		return L_2;
 	}
 }
-// Method Definition Index: 67935
+// Method Definition Index: 68241
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionSequenceBuilder_Run_m8470B91A3EE5610052CCAA58145AFFD2015833B7_inline (MotionSequenceBuilder_t3B710483DAD2366040FF0EF98BB4AA3C2D520DFF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37734,7 +37912,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_1;
 	}
 }
-// Method Definition Index: 33776
+// Method Definition Index: 33792
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BEE424AAA68D91C706D2647F23_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, float ___0_x, float ___1_y, float ___2_width, float ___3_height, const RuntimeMethod* method) 
 {
 	{
@@ -37749,7 +37927,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Rect__ctor_m18C3033D135097BE
 		return;
 	}
 }
-// Method Definition Index: 54826
+// Method Definition Index: 54845
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* TMP_Asset_get_material_m07049B602215CAF85CF38354ABDFA593BB517655_inline (TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37758,7 +37936,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Material_t18053F08F347D0DCA5E1140
 		return L_0;
 	}
 }
-// Method Definition Index: 33716
+// Method Definition Index: 33732
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -37778,7 +37956,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 35432
+// Method Definition Index: 35449
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -37789,7 +37967,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D131213
 		return;
 	}
 }
-// Method Definition Index: 56721
+// Method Definition Index: 56745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridManager_get_Width_mA377F63677055878C7F92900CE614BA2CD156CCC_inline (GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37798,7 +37976,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridManager_get_Width_mA3
 		return L_0;
 	}
 }
-// Method Definition Index: 56722
+// Method Definition Index: 56746
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridManager_get_Height_mADFD4B9526CD1E4B2762F9D038F48F18CB20483E_inline (GridManager_t45021D7E88EBBB4ECCF37D3B34CE0BB4372219A0* __this, const RuntimeMethod* method) 
 {
 	{
@@ -37807,7 +37985,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GridManager_get_Height_mA
 		return L_0;
 	}
 }
-// Method Definition Index: 35442
+// Method Definition Index: 35459
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2Int_op_Equality_mD80F6ED22EA1200C4F408440D02FE61388C7D6BA_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_lhs, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_rhs, const RuntimeMethod* method) 
 {
 	int32_t G_B3_0 = 0;
@@ -37840,7 +38018,7 @@ IL_001f:
 		return (bool)G_B3_0;
 	}
 }
-// Method Definition Index: 35275
+// Method Definition Index: 35291
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -37866,7 +38044,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 35417
+// Method Definition Index: 35434
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -37883,7 +38061,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2D
 		return L_4;
 	}
 }
-// Method Definition Index: 35401
+// Method Definition Index: 35418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37903,7 +38081,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59
 		return ((float)L_4);
 	}
 }
-// Method Definition Index: 35443
+// Method Definition Index: 35460
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2Int_op_Inequality_m6E8FEFBBDB0583853DEF06871C804F7A683682CD_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_lhs, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___1_rhs, const RuntimeMethod* method) 
 {
 	{
@@ -37914,7 +38092,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Vector2Int_op_Inequality_m6E
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 35420
+// Method Definition Index: 35437
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_one_m9097EB8DC23C26118A591AF16702796C3EF51DFB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37934,7 +38112,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 35454
+// Method Definition Index: 35471
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_get_left_mB2CDF544B3456F9382CE37E389609E9D23D19397_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37948,7 +38126,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 35455
+// Method Definition Index: 35472
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_get_right_mB98E50C7FD8F672101A541E8E85F0DF79AEB3BF4_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37962,7 +38140,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 35453
+// Method Definition Index: 35470
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_get_down_mFF0B88529FB9F6C86CBAB295D8B11C18C860EE1B_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37976,7 +38154,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 35452
+// Method Definition Index: 35469
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_get_up_m524DD5EA6FCE52C78A4B123AA5B17CBC80F6CDEE_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -37990,7 +38168,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 63687
+// Method Definition Index: 63993
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventSystem_set_pixelDragThreshold_m2D2A087B9A9992D7B624CDB98A6E30BE9D10EF63_inline (EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -38001,7 +38179,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventSystem_set_pixelDragThr
 		return;
 	}
 }
-// Method Definition Index: 33812
+// Method Definition Index: 33828
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Inequality_mB5D7316EB50B1DDA9324F4BE6741DFF6A673137D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_lhs, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_rhs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38019,7 +38197,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Inequality_mB5D7316E
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33792
+// Method Definition Index: 33808
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D67551372073C9C32C4C4624C2A5713F7F9A9_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38027,7 +38205,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_width_m620D6755137
 		return L_0;
 	}
 }
-// Method Definition Index: 33794
+// Method Definition Index: 33810
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C725CCD2D317BD2157396D3CF7D47C9D8_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38035,7 +38213,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_height_mE1AA6C6C72
 		return L_0;
 	}
 }
-// Method Definition Index: 35348
+// Method Definition Index: 35364
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -38072,7 +38250,7 @@ IL_000c:
 		return L_4;
 	}
 }
-// Method Definition Index: 33798
+// Method Definition Index: 33814
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926D016A633399E20DB9501E251630D_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38080,7 +38258,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_xMin_mE89C40702926
 		return L_0;
 	}
 }
-// Method Definition Index: 33800
+// Method Definition Index: 33816
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE61EDF958F7A22CFDD86DE103062F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38088,7 +38266,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Rect_get_yMin_mB19848FB25DE
 		return L_0;
 	}
 }
-// Method Definition Index: 35347
+// Method Definition Index: 35363
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Abs_mD945EDDEA0D62D21BFDBAB7B1C0F18DFF1CEC905_inline (int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38113,7 +38291,7 @@ IL_000a:
 		return L_2;
 	}
 }
-// Method Definition Index: 35440
+// Method Definition Index: 35457
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_op_Multiply_m4EE07CD2CD9884D96ABC4712FDD224CE178A0764_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -38129,7 +38307,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_6;
 	}
 }
-// Method Definition Index: 35450
+// Method Definition Index: 35467
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Vector2Int_get_zero_mF92C338E9CB9434105090E675E04D20A29649553_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38143,7 +38321,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 33779
+// Method Definition Index: 33795
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D Rect_get_zero_m5341D8B63DEF1F4C308A685EEC8CFEA12A396C8D_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38158,7 +38336,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Rect_tA04E0F8A1830E767F40FB27ECD8
 		return L_0;
 	}
 }
-// Method Definition Index: 20883
+// Method Definition Index: 20899
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
 {
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
@@ -38196,7 +38374,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 20873
+// Method Definition Index: 20889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38204,7 +38382,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C
 		return L_0;
 	}
 }
-// Method Definition Index: 20891
+// Method Definition Index: 20907
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -38240,7 +38418,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 67778
+// Method Definition Index: 68084
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E MotionBuilder_3_WithEase_mA2663371B5C6DB900E536A6A815503CFD13D56D9_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	{
@@ -38259,7 +38437,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668
 		return L_2;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 68098
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_Bind_TisRuntimeObject_m3695E1559270BDD6B837BF1B31DAF9BFB2B2AAD1_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, RuntimeObject* ___0_state, Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* ___1_action, const RuntimeMethod* method) 
 {
 	MotionBindData_tEC26E82716468225475648374331AC1843C49231 V_0;
@@ -38291,7 +38469,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_3;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 68084
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC MotionBuilder_3_WithEase_m27A0CA60CDAAD859DB9CE7522C7743CDF9FC4DDE_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	{
@@ -38310,7 +38488,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C3
 		return L_2;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 68090
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC MotionBuilder_3_WithOnComplete_m701C0C5EF73015936988B8BD10E7469F0D3D1126_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38336,7 +38514,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C3
 		return L_3;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 68098
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_Bind_TisRuntimeObject_mC70C7DF3D4674E1D86107939A4C9ECA9AF590DED_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, RuntimeObject* ___0_state, Action_2_t25A8547AFC85E4914143093EDA11AE27C97D9E10* ___1_action, const RuntimeMethod* method) 
 {
 	MotionBindData_tEC26E82716468225475648374331AC1843C49231 V_0;
@@ -38368,7 +38546,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_3;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 68084
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E MotionBuilder_3_WithEase_mE86736BA8A542A6C0E5EB7DABC968D8952366709_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	{
@@ -38387,7 +38565,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640
 		return L_2;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 68090
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E MotionBuilder_3_WithOnComplete_m8A2A9C16B36DAE3F588CC2253B27C55B2184E9B0_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38413,7 +38591,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668
 		return L_3;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 68090
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D MotionBuilder_3_WithOnComplete_mB63CB677893B4694F94F27B24525B56348A46360_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38439,7 +38617,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t3F7A26499A91AB30
 		return L_3;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 68098
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_Bind_TisRuntimeObject_m1E6C6D53E5ED0E0840D6D0AE8A9555E0576E8EFC_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, RuntimeObject* ___0_state, Action_2_t7493708BA3F87F84FAB65917DE69C3FD00878E6C* ___1_action, const RuntimeMethod* method) 
 {
 	MotionBindData_tEC26E82716468225475648374331AC1843C49231 V_0;
@@ -38471,7 +38649,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_3;
 	}
 }
-// Method Definition Index: 67787
+// Method Definition Index: 68093
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E MotionBuilder_3_WithImmediateBind_m031BBFF77B73686A7FE434B760422F0EBE968185_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, bool ___0_immediateBind, const RuntimeMethod* method) 
 {
 	{
@@ -38485,7 +38663,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640
 		return L_1;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 68086
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E MotionBuilder_3_WithDelay_m7AD41ADA55FAF25BB66C70E4892A8C0127845FD5_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, float ___0_delay, uint8_t ___1_delayType, bool ___2_skipValuesDuringDelay, const RuntimeMethod* method) 
 {
 	{
@@ -38507,7 +38685,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668
 		return L_3;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 68087
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E MotionBuilder_3_WithLoops_mC544D459D01F73C01AA6EE4E350825DBA67765E0_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, int32_t ___0_loops, uint8_t ___1_loopType, const RuntimeMethod* method) 
 {
 	{
@@ -38526,7 +38704,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640
 		return L_2;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 68087
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E MotionBuilder_3_WithLoops_m510EC60F5E30D3B1EB1B4BD42D7AFF406FF12B92_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, int32_t ___0_loops, uint8_t ___1_loopType, const RuntimeMethod* method) 
 {
 	{
@@ -38545,7 +38723,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668
 		return L_2;
 	}
 }
-// Method Definition Index: 67790
+// Method Definition Index: 68096
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_RunWithoutBinding_mAEC7D58DAFA362934E3EB208CF5CE215C5D31B52_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38563,7 +38741,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_0;
 	}
 }
-// Method Definition Index: 20873
+// Method Definition Index: 20889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m7D6CB04952BDE74978E3DEB313A300913D805A76_gshared_inline (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38571,7 +38749,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m7D6CB04
 		return L_0;
 	}
 }
-// Method Definition Index: 20891
+// Method Definition Index: 20907
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mF1D9758F54D03FAC6DD67FD5C47E94A7BD7921CF_gshared_inline (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -38591,7 +38769,7 @@ IL_003c:
 		return;
 	}
 }
-// Method Definition Index: 20883
+// Method Definition Index: 20899
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m771AC7A01DFC931CCCFCCF949C1F4D56B5E98A1B_gshared_inline (List_1_tB56F1028A724D2CE4E84861619D1CF68C68C983D* __this, Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___0_item, const RuntimeMethod* method) 
 {
 	Vector2IntU5BU5D_tF9E2BDAC11B246DF7EEB9137B826A0CBEBD59534* V_0 = NULL;
@@ -38629,7 +38807,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 20959
+// Method Definition Index: 20975
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m1FE2DD00C23DF83E6DBC5BE6A23A9FE7FBF772DD_gshared_inline (Queue_1_t9B96DF949ACABD4B0F595738FC87DC80BCCC3875* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38637,7 +38815,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m1FE2DD
 		return L_0;
 	}
 }
-// Method Definition Index: 73212
+// Method Definition Index: 73518
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A Enumerator_get_Current_mD77725F3BA932F1B6A36B3C98820A549F37319CB_gshared_inline (Enumerator_tCE902EED9262869C7CEE5CEB7EDE635B7E0C7E01* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38645,7 +38823,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 73188
+// Method Definition Index: 73494
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HashSet_1_get_Count_m9FCE9597633A4894B27A48C31A30F482A5B4F653_gshared_inline (HashSet_1_t55B946E0B889BDE32B3004D0822A6C5017AFA406* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38653,7 +38831,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HashSet_1_get_Count_m9FCE
 		return L_0;
 	}
 }
-// Method Definition Index: 20788
+// Method Definition Index: 20804
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tC518A7EA0E2AE01FFC4E5C3C161437F57A3E5E19 Enumerator_get_Current_m374FDC6C2D9B6DBCB72C792A1726FAC67ABB77E9_gshared_inline (Enumerator_t67AE1CB4FDFF8BCD72A102A6815860005C565911* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38661,7 +38839,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tC518A7EA0E2AE01FF
 		return L_0;
 	}
 }
-// Method Definition Index: 20864
+// Method Definition Index: 20880
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A KeyValuePair_2_get_Key_m08D7A3DBA3699FED319326314B8A81116FE9F732_gshared_inline (KeyValuePair_2_tC518A7EA0E2AE01FFC4E5C3C161437F57A3E5E19* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38669,7 +38847,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2Int_t69B2886EBAB732D9B8805
 		return L_0;
 	}
 }
-// Method Definition Index: 20865
+// Method Definition Index: 20881
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyValuePair_2_get_Value_m9F43AE87BF0E70478E512CE18D8F085161D425A9_gshared_inline (KeyValuePair_2_tC518A7EA0E2AE01FFC4E5C3C161437F57A3E5E19* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38677,7 +38855,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t KeyValuePair_2_get_Value_
 		return L_0;
 	}
 }
-// Method Definition Index: 35496
+// Method Definition Index: 35513
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector4_Dot_mCE153F87CBFD6EC7E53AD38E9CC01D3BCE909F6B_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___0_a, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_b, const RuntimeMethod* method) 
 {
 	{
@@ -38700,7 +38878,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector4_Dot_mCE153F87CBFD6E
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
 	}
 }
-// Method Definition Index: 67418
+// Method Definition Index: 67724
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionManager_IsActive_mF4852406A0DD2636E235C9D61F213B0F33063258_inline (MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38753,7 +38931,7 @@ IL_0018:
 		return L_9;
 	}
 }
-// Method Definition Index: 67415
+// Method Definition Index: 67721
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionManager_Cancel_mB9BE86260528DFA714770AB0212729CD4726E4F1_inline (MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -38782,7 +38960,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionManager_Cancel_mB9BE86
 		return;
 	}
 }
-// Method Definition Index: 67937
+// Method Definition Index: 68243
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionSequenceBuilder_CheckIsDisposed_mA0B1F56B0D2534199606ED88E68FC884BD67A4BF_inline (MotionSequenceBuilder_t3B710483DAD2366040FF0EF98BB4AA3C2D520DFF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38819,7 +38997,7 @@ IL_0026:
 		return;
 	}
 }
-// Method Definition Index: 67936
+// Method Definition Index: 68242
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionSequenceBuilder_Dispose_m3AC2152DD6D49C7AF09FF581B7AEBF47D5D901BE_inline (MotionSequenceBuilder_t3B710483DAD2366040FF0EF98BB4AA3C2D520DFF* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38835,7 +39013,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionSequenceBuilder_Dispos
 		return;
 	}
 }
-// Method Definition Index: 33813
+// Method Definition Index: 33829
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Rect_op_Equality_mF2A038255CAF5F1E86079B9EE0FC96DE54307C1F_inline (Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___0_lhs, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___1_rhs, const RuntimeMethod* method) 
 {
 	int32_t G_B5_0 = 0;
@@ -38888,7 +39066,7 @@ IL_003b:
 		return (bool)G_B5_0;
 	}
 }
-// Method Definition Index: 67723
+// Method Definition Index: 68029
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E LMotion_Create_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_TisColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC_m692E18F1BC65DDFE55B7E23C2D1E01FFBD733BD7_gshared_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___0_from, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -38903,7 +39081,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t59D60474B1C6E668
 		return L_3;
 	}
 }
-// Method Definition Index: 67723
+// Method Definition Index: 68029
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC LMotion_Create_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_TisFloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_mC8D8D4706B8DC717E8BAE83FA843C85CB1AA3710_gshared_inline (float* ___0_from, float* ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -38918,7 +39096,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_tA23CEA9CCADDC2C3
 		return L_3;
 	}
 }
-// Method Definition Index: 67723
+// Method Definition Index: 68029
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E LMotion_Create_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_TisVector3MotionAdapter_tAB168D3E9359392C6167A0E98E38F0CC7DE0EDE1_m59F38CF43ED5B121CF294ECB622324E765193B1F_gshared_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -38933,7 +39111,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionBuilder_3_t60951716655E7640
 		return L_3;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 68108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckEaseType_m012F43AB3373F7A41BFDB897DFACA43F6BEEA860_gshared_inline (int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	{
@@ -38956,7 +39134,7 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 68106
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckInitialized_m85CCECE190208A629D67A956E9E2E5265BB4EBF7_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -38999,7 +39177,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 68072
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfiguration_m021D133EB7A7876FDCAB7E372093022175653404_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -39009,7 +39187,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfi
 		return;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 68103
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_ScheduleMotion_mBFE8F7EF212A873DC99B9D2A289B892B122F7CAA_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -39131,7 +39309,7 @@ IL_005a:
 		return L_17;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 68108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckEaseType_m35C131D6658B05753FF41BCF90A1517007A18CC0_gshared_inline (int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	{
@@ -39154,7 +39332,7 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 68106
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckInitialized_mC5E2A9FB319EECB8318AF45E43492F7B133B818A_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -39197,7 +39375,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 68072
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfiguration_mEA5C49CA3A5D9D3C818F58CB92785FAF3C324FDD_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -39207,7 +39385,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfi
 		return;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 68103
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_ScheduleMotion_m1CD0540BC722F1E5E7A38FC52776560763B98E5A_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -39329,7 +39507,7 @@ IL_005a:
 		return L_17;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 68108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckEaseType_m971E5EC3040BC0AAB5A2AAA3D854D8CA5C7C9C37_gshared_inline (int32_t ___0_ease, const RuntimeMethod* method) 
 {
 	{
@@ -39352,7 +39530,7 @@ IL_000b:
 		return;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 68106
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckInitialized_mF3766BEECFBF2D97DDCA82D1DAA7E9AE33981949_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -39395,7 +39573,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 68072
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfiguration_mB71DFFC2147821FDB439CB7BFD9BEFEFC47C7A47_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -39405,7 +39583,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfi
 		return;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 68106
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_CheckInitialized_m3E7CEF7B9FE43365381021828A8BF2290907CC7A_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -39448,7 +39626,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 68072
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfiguration_m85B7AC8C688EA8A172B62A3EF5F7989078D926C9_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -39458,7 +39636,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_HasConfi
 		return;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 68103
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionBuilder_3_ScheduleMotion_m636D25155FFB7779F09EFBF095AF0A29AA53D25C_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -39580,7 +39758,7 @@ IL_005a:
 		return L_17;
 	}
 }
-// Method Definition Index: 67772
+// Method Definition Index: 68078
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_ImmediateBind_mC4A4790711B0D49E2ADF5894186C64499A0E10D0_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -39590,7 +39768,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_Immediat
 		return;
 	}
 }
-// Method Definition Index: 67770
+// Method Definition Index: 68076
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_SkipValuesDuringDelay_m40F9FB6FE518CC89B384C26CD753F53DCEF4BDB9_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -39600,7 +39778,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_set_SkipValu
 		return;
 	}
 }
-// Method Definition Index: 67405
+// Method Definition Index: 67711
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionManager_get_MotionTypeCount_m747275F1C694CA07B477CA9E940FCFE9C5051A5F_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -39615,7 +39793,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionManager_get_MotionT
 		return L_0;
 	}
 }
-// Method Definition Index: 67423
+// Method Definition Index: 67729
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionManager_CheckTypeId_mEFEB7AD899D19579BD664224BD414C6A366792CB_inline (MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375* ___0_handle, const RuntimeMethod* method) 
 {
 	{
@@ -39652,7 +39830,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 67908
+// Method Definition Index: 68214
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint16_t MotionSequenceBuilderSource_get_Version_m30FFE7A03660C1A54B825928AB06334AAA776F09_inline (MotionSequenceBuilderSource_tC7DAEE42CF9AF00F4793888BD7FB0528EA0810AA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -39661,7 +39839,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint16_t MotionSequenceBuilderSou
 		return L_0;
 	}
 }
-// Method Definition Index: 67902
+// Method Definition Index: 68208
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MotionScheduler_get_DefaultScheduler_m1815603ECA3208DFD19FE6160C8FF824784E9FAB_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -39677,7 +39855,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* MotionScheduler_ge
 		return L_0;
 	}
 }
-// Method Definition Index: 68029
+// Method Definition Index: 68335
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* FastListCore_1_get_Item_mFE5C63DC39367FCFC1EF140A1A219F98E0AAB31E_gshared_inline (FastListCore_1_tD253A2B097165863483F30B720AE3EDC9C7FB508* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -39690,7 +39868,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* FastListCore_1_get
 		return L_3;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 68081
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3__ctor_mDD30722883058C63AA356323B464EC4C800EC05A_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___0_from, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	{
@@ -39744,7 +39922,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 68081
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3__ctor_mE3C4ADF2B74F14E3BBE8FAD77388B8F56AAC1A9D_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, float* ___0_from, float* ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	{
@@ -39798,7 +39976,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 68081
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3__ctor_mE3F2BE81051243EFA2D1D37414FBC7454946259D_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_to, float ___2_duration, const RuntimeMethod* method) 
 {
 	{
@@ -39852,7 +40030,7 @@ IL_003d:
 		return;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 68080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m2F46D64B6948A1B35D8378DC7CBF709D0D957388_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -39861,7 +40039,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPool
 		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 68079
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_SetFlag_mEAC309388A912517E641A6F7F2D9B7F5DE66C8BD_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, uint8_t ___0_flag, bool ___1_value, const RuntimeMethod* method) 
 {
 	MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* G_B2_0 = NULL;
@@ -39901,7 +40079,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 67842
+// Method Definition Index: 68148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionDispatcher_ScheduleUpdate_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_TisColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC_mA281B42DD76411733CCB1247CA8598843D53A0EB_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -39948,7 +40126,7 @@ IL_0018:
 		return L_11;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 68080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_mB48D57BAD5C028DCAC1958D45C0FE68AD199DEC9_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -39957,7 +40135,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPool
 		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 68079
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_SetFlag_m1670B805747CD757805624244A0B504CC0399313_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, uint8_t ___0_flag, bool ___1_value, const RuntimeMethod* method) 
 {
 	MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* G_B2_0 = NULL;
@@ -39997,7 +40175,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 67842
+// Method Definition Index: 68148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionDispatcher_ScheduleUpdate_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_TisFloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_m8F2F3280F9FAFE1A0B98A178CDB4BDF970A48ECD_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -40044,7 +40222,7 @@ IL_0018:
 		return L_11;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 68080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_mFF4FB1C6CBC451852D41B77251BCFC84588BD5C1_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -40053,7 +40231,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPool
 		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 68079
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_SetFlag_mA4F2BC6D47CE9FD8C9B474EF8AA5FA23104FC9D9_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, uint8_t ___0_flag, bool ___1_value, const RuntimeMethod* method) 
 {
 	MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* G_B2_0 = NULL;
@@ -40093,7 +40271,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 68080
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_mF994FAD0216647725AE6C0921EA540A95E4D3D34_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -40102,7 +40280,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPool
 		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 68079
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_SetFlag_m10717D499BD207DCE559645AFFDA5AC960B47810_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, uint8_t ___0_flag, bool ___1_value, const RuntimeMethod* method) 
 {
 	MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* G_B2_0 = NULL;
@@ -40142,7 +40320,7 @@ IL_0018:
 		return;
 	}
 }
-// Method Definition Index: 67842
+// Method Definition Index: 68148
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionDispatcher_ScheduleUpdate_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisShakeOptions_tE1DF7C7357D72A73B74742CC372E65A8AE2F79D8_TisVector3ShakeMotionAdapter_t22344DE3F614A8AE2122EB129281AED59F5EF9BE_mC648A1EFA411399B4395BA6E84182A92225A35B8_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -40189,7 +40367,7 @@ IL_0018:
 		return L_11;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 68082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_WriteInlineValues_m70752B97EB8B6E9C5FBE5CD4118CDC3396705218_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___0_from, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_to, const RuntimeMethod* method) 
 {
 	InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* V_0 = NULL;
@@ -40219,7 +40397,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_WriteInlineV
 		return;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 68082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_WriteInlineValues_m67EEA65B9202FE4F64DC53E12EFA05D44577084B_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, float* ___0_from, float* ___1_to, const RuntimeMethod* method) 
 {
 	InlineValues_t5D8ED37B2E1D1212568729CB24F761950C10F13B* V_0 = NULL;
@@ -40249,7 +40427,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_WriteInlineV
 		return;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 68082
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_WriteInlineValues_mB094797432BD0D0BD2E4990DA618DBCEB38A12AB_gshared_inline (MotionBuilder_3_t60951716655E7640C205601C3A95179077E58A9E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_to, const RuntimeMethod* method) 
 {
 	InlineValues_t06E355F004DA3D18F756CA32AD44B85E7EA27CB4* V_0 = NULL;
@@ -40279,7 +40457,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_WriteInlineV
 		return;
 	}
 }
-// Method Definition Index: 67666
+// Method Definition Index: 67972
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* UpdateRunner_3_get_Storage_m47919DE46A995D923CEF5F958A4F4680142C36E3_gshared_inline (UpdateRunner_3_t0B385E3E77BA1E0E09EFD94E9398FB49677BAE47* __this, const RuntimeMethod* method) 
 {
 	{
@@ -40288,7 +40466,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionStorage_3_t8FF4B549C3C450DA
 		return L_0;
 	}
 }
-// Method Definition Index: 67476
+// Method Definition Index: 67782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_m1F95F76836F7BB6C1BE6E7E24258B198382946F8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -40328,7 +40506,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67666
+// Method Definition Index: 67972
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* UpdateRunner_3_get_Storage_mC9DBD58AB0277596572A71E337B2006434019996_gshared_inline (UpdateRunner_3_t73A33BBCEC7D64BC477C70B78FAE748ACF20C7E7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -40337,7 +40515,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionStorage_3_t544F9C2C883A0457
 		return L_0;
 	}
 }
-// Method Definition Index: 67476
+// Method Definition Index: 67782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_mDDBA07F32274B75EE21374A58B42FB6CC1F0DAD1_gshared_inline (MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* __this, MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -40377,7 +40555,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67666
+// Method Definition Index: 67972
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* UpdateRunner_3_get_Storage_m3C55F211D7A67FDB3AC46BFD7B2E3C891F0CBC59_gshared_inline (UpdateRunner_3_t845B50C96743A5CEE111EC61CBB5A62F57C99E4D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -40386,7 +40564,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionStorage_3_t2483E2648CF6D3AE
 		return L_0;
 	}
 }
-// Method Definition Index: 67476
+// Method Definition Index: 67782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_m98BF10D58D9F53A95AE1BB7913E673EEF1960604_gshared_inline (MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* __this, MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -40426,7 +40604,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 68071
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mBF1C17E65F318ED94EBCC3EB26D8DCB3A79CFF2E_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -40435,7 +40613,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67477
+// Method Definition Index: 67783
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 V_0;
@@ -40624,7 +40802,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 68071
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mB04C8E1516CCE8537757BD95F8BB294010908882_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -40633,7 +40811,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67477
+// Method Definition Index: 67783
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mF53F0A344514663670563AA5E7615287F52DC701_gshared_inline (MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* __this, MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t73D72D1DFD9EB2257C606899FFB60C7A63DF6331 V_0;
@@ -40821,7 +40999,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 68071
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_m1FBB2E89A4D942252624F21E0C87B78A7C5A8A04_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -40830,7 +41008,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67477
+// Method Definition Index: 67783
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m981752C2395205FC6EAD77A074FB6AC9FCCF03D2_gshared_inline (MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* __this, MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t054C1BB54E90835FBFA6CA9EBE08069109C7BCDB V_0;
@@ -41019,7 +41197,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67474
+// Method Definition Index: 67780
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -41044,7 +41222,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 68083
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* V_0 = NULL;
@@ -41086,7 +41264,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67478
+// Method Definition Index: 67784
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -41117,7 +41295,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 68077
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41126,7 +41304,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67479
+// Method Definition Index: 67785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -41233,7 +41411,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67474
+// Method Definition Index: 67780
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m62E8F33374A846D81F8F42CCAEFFE986EB966024_gshared_inline (MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -41258,7 +41436,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 68083
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m3C3419F4CB6AEC9DD6DC9C739887932881223562_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, MotionValues_1_t73D72D1DFD9EB2257C606899FFB60C7A63DF6331* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_t5D8ED37B2E1D1212568729CB24F761950C10F13B* V_0 = NULL;
@@ -41300,7 +41478,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67478
+// Method Definition Index: 67784
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m82C5D222A5B6912D05E4CF87C68E89E592EB691E_gshared_inline (MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -41331,7 +41509,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 68077
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m43B84B13C8330258671B34631A61A5EB311D08C5_gshared_inline (MotionBuilder_3_tA23CEA9CCADDC2C36C8D976574E70A1D2A8909DC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41340,7 +41518,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67479
+// Method Definition Index: 67785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mDC3CAD374A17AF511CFD4C529B651DA1998605DB_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, float* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -41447,7 +41625,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67474
+// Method Definition Index: 67780
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m0FC7F27CE9918AB851AF649885FA7C3CDC3C2FB1_gshared_inline (MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -41472,7 +41650,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 68083
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m5B99E9340B2159BBF7522126A0B51F76FADFDCE3_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, MotionValues_1_t054C1BB54E90835FBFA6CA9EBE08069109C7BCDB* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_t5BF7864142A4D0BE4891ADDABB18D13C76D35131* V_0 = NULL;
@@ -41514,7 +41692,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67478
+// Method Definition Index: 67784
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m9E216CFCFCD1FFE277E9F734097623C1634BB0FD_gshared_inline (MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -41545,7 +41723,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 68077
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m5EC412EAB19C8AB538DF2E11736338FB5A819D39_gshared_inline (MotionBuilder_3_t3F7A26499A91AB30E43BA57270D0ED8E10F28F1D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41554,7 +41732,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67479
+// Method Definition Index: 67785
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m6B03F48AB99F10C038A273D15C9854FF23097575_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -41661,7 +41839,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67482
+// Method Definition Index: 67788
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -41705,7 +41883,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_10;
 	}
 }
-// Method Definition Index: 33248
+// Method Definition Index: 33264
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) 
 {
 	{
@@ -41737,7 +41915,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m718B9ADDFAA
 	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 67482
+// Method Definition Index: 67788
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m46B6879ACFF9D6E609F2DC72D878B3777DE1BA1B_gshared_inline (MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -41805,7 +41983,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m6DECE26B7A4
 	typedef void (*FunctionPointerType) (RuntimeObject*, float, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 67482
+// Method Definition Index: 67788
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_mA2FFF2B5FF9BAAE1970D35FC6DBA834CCBA924C1_gshared_inline (MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -41873,7 +42051,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m6DB606CC96F
 	typedef void (*FunctionPointerType) (RuntimeObject*, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 67619
+// Method Definition Index: 67925
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -41940,7 +42118,7 @@ IL_0056:
 		return L_16;
 	}
 }
-// Method Definition Index: 67610
+// Method Definition Index: 67916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41949,7 +42127,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7B
 		return L_0;
 	}
 }
-// Method Definition Index: 67611
+// Method Definition Index: 67917
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41958,7 +42136,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67450
+// Method Definition Index: 67756
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41967,7 +42145,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m7
 		return L_0;
 	}
 }
-// Method Definition Index: 67450
+// Method Definition Index: 67756
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mE9F4FF849A4513BD71113AC583D83AD552DAF22F_gshared_inline (MotionStorage_3_t544F9C2C883A04578F6A062CC03D1E77C5774001* __this, const RuntimeMethod* method) 
 {
 	{
@@ -41976,7 +42154,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mE
 		return L_0;
 	}
 }
-// Method Definition Index: 67450
+// Method Definition Index: 67756
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mE1A6A3C45D5413229E6B3E59C1D203495489694F_gshared_inline (MotionStorage_3_t2483E2648CF6D3AE40A24FC8F3F5BF7F24010297* __this, const RuntimeMethod* method) 
 {
 	{

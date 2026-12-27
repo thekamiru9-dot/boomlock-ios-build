@@ -10,6 +10,7 @@
 static id sDidFinishLaunchingObserver = nil;
 static id sDidBecomeActiveObserver = nil;
 static id sAudioInterruptionObserver = nil;
+static id sMediaServicesResetObserver = nil;
 
 // Ses oturumunu sessiz anahtar açıkken bile çalacak ve diğer uygulamaların müziğiyle karışacak şekilde ayarlar.
 static void BoomLock_ApplyAudioSession(void)
@@ -88,6 +89,15 @@ static void BoomLock_RegisterObservers(void)
             {
                 BoomLock_ApplyAudioSession();
             }
+        }];
+
+        // iOS medya servisleri sıfırlanırsa ses oturumunu otomatik yeniden kur.
+        sMediaServicesResetObserver = [center addObserverForName:AVAudioSessionMediaServicesWereResetNotification
+                                                          object:session
+                                                           queue:mainQueue
+                                                      usingBlock:^(NSNotification * _Nonnull note) {
+            (void)note;
+            BoomLock_ApplyAudioSession();
         }];
     });
 }
