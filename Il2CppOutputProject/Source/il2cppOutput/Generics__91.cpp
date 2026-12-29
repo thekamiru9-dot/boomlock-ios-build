@@ -5,46 +5,46 @@
 
 
 
-struct Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22;
 struct Action_1_t981ADB3D546655C41CBF61B0CB6DC0A30B7BB98A;
 struct Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04;
 struct Action_1_tE9F694BF8FB20C6798AFC8114EB305E1F7305550;
 struct Action_1_tBDD879E7F1E5537C4AF70686B2D8B3F71B3EB970;
 struct Action_1_tDA3B22B8F30B370C379DB2A3AE45BA3084C9459A;
+struct Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F;
 struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404;
 struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
-struct Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3;
 struct Action_2_t196615C46378CBE255D98E3AC93DAF60DDAFB5E5;
 struct Action_2_tCC69A67B23E2A62E28655A05B4C199F988641AAB;
 struct Action_2_tBCF3D7CD6DE90F2F1C32D1EB43345D5551BF3D05;
 struct Action_2_tED018E4F16EA309D372F28D2E689F3DFDFB6ED2F;
-struct Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA;
+struct Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45;
 struct Action_3_t9D6C9ACCD4DE73C46E82B293A9F419F6735481EE;
 struct Action_3_tE0966324B65340D84B0FF94CA726CC436B2F0675;
 struct Action_3_t7E0296DCCE70D3B122E1752489BF32EF33BE0533;
 struct Action_3_t0DA6204B433ED0921932DFE3ABC6CA0AC222D2C6;
-struct Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4;
+struct Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA;
 struct Action_4_tCC25C545144F9082D8637D48982E8A53A5C12638;
 struct Action_4_tA0634C9BFD0C0957AF69F45F6FA4CDF7797D148C;
 struct Action_4_t65A03345F3AB9F4BA4E683A5CF546F1A10207603;
 struct Action_4_t3E1BD709E13A92B6409811B8395AA448329DF20B;
-struct MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC;
+struct Action_4_tE95E568F599E88191708BF57FB8664E83EA55281;
 struct MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD;
 struct MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6;
 struct MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470;
 struct MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452;
-struct PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F;
+struct MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C;
 struct PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34;
 struct PooledValues_t56FEA532FCDFDFCF8DA62E417D0EE2D831DA7E7D;
 struct PooledValues_t7990387DD9C21F3A6ED29714E718E7369E00091C;
 struct PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A;
+struct PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E;
 struct UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718;
 struct UnsafeList_1_t5460E69E2F6E287ACD0577422AF7887E387EE42F;
-struct MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366;
 struct MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4;
 struct MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643;
 struct MotionValues_1U5BU5D_tFF6967FFF4C4923A49A7C02A48BC1D819574DCB1;
 struct MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA11EEEC28C3431085F;
+struct MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A;
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
 struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
 struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
@@ -127,11 +127,11 @@ struct Delegate_t_marshaled_pinvoke;
 struct Exception_t_marshaled_com;
 struct Exception_t_marshaled_pinvoke;
 
-struct MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366;
 struct MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4;
 struct MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643;
 struct MotionValues_1U5BU5D_tFF6967FFF4C4923A49A7C02A48BC1D819574DCB1;
 struct MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA11EEEC28C3431085F;
+struct MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A;
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
 struct MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61;
 struct MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE;
@@ -185,17 +185,6 @@ struct FastListCore_1_t1D321C3CE8161A5382C45DDBD948F37B4111CC25
 	IUpdateRunnerU5BU5D_t4F9AAD66A35C1E4A2BBC59B6671F7C46F341169D* ___array;
 	int32_t ___tailIndex;
 };
-struct InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18 
-{
-	union
-	{
-		struct
-		{
-			uint64_t ___alignment;
-		};
-		uint8_t InlineValues_t79D62024A7A341D8848A2B76A8EB9D465BCAF832__padding[32];
-	};
-};
 struct InlineValues_tD5A42E8E624375EF3D5235C547F1F928781236B6 
 {
 	union
@@ -240,11 +229,16 @@ struct InlineValues_tB72F1E05152BA611C5027E90EB736C33421A55DF
 		uint8_t InlineValues_t79D62024A7A341D8848A2B76A8EB9D465BCAF832__padding[32];
 	};
 };
-struct LinkedPool_1_tE14A66A072E64111A4FB8B00181E7CA36D148734 
+struct InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74 
 {
-	int32_t ___gate;
-	int32_t ___size;
-	PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F* ___root;
+	union
+	{
+		struct
+		{
+			uint64_t ___alignment;
+		};
+		uint8_t InlineValues_t79D62024A7A341D8848A2B76A8EB9D465BCAF832__padding[32];
+	};
 };
 struct LinkedPool_1_t9A43097B54663FFF35BD1148525848B6123C250F 
 {
@@ -269,6 +263,12 @@ struct LinkedPool_1_tB35210B6204478C21D87F893EFFA78A95A3B18B6
 	int32_t ___gate;
 	int32_t ___size;
 	PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A* ___root;
+};
+struct LinkedPool_1_t584001B4160DD9CDEA8479A02074E50B002013DA 
+{
+	int32_t ___gate;
+	int32_t ___size;
+	PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E* ___root;
 };
 struct LinkedPool_1_t80158EE775ABC5503259FF2C56B21399E8C68900 
 {
@@ -296,23 +296,6 @@ struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22
 struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
 {
 	uint8_t ___m_value;
-};
-struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
-{
-	float ___r;
-	float ___g;
-	float ___b;
-	float ___a;
-};
-struct ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC 
-{
-	union
-	{
-		struct
-		{
-		};
-		uint8_t ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC__padding[1];
-	};
 };
 struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
 {
@@ -572,6 +555,16 @@ struct FixedString4096BytesMotionAdapter_t9E557BE667569C060B05951234BD911064E282
 		uint8_t FixedString4096BytesMotionAdapter_t9E557BE667569C060B05951234BD911064E2821A__padding[1];
 	};
 };
+struct FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C__padding[1];
+	};
+};
 struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
 {
 	int32_t ___m_value;
@@ -693,10 +686,6 @@ struct AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0
 	RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* ___m_allocator;
 	AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___m_backingAllocator;
 };
-struct BuilderFlags_tFF4F8920D78EBFF28EB29B7D49F34224703A59B1 
-{
-	uint8_t ___value__;
-};
 struct BuilderFlags_t6CE2DB81929E7FBC1CFCCFEBFEAA37C866405CEC 
 {
 	uint8_t ___value__;
@@ -713,9 +702,9 @@ struct BuilderFlags_t04EA82D249C63966C7D3BEAE653EBA68E3D6B976
 {
 	uint8_t ___value__;
 };
-struct ByReference_1_t3CDA7D8671C0675498976E961F2CDF7BFD5A1534 
+struct BuilderFlags_t6D3BA11F4BBE3A9AB11087575198EED2A628639F 
 {
-	intptr_t ____value;
+	uint8_t ___value__;
 };
 struct ByReference_1_t7294539BDDDDFE990670FA96FFC117E39F806157 
 {
@@ -730,6 +719,10 @@ struct ByReference_1_t0D17507248F981639DA8DBD5C8DF582209E58CD1
 	intptr_t ____value;
 };
 struct ByReference_1_t38BCBFFB1EA29640AE7F078A396CF90569A73AC5 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_t511FCCBD7FB6B00257E5DE246FBAD385B7C38099 
 {
 	intptr_t ____value;
 };
@@ -760,11 +753,6 @@ struct ByReference_1_t29D0E1C5C39DF3CDCE6A0765CEEBB6EC959778A2
 struct ByReference_1_t4C4019C0C519487EB18C622A2FEB27B6A13080AE 
 {
 	intptr_t ____value;
-};
-struct MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 
-{
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___Start;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___End;
 };
 struct PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34  : public RuntimeObject
 {
@@ -4618,6 +4606,559 @@ struct FixedBytes4094_t8611441D8BDC6A677C2D9E551086F59EFBFCBBE5
 };
 #pragma pack(pop, tp)
 #pragma pack(push, tp, 1)
+struct FixedBytes510_t95B284C3FF966246998B23701C3F0F55C6BD7973 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0000;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0000_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0016_OffsetPadding[16];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0016;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0016_OffsetPadding_forAlignmentOnly[16];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0016_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0032_OffsetPadding[32];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0032;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0032_OffsetPadding_forAlignmentOnly[32];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0032_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0048_OffsetPadding[48];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0048;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0048_OffsetPadding_forAlignmentOnly[48];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0048_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0064_OffsetPadding[64];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0064;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0064_OffsetPadding_forAlignmentOnly[64];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0064_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0080_OffsetPadding[80];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0080;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0080_OffsetPadding_forAlignmentOnly[80];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0080_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0096_OffsetPadding[96];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0096;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0096_OffsetPadding_forAlignmentOnly[96];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0096_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0112_OffsetPadding[112];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0112;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0112_OffsetPadding_forAlignmentOnly[112];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0112_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0128_OffsetPadding[128];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0128;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0128_OffsetPadding_forAlignmentOnly[128];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0128_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0144_OffsetPadding[144];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0144;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0144_OffsetPadding_forAlignmentOnly[144];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0144_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0160_OffsetPadding[160];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0160;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0160_OffsetPadding_forAlignmentOnly[160];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0160_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0176_OffsetPadding[176];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0176;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0176_OffsetPadding_forAlignmentOnly[176];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0176_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0192_OffsetPadding[192];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0192;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0192_OffsetPadding_forAlignmentOnly[192];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0192_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0208_OffsetPadding[208];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0208;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0208_OffsetPadding_forAlignmentOnly[208];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0208_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0224_OffsetPadding[224];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0224;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0224_OffsetPadding_forAlignmentOnly[224];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0224_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0240_OffsetPadding[240];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0240;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0240_OffsetPadding_forAlignmentOnly[240];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0240_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0256_OffsetPadding[256];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0256;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0256_OffsetPadding_forAlignmentOnly[256];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0256_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0272_OffsetPadding[272];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0272;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0272_OffsetPadding_forAlignmentOnly[272];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0272_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0288_OffsetPadding[288];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0288;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0288_OffsetPadding_forAlignmentOnly[288];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0288_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0304_OffsetPadding[304];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0304;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0304_OffsetPadding_forAlignmentOnly[304];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0304_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0320_OffsetPadding[320];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0320;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0320_OffsetPadding_forAlignmentOnly[320];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0320_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0336_OffsetPadding[336];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0336;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0336_OffsetPadding_forAlignmentOnly[336];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0336_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0352_OffsetPadding[352];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0352;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0352_OffsetPadding_forAlignmentOnly[352];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0352_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0368_OffsetPadding[368];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0368;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0368_OffsetPadding_forAlignmentOnly[368];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0368_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0384_OffsetPadding[384];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0384;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0384_OffsetPadding_forAlignmentOnly[384];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0384_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0400_OffsetPadding[400];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0400;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0400_OffsetPadding_forAlignmentOnly[400];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0400_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0416_OffsetPadding[416];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0416;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0416_OffsetPadding_forAlignmentOnly[416];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0416_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0432_OffsetPadding[432];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0432;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0432_OffsetPadding_forAlignmentOnly[432];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0432_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0448_OffsetPadding[448];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0448;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0448_OffsetPadding_forAlignmentOnly[448];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0448_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0464_OffsetPadding[464];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0464;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0464_OffsetPadding_forAlignmentOnly[464];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0464_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___offset0480_OffsetPadding[480];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0480;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___offset0480_OffsetPadding_forAlignmentOnly[480];
+					FixedBytes16_tBBD888116CBD6329886E0FE97A82EEB4B7CB3FA0 ___offset0480_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0496_OffsetPadding[496];
+					uint8_t ___byte0496;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0496_OffsetPadding_forAlignmentOnly[496];
+					uint8_t ___byte0496_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0497_OffsetPadding[497];
+					uint8_t ___byte0497;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0497_OffsetPadding_forAlignmentOnly[497];
+					uint8_t ___byte0497_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0498_OffsetPadding[498];
+					uint8_t ___byte0498;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0498_OffsetPadding_forAlignmentOnly[498];
+					uint8_t ___byte0498_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0499_OffsetPadding[499];
+					uint8_t ___byte0499;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0499_OffsetPadding_forAlignmentOnly[499];
+					uint8_t ___byte0499_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0500_OffsetPadding[500];
+					uint8_t ___byte0500;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0500_OffsetPadding_forAlignmentOnly[500];
+					uint8_t ___byte0500_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0501_OffsetPadding[501];
+					uint8_t ___byte0501;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0501_OffsetPadding_forAlignmentOnly[501];
+					uint8_t ___byte0501_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0502_OffsetPadding[502];
+					uint8_t ___byte0502;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0502_OffsetPadding_forAlignmentOnly[502];
+					uint8_t ___byte0502_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0503_OffsetPadding[503];
+					uint8_t ___byte0503;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0503_OffsetPadding_forAlignmentOnly[503];
+					uint8_t ___byte0503_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0504_OffsetPadding[504];
+					uint8_t ___byte0504;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0504_OffsetPadding_forAlignmentOnly[504];
+					uint8_t ___byte0504_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0505_OffsetPadding[505];
+					uint8_t ___byte0505;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0505_OffsetPadding_forAlignmentOnly[505];
+					uint8_t ___byte0505_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0506_OffsetPadding[506];
+					uint8_t ___byte0506;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0506_OffsetPadding_forAlignmentOnly[506];
+					uint8_t ___byte0506_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0507_OffsetPadding[507];
+					uint8_t ___byte0507;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0507_OffsetPadding_forAlignmentOnly[507];
+					uint8_t ___byte0507_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0508_OffsetPadding[508];
+					uint8_t ___byte0508;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0508_OffsetPadding_forAlignmentOnly[508];
+					uint8_t ___byte0508_forAlignmentOnly;
+				};
+				#pragma pack(push, tp, 1)
+				struct
+				{
+					char ___byte0509_OffsetPadding[509];
+					uint8_t ___byte0509;
+				};
+				#pragma pack(pop, tp)
+				struct
+				{
+					char ___byte0509_OffsetPadding_forAlignmentOnly[509];
+					uint8_t ___byte0509_forAlignmentOnly;
+				};
+			};
+		};
+		uint8_t FixedBytes510_t95B284C3FF966246998B23701C3F0F55C6BD7973__padding[510];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
 struct FixedBytes62_t25CC23B7A3CF922DF0D1F0BFD5F801864D4FFD2A 
 {
 	union
@@ -4893,26 +5434,6 @@ struct RawData_t37CAF2D3F74B7723974ED7CEEE9B297D8FA64ED0_marshaled_com
 	intptr_t ___Count;
 	uint8_t ___Data;
 };
-struct MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E 
-{
-	int32_t ___valuesVersion;
-	InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18 ___inlineValues;
-	PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F* ___pooledValues;
-	MotionBindData_tEC26E82716468225475648374331AC1843C49231 ___callbackData;
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 ___Options;
-	float ___Duration;
-	int32_t ___Ease;
-	float ___Delay;
-	int32_t ___Loops;
-	uint8_t ___DelayType;
-	uint8_t ___LoopType;
-	uint8_t ___flags;
-	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___OnLoopCompleteAction;
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCompleteAction;
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCancelAction;
-	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___AnimationCurve;
-	RuntimeObject* ___Scheduler;
-};
 struct MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49 
 {
 	int32_t ___valuesVersion;
@@ -4932,12 +5453,6 @@ struct MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCancelAction;
 	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___AnimationCurve;
 	RuntimeObject* ___Scheduler;
-};
-struct NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D 
-{
-	void* ___m_Buffer;
-	int32_t ___m_Length;
-	int32_t ___m_AllocatorLabel;
 };
 struct NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5 
 {
@@ -4963,22 +5478,17 @@ struct NativeArray_1_tDE29B0ED23AFA32C7BE9737F86F3FD7F71482AD4
 	int32_t ___m_Length;
 	int32_t ___m_AllocatorLabel;
 };
-struct NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C 
+struct NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 
 {
 	void* ___m_Buffer;
 	int32_t ___m_Length;
 	int32_t ___m_AllocatorLabel;
 };
-struct PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F  : public RuntimeObject
+struct NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C 
 {
-	PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F* ___nextNode;
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 ___values;
-	int32_t ___version;
-};
-struct Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 
-{
-	ByReference_1_t3CDA7D8671C0675498976E961F2CDF7BFD5A1534 ____pointer;
-	int32_t ____length;
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
 };
 struct Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 
 {
@@ -4998,6 +5508,11 @@ struct Span_1_t02EB56AB6F390FF5F88AABEEF09FFF138832309E
 struct Span_1_t9441258996DBEDBCCE7037315A81C0A54E6C72BC 
 {
 	ByReference_1_t38BCBFFB1EA29640AE7F078A396CF90569A73AC5 ____pointer;
+	int32_t ____length;
+};
+struct Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D 
+{
+	ByReference_1_t511FCCBD7FB6B00257E5DE246FBAD385B7C38099 ____pointer;
 	int32_t ____length;
 };
 struct Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 
@@ -5069,6 +5584,18 @@ struct FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21
 			alignas(1) FixedBytes4094_t8611441D8BDC6A677C2D9E551086F59EFBFCBBE5 ___bytes;
 		};
 		uint8_t FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21__padding[4096];
+	};
+};
+struct FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E 
+{
+	union
+	{
+		struct
+		{
+			uint16_t ___utf8LengthInBytes;
+			alignas(1) FixedBytes510_t95B284C3FF966246998B23701C3F0F55C6BD7973 ___bytes;
+		};
+		uint8_t FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E__padding[512];
 	};
 };
 struct FixedString64Bytes_t0F1B6FFAFD8C15898CD77D91A79AB36AA078E0A5 
@@ -5148,9 +5675,6 @@ struct MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D_marshaled_com
 	uint16_t ___PrevCompletedLoops;
 	double ___Time;
 };
-struct Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22  : public MulticastDelegate_t
-{
-};
 struct Action_1_t981ADB3D546655C41CBF61B0CB6DC0A30B7BB98A  : public MulticastDelegate_t
 {
 };
@@ -5166,13 +5690,13 @@ struct Action_1_tBDD879E7F1E5537C4AF70686B2D8B3F71B3EB970  : public MulticastDel
 struct Action_1_tDA3B22B8F30B370C379DB2A3AE45BA3084C9459A  : public MulticastDelegate_t
 {
 };
+struct Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F  : public MulticastDelegate_t
+{
+};
 struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404  : public MulticastDelegate_t
 {
 };
 struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87  : public MulticastDelegate_t
-{
-};
-struct Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3  : public MulticastDelegate_t
 {
 };
 struct Action_2_t196615C46378CBE255D98E3AC93DAF60DDAFB5E5  : public MulticastDelegate_t
@@ -5187,7 +5711,7 @@ struct Action_2_tBCF3D7CD6DE90F2F1C32D1EB43345D5551BF3D05  : public MulticastDel
 struct Action_2_tED018E4F16EA309D372F28D2E689F3DFDFB6ED2F  : public MulticastDelegate_t
 {
 };
-struct Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA  : public MulticastDelegate_t
+struct Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45  : public MulticastDelegate_t
 {
 };
 struct Action_3_t9D6C9ACCD4DE73C46E82B293A9F419F6735481EE  : public MulticastDelegate_t
@@ -5202,7 +5726,7 @@ struct Action_3_t7E0296DCCE70D3B122E1752489BF32EF33BE0533  : public MulticastDel
 struct Action_3_t0DA6204B433ED0921932DFE3ABC6CA0AC222D2C6  : public MulticastDelegate_t
 {
 };
-struct Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4  : public MulticastDelegate_t
+struct Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA  : public MulticastDelegate_t
 {
 };
 struct Action_4_tCC25C545144F9082D8637D48982E8A53A5C12638  : public MulticastDelegate_t
@@ -5217,26 +5741,8 @@ struct Action_4_t65A03345F3AB9F4BA4E683A5CF546F1A10207603  : public MulticastDel
 struct Action_4_t3E1BD709E13A92B6409811B8395AA448329DF20B  : public MulticastDelegate_t
 {
 };
-struct MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC  : public RuntimeObject
+struct Action_4_tE95E568F599E88191708BF57FB8664E83EA55281  : public MulticastDelegate_t
 {
-	int32_t ___U3CIdU3Ek__BackingField;
-	bool ___U3CHasCurveAllocatorU3Ek__BackingField;
-	SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* ___sparseSetCore;
-	SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___sparseIndexLookup;
-	MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___coreArray;
-	MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___valuesArray;
-	NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___optionsArray;
-	MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___bindingArray;
-	MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___callbackArray;
-	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___dispatchFlagsArray;
-	AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 ___allocator;
-	NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D ___updateOutput;
-	NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___updateCompletedIndices;
-	int32_t ___tail;
-	int32_t ___customEaseCount;
-	int32_t ___resetVersion;
-	int32_t ___layoutVersion;
-	int32_t ___dispatchVersion;
 };
 struct MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD  : public RuntimeObject
 {
@@ -5322,6 +5828,27 @@ struct MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452  : public Runti
 	int32_t ___layoutVersion;
 	int32_t ___dispatchVersion;
 };
+struct MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C  : public RuntimeObject
+{
+	int32_t ___U3CIdU3Ek__BackingField;
+	bool ___U3CHasCurveAllocatorU3Ek__BackingField;
+	SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* ___sparseSetCore;
+	SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___sparseIndexLookup;
+	MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___coreArray;
+	MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___valuesArray;
+	StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* ___optionsArray;
+	MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___bindingArray;
+	MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___callbackArray;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___dispatchFlagsArray;
+	AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 ___allocator;
+	NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 ___updateOutput;
+	NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___updateCompletedIndices;
+	int32_t ___tail;
+	int32_t ___customEaseCount;
+	int32_t ___resetVersion;
+	int32_t ___layoutVersion;
+	int32_t ___dispatchVersion;
+};
 struct MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB 
 {
 	FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 ___Start;
@@ -5336,6 +5863,11 @@ struct MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098
 {
 	FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21 ___Start;
 	FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21 ___End;
+};
+struct MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 
+{
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___Start;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___End;
 };
 struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
 {
@@ -5441,6 +5973,26 @@ struct MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E
 	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___AnimationCurve;
 	RuntimeObject* ___Scheduler;
 };
+struct MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA 
+{
+	int32_t ___valuesVersion;
+	InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74 ___inlineValues;
+	PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E* ___pooledValues;
+	MotionBindData_tEC26E82716468225475648374331AC1843C49231 ___callbackData;
+	StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 ___Options;
+	float ___Duration;
+	int32_t ___Ease;
+	float ___Delay;
+	int32_t ___Loops;
+	uint8_t ___DelayType;
+	uint8_t ___LoopType;
+	uint8_t ___flags;
+	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___OnLoopCompleteAction;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCompleteAction;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCancelAction;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___AnimationCurve;
+	RuntimeObject* ___Scheduler;
+};
 struct PooledValues_t56FEA532FCDFDFCF8DA62E417D0EE2D831DA7E7D  : public RuntimeObject
 {
 	PooledValues_t56FEA532FCDFDFCF8DA62E417D0EE2D831DA7E7D* ___nextNode;
@@ -5457,6 +6009,12 @@ struct PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A  : public RuntimeO
 {
 	PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A* ___nextNode;
 	MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098 ___values;
+	int32_t ___version;
+};
+struct PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E  : public RuntimeObject
+{
+	PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E* ___nextNode;
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 ___values;
 	int32_t ___version;
 };
 struct MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 
@@ -5525,10 +6083,6 @@ struct MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_StaticFiel
 {
 	LinkedPool_1_t80158EE775ABC5503259FF2C56B21399E8C68900 ___pool;
 };
-struct PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F_StaticFields
-{
-	LinkedPool_1_tE14A66A072E64111A4FB8B00181E7CA36D148734 ___pool;
-};
 struct Type_t_StaticFields
 {
 	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
@@ -5538,10 +6092,6 @@ struct Type_t_StaticFields
 	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
 	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
 	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
-};
-struct MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC_StaticFields
-{
-	bool ___CanSkipEvaluationDuringSequenceDelay;
 };
 struct MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD_StaticFields
 {
@@ -5559,6 +6109,10 @@ struct MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452_StaticFields
 {
 	bool ___CanSkipEvaluationDuringSequenceDelay;
 };
+struct MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C_StaticFields
+{
+	bool ___CanSkipEvaluationDuringSequenceDelay;
+};
 struct PooledValues_t56FEA532FCDFDFCF8DA62E417D0EE2D831DA7E7D_StaticFields
 {
 	LinkedPool_1_tBA56F5794C047FA1552ABB0A4ABA275BDD5BEDBD ___pool;
@@ -5570,6 +6124,10 @@ struct PooledValues_t7990387DD9C21F3A6ED29714E718E7369E00091C_StaticFields
 struct PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A_StaticFields
 {
 	LinkedPool_1_tB35210B6204478C21D87F893EFFA78A95A3B18B6 ___pool;
+};
+struct PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E_StaticFields
+{
+	LinkedPool_1_t584001B4160DD9CDEA8479A02074E50B002013DA ___pool;
 };
 #ifdef __clang__
 #pragma clang diagnostic pop
@@ -5606,34 +6164,34 @@ struct MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E  : public Runt
 		m_Items[index] = value;
 	}
 };
-struct MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366  : public RuntimeArray
+struct MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4  : public RuntimeArray
 {
-	ALIGN_FIELD (8) MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 m_Items[1];
+	ALIGN_FIELD (8) MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 m_Items[1];
 
-	inline MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 GetAt(il2cpp_array_size_t index) const
+	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 GetAt(il2cpp_array_size_t index) const
 	{
 		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
 		return m_Items[index];
 	}
-	inline MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* GetAddressAt(il2cpp_array_size_t index)
+	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* GetAddressAt(il2cpp_array_size_t index)
 	{
 		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
 		return m_Items + index;
 	}
-	inline void SetAt(il2cpp_array_size_t index, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 value)
+	inline void SetAt(il2cpp_array_size_t index, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 value)
 	{
 		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
 		m_Items[index] = value;
 	}
-	inline MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 GetAtUnchecked(il2cpp_array_size_t index) const
+	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 GetAtUnchecked(il2cpp_array_size_t index) const
 	{
 		return m_Items[index];
 	}
-	inline MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* GetAddressAtUnchecked(il2cpp_array_size_t index)
 	{
 		return m_Items + index;
 	}
-	inline void SetAtUnchecked(il2cpp_array_size_t index, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 value)
+	inline void SetAtUnchecked(il2cpp_array_size_t index, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 value)
 	{
 		m_Items[index] = value;
 	}
@@ -5832,38 +6390,6 @@ struct MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE  : pub
 		#endif
 	}
 };
-struct MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4  : public RuntimeArray
-{
-	ALIGN_FIELD (8) MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 m_Items[1];
-
-	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 GetAt(il2cpp_array_size_t index) const
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items[index];
-	}
-	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* GetAddressAt(il2cpp_array_size_t index)
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items + index;
-	}
-	inline void SetAt(il2cpp_array_size_t index, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 value)
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		m_Items[index] = value;
-	}
-	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 GetAtUnchecked(il2cpp_array_size_t index) const
-	{
-		return m_Items[index];
-	}
-	inline MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* GetAddressAtUnchecked(il2cpp_array_size_t index)
-	{
-		return m_Items + index;
-	}
-	inline void SetAtUnchecked(il2cpp_array_size_t index, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 value)
-	{
-		m_Items[index] = value;
-	}
-};
 struct MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643  : public RuntimeArray
 {
 	ALIGN_FIELD (8) MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB m_Items[1];
@@ -5992,6 +6518,38 @@ struct MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA11EEEC28C3431085F  : public 
 		m_Items[index] = value;
 	}
 };
+struct MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A  : public RuntimeArray
+{
+	ALIGN_FIELD (8) MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 m_Items[1];
+
+	inline MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 value)
+	{
+		m_Items[index] = value;
+	}
+};
 struct SlotU5BU5D_t588E66077C752818BD0A4ACFD1D567CDD515AD64  : public RuntimeArray
 {
 	ALIGN_FIELD (8) Slot_tB6002893C782FCD2D9792AF666F295B90700F710 m_Items[1];
@@ -6026,79 +6584,29 @@ struct SlotU5BU5D_t588E66077C752818BD0A4ACFD1D567CDD515AD64  : public RuntimeArr
 };
 
 
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5DAF26A61A66871F2BFC78D888F51939BED4E227_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_gshared (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m68F817434AA1D5C162DF3761A89C731F56476EF6_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mE3E0CC624396EE2CF282ADD8B942B09323AF30E8_gshared (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m9F5AF843B1C070559E9F17EDC8978A5C13979A2F_gshared (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_gshared_inline (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, int32_t ___0_initialCapacity, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___1_allocator, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m60E0066AC25C7F4A75F4B60C02E89BF5094BE852_gshared_inline (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_mB472C86D24172D0BAE7EF37E55779C93CE130E8C_gshared (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_gshared_inline (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m4A7342FE8B9AC4FDD1355D70C8AA3DC4FCC8B851_gshared (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_gshared_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 MemoryExtensions_AsSpan_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mE49951F848A3FF97D178F1478DFD0E076AAF25C3_gshared_inline (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_mDFC34FEC1C37E55190F30FD58BFFFFF715BB1B6E_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_gshared_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mF775D862F9BC01384BDD59AE8647865B621FFF8A_gshared_inline (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mBF1C17E65F318ED94EBCC3EB26D8DCB3A79CFF2E_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m35842590DC18955272DB8AF5B5613B0F425A4C29_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___0_values, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_gshared_inline (Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_obj, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_gshared_inline (Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_gshared_inline (Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_gshared_inline (Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m54559EBE07E0675CBFB45A1374334B68F3CD9716_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_m81F4FA2F9BD1778EECD2C38D7A02F68AC97A0321_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m2351BE63364E1F3A747509FBA7E3F44C391A4747_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m7219D737598AD9FE71A22B0E323E5812DDCD82AF_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m685912C6447C1E5AB4D3FFECEF82F8E5BC575D62_gshared (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D ___0_nativeArray, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m5B836DA3F962DAEFF1F911A9F65A921A5D44739F_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_outputPtr, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_m75F22531984077932442C153BF7E69B6C52A158B_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_m0A5FADF3D1459E41C1ADBEBE725489190B9A563D_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m800CB1663C7CF7B40AD359D14500B6F13B04C9EF_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m6545BF0EF01703C9C91041456ED51AE655976E0D_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m1141F760D3A80FD05CF080952B7077974A68BFDF_gshared_inline (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m9F5AF843B1C070559E9F17EDC8978A5C13979A2F_gshared (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_gshared_inline (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m4A7342FE8B9AC4FDD1355D70C8AA3DC4FCC8B851_gshared (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_m5620E65FF603644F44EC9E3C0F679CAE437C7D29_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m168EDB8C36038A0DDEA34FD68EAF52250BB21AFE_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mD30703B46E9A3DDB2991CC60A2E2899938C127B8_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) ;
@@ -6108,6 +6616,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m5F5AF346671F7CD5A7BEE4ABE60B714AD85FDFE3_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m3E19AA55B1B61198BAAFC7CD75A725B32FA73C85_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, double* ___1_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_mE72298D5E1B60BA443B5CB15413612F8A55B9CB2_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m08431FD4B0BCAF1FBC20007E2A950F0259A0A59A_gshared_inline (Action_1_t981ADB3D546655C41CBF61B0CB6DC0A30B7BB98A* __this, double ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m897E19C5EE26F6E3F5ED6BB2A5C0C3F78CBE1903_gshared_inline (Action_2_t196615C46378CBE255D98E3AC93DAF60DDAFB5E5* __this, double ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_m176416396A5D9FBAC6ECABE869ACE5224E0D909D_gshared_inline (Action_3_t9D6C9ACCD4DE73C46E82B293A9F419F6735481EE* __this, double ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) ;
@@ -6117,6 +6626,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValu
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mA789FCA2DEE4BBA40F93A84EAEC080718C5B1EE0_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m949F84E9C5186C621CED1D83A026B6DC522D9FBF_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m159622E58C6E58795C1B7F8EEEDC2CE445D31A06_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m016859308F174C8D786950978B11A1869C751E44_gshared (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5 ___0_nativeArray, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m77C4859AB2911C87F7FEDA3642C13F2E6C1D324E_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_denseIndex, double* ___1_outputPtr, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m31DED43A4DCBD7A2D672E9BFC8D8D5DF5DD580D1_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
@@ -6125,9 +6635,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mB40F81
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_mEF15A3C90E6A335F24B3276E7B50F2DDC6F3D509_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double MotionStorage_3_Evaluate_mD044EF92F993B24EA20FBCC98E3731423D8CCFD2_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m3505D925FBEBD7082CBE6CB85DA306A769092C89_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, double* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_mB0ABA27C94C6208FEA5A3715D952DE18B34AFF53_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_mF566652521F81A4181A2BF7D38EC67885894ECA9_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m05D9D8E3F4E8A5083004799767E9894C850B858D_gshared_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m5244E817526A9D7B588DEC797DE43748CC2191F9_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_mE033CC5CB079C53A2C190627DF24D104A107D5AF_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m8BB5CC5B8078266D0B01302AC6C2354EF531E08F_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) ;
@@ -6245,27 +6765,61 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_T
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_mCC0209C380C25C7FE52CCF605D413CB698966772_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m82D257D8EE21AD3A6316180672C2FE63B5F0EC05_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_mF9D9FB08965D923A442D698EE8DC5CF8B2F63C56_gshared_inline (Span_1_t9441258996DBEDBCCE7037315A81C0A54E6C72BC* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m4A2A5CF976CE2D8577F72EEF5C1BBDAB5099EABF_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_mC48AE6EA64B5922BA2C4B664B85BC705A5C4B335_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m56AF04C27C0726837EF83B371884D091929C7B38_gshared (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mD1FD81B92F92C8D521883438F8C9173AE07A248E_gshared_inline (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m5CE2F5F7BB845FF867F7466CCAC74D212443E91E_gshared (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D MemoryExtensions_AsSpan_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m4DB24EF13F815816599C7E01A747F008218876F1_gshared_inline (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_mFBDFA767E1C4E91562A15CECFFA163F6E5CF794A_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m0C5D84AE7B4E852F7399E71968E3DEC628AC3C18_gshared_inline (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mD60D3CE2F04C6C39FEB93E577D5685F9F6885975_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m1C3B3D33CDE9DB25A8961C316C328C70CBBD6722_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m42EC5F97A4068B350F0C15E934E8F5D41889B2E7_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___0_values, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_gshared_inline (Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_gshared_inline (Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_gshared_inline (Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_gshared_inline (Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m3542323A8B4C558F0F329277B0B97D42183E83D9_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mC45B453DE80C1895691B84B604C810D0E552BEF5_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mDB8843EF8A926767AC6460E311C064A89EBD2558_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___1_values, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, float ___3_progress, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_mE6E67A5F29A5B403796921E5DEFD3CB24DBB1853_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_m073E3D0CBED24264358C6B2E5B8BA9E754781F3A_gshared (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 ___0_nativeArray, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m1A5CF4B3628A080BDD84FD066E6E1F3A1040F566_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_outputPtr, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mADBE30247F24F035E002F4D3185FD2580A1B7BCC_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_m4EDDA163BE07B43E00F421216561F6B76683481E_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_mF575BEC52EBA258C910ED0C163E039A0C6C71369_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m4F7190947068054D3366CDFA3B02C171E3278180_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m696B395F487A52FB9696CFAAC0444295CCE98C1C_gshared_inline (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mAC3C34BA1905AB5B79E483CD9BB082B7D667F703_gshared_inline (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, int32_t ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m894455B23FF1FC83B6A9246F00AC4C8341026212_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m4D353D031745F3903A116227659D7654EB5487FC_gshared_inline (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76* __this, MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_gshared_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m513968BDBFF3CFCE89F3F77FE44CAB22CA474EF9_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m89D2FD0DEB57F58478DB9EA077DB689A358C7318_gshared (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5EE60E2CED7F6DFE5877159230CAAA8D6B4B38FF_gshared (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_m8A5F08DC2ADB42A9185FE1393F44ED05D0D9BBDC_gshared (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m2724A82C274581F71A31BFE327AE09952D8DFB6A_gshared (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F_gshared (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_m45618D7E1F43B18775E30C583A982C48E8C953C7_gshared (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mD6664877EDE9488D7BBF94503EA713FB7F501605_gshared (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297_gshared (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m2F46D64B6948A1B35D8378DC7CBF709D0D957388_gshared_inline (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledValues_Read_m721BE3CC1F5C00E7F249ED93074BD98F34975602_gshared (PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F* __this, int32_t ___0_expectedVersion, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___1_result, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledValues_Read_m68BE7B36A75DCC490D3A84B66E44BB875F4028C1_gshared (PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34* __this, int32_t ___0_expectedVersion, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_result, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m9BAC4ED1E302C4ACF321FA2203A7C01FB97B7DFD_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m3C532E74E0DFE9C2431423895EF8C56A4E5C1459_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m99BE1F21C535A4900E29FD0972E520AC8DC29FFE_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_gshared_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m2724A82C274581F71A31BFE327AE09952D8DFB6A_gshared (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_gshared_inline (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledValues_Read_m68BE7B36A75DCC490D3A84B66E44BB875F4028C1_gshared (PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34* __this, int32_t ___0_expectedVersion, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_result, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mE6717E211C2A9350C887E05954BC51CF7CD58D7C_gshared_inline (Span_1_t1BAA44B4FD341D311EE6A9BADCA618068E4238A9* __this, MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mC16865EEF76BD46A35D11A0E7F649DF3E96003FA_gshared_inline (Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4* __this, StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB_mE674A7956761DFA7243F8ABED27694CC5F7F136E_gshared (MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
@@ -6280,33 +6834,37 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m548B7CC09639E8
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098_mEB7EE8D23522EDAB3AF122EB23B6EC610FD87936_gshared (MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA11EEEC28C3431085F** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m5C13C486C4972B2E2B6B1971FB4A8A598E65879C_gshared_inline (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledValues_Read_m3F7E62596049A39B2ABB7E917C9A54816238FA5F_gshared (PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A* __this, int32_t ___0_expectedVersion, MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098* ___1_result, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m79CC7FD9EDD5D98EDFC0A2E4B9FED7798D4F89E0_gshared_inline (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D* __this, MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m36A666798A179D657A37C42A6804E2D375439E45_gshared (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m9DA1B2DCD35989E35CCEE0D1C7AE39EE013D5C34_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledValues_Read_m5ACF33537361AD7A4E3F0B491B2226DD0A8F538B_gshared (PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E* __this, int32_t ___0_expectedVersion, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___1_result, const RuntimeMethod* method) ;
 
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SparseSetCore__ctor_mB5E552E9C3313F0B9E3665B22A58FD367F254AEF (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_initialCapacity, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RewindableAllocatorFactory_Initialize_mD79E43076F88992056BE03CDE7AD3AB5C23E05AA (const RuntimeMethod* method) ;
-inline bool MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method)
+inline bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method)
 {
-	return ((  bool (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, const RuntimeMethod*))MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_gshared_inline)(__this, method);
+	return ((  bool (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, const RuntimeMethod*))MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared_inline)(__this, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 RewindableAllocatorFactory_CreateAllocator_mDC1E8527A976304B6E5E2DBA18C4DBB935650AC7 (const RuntimeMethod* method) ;
-inline void MotionStorage_3_set_HasCurveAllocator_m5DAF26A61A66871F2BFC78D888F51939BED4E227_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, bool ___0_value, const RuntimeMethod* method)
+inline void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method)
 {
-	((  void (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, bool, const RuntimeMethod*))MotionStorage_3_set_HasCurveAllocator_m5DAF26A61A66871F2BFC78D888F51939BED4E227_gshared_inline)(__this, ___0_value, method);
+	((  void (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, bool, const RuntimeMethod*))MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared_inline)(__this, ___0_value, method);
 }
 inline RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73 (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* __this, const RuntimeMethod* method)
 {
 	return ((  RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* (*) (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*, const RuntimeMethod*))AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_gshared)(__this, method);
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) ;
-inline void MotionStorage_3_ReleaseUpdateBuffers_m68F817434AA1D5C162DF3761A89C731F56476EF6 (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method)
+inline void MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48 (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method)
 {
-	((  void (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, const RuntimeMethod*))MotionStorage_3_ReleaseUpdateBuffers_m68F817434AA1D5C162DF3761A89C731F56476EF6_gshared)(__this, method);
+	((  void (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, const RuntimeMethod*))MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48_gshared)(__this, method);
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline (int32_t ___0_x, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) ;
-inline void NativeArray_1__ctor_mE3E0CC624396EE2CF282ADD8B942B09323AF30E8 (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+inline void NativeArray_1__ctor_m9F5AF843B1C070559E9F17EDC8978A5C13979A2F (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
 {
-	((  void (*) (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mE3E0CC624396EE2CF282ADD8B942B09323AF30E8_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+	((  void (*) (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m9F5AF843B1C070559E9F17EDC8978A5C13979A2F_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
 }
 inline bool NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
 {
@@ -6321,13 +6879,13 @@ inline void NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D (Native
 {
 	((  void (*) (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*, const RuntimeMethod*))NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_gshared)(__this, method);
 }
-inline bool NativeArray_1_get_IsCreated_m60E0066AC25C7F4A75F4B60C02E89BF5094BE852_inline (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, const RuntimeMethod* method)
+inline bool NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_inline (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method)
 {
-	return ((  bool (*) (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*, const RuntimeMethod*))NativeArray_1_get_IsCreated_m60E0066AC25C7F4A75F4B60C02E89BF5094BE852_gshared_inline)(__this, method);
+	return ((  bool (*) (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5*, const RuntimeMethod*))NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_gshared_inline)(__this, method);
 }
-inline void NativeArray_1_Dispose_mB472C86D24172D0BAE7EF37E55779C93CE130E8C (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, const RuntimeMethod* method)
+inline void NativeArray_1_Dispose_m4A7342FE8B9AC4FDD1355D70C8AA3DC4FCC8B851 (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method)
 {
-	((  void (*) (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*, const RuntimeMethod*))NativeArray_1_Dispose_mB472C86D24172D0BAE7EF37E55779C93CE130E8C_gshared)(__this, method);
+	((  void (*) (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5*, const RuntimeMethod*))NativeArray_1_Dispose_m4A7342FE8B9AC4FDD1355D70C8AA3DC4FCC8B851_gshared)(__this, method);
 }
 inline void NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
 {
@@ -6337,9 +6895,9 @@ inline Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MemoryExtensions_AsSpan_
 {
 	return ((  Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 (*) (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_gshared_inline)(___0_array, method);
 }
-inline Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 MemoryExtensions_AsSpan_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mE49951F848A3FF97D178F1478DFD0E076AAF25C3_inline (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___0_array, const RuntimeMethod* method)
+inline Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method)
 {
-	return ((  Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 (*) (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mE49951F848A3FF97D178F1478DFD0E076AAF25C3_gshared_inline)(___0_array, method);
+	return ((  Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 (*) (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_gshared_inline)(___0_array, method);
 }
 inline Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method)
 {
@@ -6349,9 +6907,9 @@ inline Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MemoryExtensions_AsSpan_
 {
 	return ((  Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 (*) (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_gshared_inline)(___0_array, method);
 }
-inline void MotionStorage_3_GrowStorage_mDFC34FEC1C37E55190F30FD58BFFFFF715BB1B6E (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
+inline void MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
 {
-	((  void (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, const RuntimeMethod*))MotionStorage_3_GrowStorage_mDFC34FEC1C37E55190F30FD58BFFFFF715BB1B6E_gshared)(__this, ___0_minimumCapacity, method);
+	((  void (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, int32_t, const RuntimeMethod*))MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D_gshared)(__this, ___0_minimumCapacity, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SparseSetCore_EnsureCapacity_mA7A43DB29C33527D4F0CA5AD784D3EB7882D9263 (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_capacity, const RuntimeMethod* method) ;
 inline void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
@@ -6362,9 +6920,9 @@ inline void ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503
 {
 	((  void (*) (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_gshared_inline)(___0_array, ___1_minimumCapacity, method);
 }
-inline void ArrayHelper_EnsureCapacity_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mF775D862F9BC01384BDD59AE8647865B621FFF8A_inline (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
+inline void ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
 {
-	((  void (*) (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mF775D862F9BC01384BDD59AE8647865B621FFF8A_gshared_inline)(___0_array, ___1_minimumCapacity, method);
+	((  void (*) (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_gshared_inline)(___0_array, ___1_minimumCapacity, method);
 }
 inline void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
 {
@@ -6381,254 +6939,6 @@ inline void ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2
 inline void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
 {
 	((  void (*) (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline)(___0_array, ___1_minimumCapacity, method);
-}
-inline bool MotionBuilder_3_get_HasConfiguration_mBF1C17E65F318ED94EBCC3EB26D8DCB3A79CFF2E_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, const RuntimeMethod*))MotionBuilder_3_get_HasConfiguration_mBF1C17E65F318ED94EBCC3EB26D8DCB3A79CFF2E_gshared_inline)(__this, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, MotionBindData_tEC26E82716468225475648374331AC1843C49231*, const RuntimeMethod*))MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_gshared_inline)(__this, ___0_builder, ___1_bindData, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m35842590DC18955272DB8AF5B5613B0F425A4C29 (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, MotionBindData_tEC26E82716468225475648374331AC1843C49231*, uint8_t, const RuntimeMethod*))MotionStorage_3_CreateConfigured_m35842590DC18955272DB8AF5B5613B0F425A4C29_gshared)(__this, ___0_builder, ___1_bindData, ___2_timeKind, method);
-}
-inline void MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, const RuntimeMethod*))MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_gshared_inline)(__this, ___0_minimumCapacity, method);
-}
-inline void MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___0_values, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107*, const RuntimeMethod*))MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_gshared_inline)(__this, ___0_values, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, float, const RuntimeMethod*))MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_gshared_inline)(__this, ___0_index, ___1_duration, method);
-}
-inline bool MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, const RuntimeMethod*))MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_gshared_inline)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0 (ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___0_startValue, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_endValue, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* ___3_context, const RuntimeMethod* method) ;
-inline void MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*, const RuntimeMethod*))MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_gshared_inline)(___0_bindData, ___1_value, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, const RuntimeMethod*))MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_gshared_inline)(__this, ___0_index, method);
-}
-inline Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22** UnsafeUtility_As_TisRuntimeObject_TisAction_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_m295930FB97CF0D41A30F3E8C9F624793D5B27FFB_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_inline (Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_obj, const RuntimeMethod* method)
-{
-	((  void (*) (Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, const RuntimeMethod*))Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_gshared_inline)(__this, ___0_obj, method);
-}
-inline Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3** UnsafeUtility_As_TisRuntimeObject_TisAction_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3_mAD191420EDBC8C8FBCA5A1B3D4A0AD0948AF4B90_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_inline (Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method)
-{
-	((  void (*) (Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, const RuntimeMethod*))Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_gshared_inline)(__this, ___0_arg1, ___1_arg2, method);
-}
-inline Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA** UnsafeUtility_As_TisRuntimeObject_TisAction_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA_m460423BDA437B7EF990381DEC752A22431B354D8_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_inline (Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method)
-{
-	((  void (*) (Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, method);
-}
-inline Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4** UnsafeUtility_As_TisRuntimeObject_TisAction_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4_mC6B512170AB2DD6EAE2B8BAF3665D5B63B5A1D95_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_inline (Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method)
-{
-	((  void (*) (Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, method);
-}
-inline bool MotionBuilder_3_get_CancelOnError_m54559EBE07E0675CBFB45A1374334B68F3CD9716_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, const RuntimeMethod*))MotionBuilder_3_get_CancelOnError_m54559EBE07E0675CBFB45A1374334B68F3CD9716_gshared_inline)(__this, method);
-}
-inline bool MotionBuilder_3_get_SkipValuesDuringDelay_m81F4FA2F9BD1778EECD2C38D7A02F68AC97A0321_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E*, const RuntimeMethod*))MotionBuilder_3_get_SkipValuesDuringDelay_m81F4FA2F9BD1778EECD2C38D7A02F68AC97A0321_gshared_inline)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___0_animationCurve, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___1_allocator, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve_Dispose_m1C0E5159BB7F29FAD12B387C593A5C3A4E088E3C (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, float ___0_time, const RuntimeMethod* method) ;
-inline void MotionStorage_3_InvokeImmediate_m2351BE63364E1F3A747509FBA7E3F44C391A4747 (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107*, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13*, float, const RuntimeMethod*))MotionStorage_3_InvokeImmediate_m2351BE63364E1F3A747509FBA7E3F44C391A4747_gshared)(___0_bindData, ___1_values, ___2_options, ___3_progress, method);
-}
-inline AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m7219D737598AD9FE71A22B0E323E5812DDCD82AF (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method)
-{
-	return ((  AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, const RuntimeMethod*))MotionStorage_3_GetCurveAllocator_m7219D737598AD9FE71A22B0E323E5812DDCD82AF_gshared)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve__ctor_m3AD50473C7E68E08F43BDA4D59FF9DCA8EC4ADA4 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___0_allocator, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve_CopyFrom_m7BA8522B4BF457E0D81780864E70DFD81004CE24 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* ___0_animationCurve, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float EaseUtility_Evaluate_m81A1498D9148087F83081BED41176712D7EC4E50 (float ___0_t, int32_t ___1_ease, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) ;
-inline int32_t MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, const RuntimeMethod*))MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_gshared_inline)(__this, method);
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_index, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC ___0_sparseIndex, const RuntimeMethod* method) ;
-inline NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6 (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
-{
-	return ((  NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C (*) (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*, const RuntimeMethod*))NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_gshared)(__this, method);
-}
-inline void* NativeArrayUnsafeUtility_GetUnsafePtr_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m685912C6447C1E5AB4D3FFECEF82F8E5BC575D62 (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D ___0_nativeArray, const RuntimeMethod* method)
-{
-	return ((  void* (*) (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D, const RuntimeMethod*))NativeArrayUnsafeUtility_GetUnsafePtr_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m685912C6447C1E5AB4D3FFECEF82F8E5BC575D62_gshared)(___0_nativeArray, method);
-}
-inline void MotionStorage_3_RemoveAt_m5B836DA3F962DAEFF1F911A9F65A921A5D44739F_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_outputPtr, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*, const RuntimeMethod*))MotionStorage_3_RemoveAt_m5B836DA3F962DAEFF1F911A9F65A921A5D44739F_gshared_inline)(__this, ___0_denseIndex, ___1_outputPtr, method);
-}
-inline bool MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, const RuntimeMethod*))MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_gshared_inline)(__this, ___0_denseIndex, method);
-}
-inline bool MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method)
-{
-	return ((  bool (*) (int32_t, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, const RuntimeMethod*))MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_gshared_inline)(___0_version, ___1_handle, method);
-}
-inline int32_t MotionStorage_3_TryCancelCore_m75F22531984077932442C153BF7E69B6C52A158B (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCancelCore_m75F22531984077932442C153BF7E69B6C52A158B_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22 (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE (const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) ;
-inline int32_t MotionStorage_3_TryCompleteCore_m0A5FADF3D1459E41C1ADBEBE725489190B9A563D (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCompleteCore_m0A5FADF3D1459E41C1ADBEBE725489190B9A563D_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float* ___0_progress, const RuntimeMethod* method) ;
-inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method)
-{
-	return ((  Color_tD001788D726C3A7F1379BEED0260B9591F440C1F (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, int32_t, double, float, const RuntimeMethod*))MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_gshared_inline)(__this, ___0_index, ___1_time, ___2_progress, method);
-}
-inline void MotionBinding_UpdateUnsafe_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m800CB1663C7CF7B40AD359D14500B6F13B04C9EF_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562*, uint8_t, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*, const RuntimeMethod*))MotionBinding_UpdateUnsafe_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m800CB1663C7CF7B40AD359D14500B6F13B04C9EF_gshared_inline)(__this, ___0_stateCount, ___1_value, method);
-}
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline (const RuntimeMethod* method) ;
-inline void Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* __this, Exception_t* ___0_obj, const RuntimeMethod* method)
-{
-	((  void (*) (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04*, Exception_t*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
-}
-inline int32_t MotionStorage_3_GetCurrentDenseIndex_m6545BF0EF01703C9C91041456ED51AE655976E0D (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, int32_t, const RuntimeMethod*))MotionStorage_3_GetCurrentDenseIndex_m6545BF0EF01703C9C91041456ED51AE655976E0D_gshared)(__this, ___0_handle, ___1_versionBeforeCallbacks, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, int32_t ___0_completedLoops, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, float* ___1_progress, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionData_Update_m5B3BC2C8E45492DB4682325ACCFBC36BE289538F (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, float* ___1_progress, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionData_TryGetPreviousLoopEnd_m42F5A9893ED5A1493B996BBAC40705A3F25F77A3 (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, double* ___1_endTime, float* ___2_progress, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138 (double* __this, double ___0_obj, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionState_get_WasStatusChanged_m9618DFD6BA628253A183FE3C50464674CDCEA95A (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* __this, const RuntimeMethod* method) ;
-inline Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
-{
-	return ((  Slot_tB6002893C782FCD2D9792AF666F295B90700F710* (*) (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_gshared_inline)(__this, ___0_handle, ___1_checkIsInSequence, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double MotionParameters_get_TotalDuration_mB7A505F6BCE808D3071AF959E08FC6B1ECCD9047 (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA (float ___0_val1, float ___1_val2, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsInfinity_mF1F2BB1A8094AF95520E754AE9888993EA948B34_inline (double ___0_d, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionDebugInfo__ctor_mD0436D1CCB3B2E357110455A51A6F80EAE89A23B (MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, const RuntimeMethod* method) ;
-inline Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method)
-{
-	return ((  Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B (*) (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline)(___0_array, method);
-}
-inline void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B*, const RuntimeMethod*))Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline)(__this, method);
-}
-inline void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219*, const RuntimeMethod*))Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline)(__this, method);
-}
-inline void Span_1_Clear_m1141F760D3A80FD05CF080952B7077974A68BFDF_inline (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76*, const RuntimeMethod*))Span_1_Clear_m1141F760D3A80FD05CF080952B7077974A68BFDF_gshared_inline)(__this, method);
-}
-inline void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0*, const RuntimeMethod*))Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline)(__this, method);
-}
-inline Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method)
-{
-	return ((  Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 (*) (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline)(___0_array, method);
-}
-inline void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35*, const RuntimeMethod*))Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline)(__this, method);
-}
-inline Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method)
-{
-	return ((  Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 (*) (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline)(___0_array, method);
-}
-inline void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7*, const RuntimeMethod*))Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline)(__this, method);
-}
-inline void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305*, const RuntimeMethod*))Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RewindableAllocator_Rewind_m8EB623F05C707C3AF52FF082A7C095FE3A1CE595 (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC (Type_t* ___0_left, Type_t* ___1_right, const RuntimeMethod* method) ;
-inline bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, const RuntimeMethod*))MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared_inline)(__this, method);
-}
-inline void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, bool, const RuntimeMethod*))MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared_inline)(__this, ___0_value, method);
-}
-inline void MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48 (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, const RuntimeMethod*))MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48_gshared)(__this, method);
-}
-inline void NativeArray_1__ctor_m9F5AF843B1C070559E9F17EDC8978A5C13979A2F (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
-{
-	((  void (*) (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m9F5AF843B1C070559E9F17EDC8978A5C13979A2F_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
-}
-inline bool NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_inline (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5*, const RuntimeMethod*))NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_gshared_inline)(__this, method);
-}
-inline void NativeArray_1_Dispose_m4A7342FE8B9AC4FDD1355D70C8AA3DC4FCC8B851 (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method)
-{
-	((  void (*) (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5*, const RuntimeMethod*))NativeArray_1_Dispose_m4A7342FE8B9AC4FDD1355D70C8AA3DC4FCC8B851_gshared)(__this, method);
-}
-inline Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method)
-{
-	return ((  Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 (*) (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_gshared_inline)(___0_array, method);
-}
-inline void MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, int32_t, const RuntimeMethod*))MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D_gshared)(__this, ___0_minimumCapacity, method);
-}
-inline void ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_gshared_inline)(___0_array, ___1_minimumCapacity, method);
 }
 inline bool MotionBuilder_3_get_HasConfiguration_m5620E65FF603644F44EC9E3C0F679CAE437C7D29_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method)
 {
@@ -6707,6 +7017,9 @@ inline bool MotionBuilder_3_get_SkipValuesDuringDelay_m2585E7764C255C8BF6D9C0D2E
 {
 	return ((  bool (*) (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49*, const RuntimeMethod*))MotionBuilder_3_get_SkipValuesDuringDelay_m2585E7764C255C8BF6D9C0D2E03C76D33F24CB90_gshared_inline)(__this, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___0_animationCurve, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve_Dispose_m1C0E5159BB7F29FAD12B387C593A5C3A4E088E3C (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, float ___0_time, const RuntimeMethod* method) ;
 inline void MotionStorage_3_InvokeImmediate_mA789FCA2DEE4BBA40F93A84EAEC080718C5B1EE0 (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method)
 {
 	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12*, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13*, float, const RuntimeMethod*))MotionStorage_3_InvokeImmediate_mA789FCA2DEE4BBA40F93A84EAEC080718C5B1EE0_gshared)(___0_bindData, ___1_values, ___2_options, ___3_progress, method);
@@ -6715,9 +7028,21 @@ inline AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3
 {
 	return ((  AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, const RuntimeMethod*))MotionStorage_3_GetCurveAllocator_m949F84E9C5186C621CED1D83A026B6DC522D9FBF_gshared)(__this, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve__ctor_m3AD50473C7E68E08F43BDA4D59FF9DCA8EC4ADA4 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___0_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve_CopyFrom_m7BA8522B4BF457E0D81780864E70DFD81004CE24 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* ___0_animationCurve, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float EaseUtility_Evaluate_m81A1498D9148087F83081BED41176712D7EC4E50 (float ___0_t, int32_t ___1_ease, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) ;
 inline int32_t MotionStorage_3_get_Id_m159622E58C6E58795C1B7F8EEEDC2CE445D31A06_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method)
 {
 	return ((  int32_t (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, const RuntimeMethod*))MotionStorage_3_get_Id_m159622E58C6E58795C1B7F8EEEDC2CE445D31A06_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC ___0_sparseIndex, const RuntimeMethod* method) ;
+inline NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6 (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C (*) (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*, const RuntimeMethod*))NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_gshared)(__this, method);
 }
 inline void* NativeArrayUnsafeUtility_GetUnsafePtr_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m016859308F174C8D786950978B11A1869C751E44 (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5 ___0_nativeArray, const RuntimeMethod* method)
 {
@@ -6739,10 +7064,16 @@ inline int32_t MotionStorage_3_TryCancelCore_mB40F818BFFFEEE0B2D4D91492C48DD2688
 {
 	return ((  int32_t (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCancelCore_mB40F818BFFFEEE0B2D4D91492C48DD268847A315_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) ;
 inline int32_t MotionStorage_3_TryCompleteCore_mEF15A3C90E6A335F24B3276E7B50F2DDC6F3D509 (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
 {
 	return ((  int32_t (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCompleteCore_mEF15A3C90E6A335F24B3276E7B50F2DDC6F3D509_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float* ___0_progress, const RuntimeMethod* method) ;
 inline double MotionStorage_3_Evaluate_mD044EF92F993B24EA20FBCC98E3731423D8CCFD2_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method)
 {
 	return ((  double (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, int32_t, double, float, const RuntimeMethod*))MotionStorage_3_Evaluate_mD044EF92F993B24EA20FBCC98E3731423D8CCFD2_gshared_inline)(__this, ___0_index, ___1_time, ___2_progress, method);
@@ -6751,18 +7082,76 @@ inline void MotionBinding_UpdateUnsafe_TisDouble_tE150EF3D1D43DEE85D533810AB4C74
 {
 	((  void (*) (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562*, uint8_t, double*, const RuntimeMethod*))MotionBinding_UpdateUnsafe_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m3505D925FBEBD7082CBE6CB85DA306A769092C89_gshared_inline)(__this, ___0_stateCount, ___1_value, method);
 }
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline (const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* __this, Exception_t* ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04*, Exception_t*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
+}
 inline int32_t MotionStorage_3_GetCurrentDenseIndex_mB0ABA27C94C6208FEA5A3715D952DE18B34AFF53 (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method)
 {
 	return ((  int32_t (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, int32_t, const RuntimeMethod*))MotionStorage_3_GetCurrentDenseIndex_mB0ABA27C94C6208FEA5A3715D952DE18B34AFF53_gshared)(__this, ___0_handle, ___1_versionBeforeCallbacks, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, int32_t ___0_completedLoops, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, float* ___1_progress, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionData_Update_m5B3BC2C8E45492DB4682325ACCFBC36BE289538F (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, float* ___1_progress, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionData_TryGetPreviousLoopEnd_m42F5A9893ED5A1493B996BBAC40705A3F25F77A3 (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, double* ___1_endTime, float* ___2_progress, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138 (double* __this, double ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionState_get_WasStatusChanged_m9618DFD6BA628253A183FE3C50464674CDCEA95A (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* __this, const RuntimeMethod* method) ;
 inline Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_mF566652521F81A4181A2BF7D38EC67885894ECA9_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
 {
 	return ((  Slot_tB6002893C782FCD2D9792AF666F295B90700F710* (*) (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_GetSlotWithVarify_mF566652521F81A4181A2BF7D38EC67885894ECA9_gshared_inline)(__this, ___0_handle, ___1_checkIsInSequence, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double MotionParameters_get_TotalDuration_mB7A505F6BCE808D3071AF959E08FC6B1ECCD9047 (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA (float ___0_val1, float ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsInfinity_mF1F2BB1A8094AF95520E754AE9888993EA948B34_inline (double ___0_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionDebugInfo__ctor_mD0436D1CCB3B2E357110455A51A6F80EAE89A23B (MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, const RuntimeMethod* method) ;
+inline Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method)
+{
+	return ((  Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B (*) (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline)(___0_array, method);
+}
+inline void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B*, const RuntimeMethod*))Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline)(__this, method);
+}
+inline void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219*, const RuntimeMethod*))Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline)(__this, method);
 }
 inline void Span_1_Clear_m05D9D8E3F4E8A5083004799767E9894C850B858D_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, const RuntimeMethod* method)
 {
 	((  void (*) (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36*, const RuntimeMethod*))Span_1_Clear_m05D9D8E3F4E8A5083004799767E9894C850B858D_gshared_inline)(__this, method);
 }
+inline void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0*, const RuntimeMethod*))Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline)(__this, method);
+}
+inline Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method)
+{
+	return ((  Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 (*) (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline)(___0_array, method);
+}
+inline void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35*, const RuntimeMethod*))Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline)(__this, method);
+}
+inline Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method)
+{
+	return ((  Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 (*) (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline)(___0_array, method);
+}
+inline void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7*, const RuntimeMethod*))Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline)(__this, method);
+}
+inline void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305*, const RuntimeMethod*))Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RewindableAllocator_Rewind_m8EB623F05C707C3AF52FF082A7C095FE3A1CE595 (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC (Type_t* ___0_left, Type_t* ___1_right, const RuntimeMethod* method) ;
 inline bool MotionStorage_3_get_HasCurveAllocator_m5244E817526A9D7B588DEC797DE43748CC2191F9_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method)
 {
 	return ((  bool (*) (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6*, const RuntimeMethod*))MotionStorage_3_get_HasCurveAllocator_m5244E817526A9D7B588DEC797DE43748CC2191F9_gshared_inline)(__this, method);
@@ -7282,6 +7671,175 @@ inline void Span_1_Clear_mF9D9FB08965D923A442D698EE8DC5CF8B2F63C56_inline (Span_
 {
 	((  void (*) (Span_1_t9441258996DBEDBCCE7037315A81C0A54E6C72BC*, const RuntimeMethod*))Span_1_Clear_mF9D9FB08965D923A442D698EE8DC5CF8B2F63C56_gshared_inline)(__this, method);
 }
+inline bool MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, const RuntimeMethod*))MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_gshared_inline)(__this, method);
+}
+inline void MotionStorage_3_set_HasCurveAllocator_m4A2A5CF976CE2D8577F72EEF5C1BBDAB5099EABF_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, bool ___0_value, const RuntimeMethod* method)
+{
+	((  void (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, bool, const RuntimeMethod*))MotionStorage_3_set_HasCurveAllocator_m4A2A5CF976CE2D8577F72EEF5C1BBDAB5099EABF_gshared_inline)(__this, ___0_value, method);
+}
+inline void MotionStorage_3_ReleaseUpdateBuffers_mC48AE6EA64B5922BA2C4B664B85BC705A5C4B335 (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method)
+{
+	((  void (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, const RuntimeMethod*))MotionStorage_3_ReleaseUpdateBuffers_mC48AE6EA64B5922BA2C4B664B85BC705A5C4B335_gshared)(__this, method);
+}
+inline void NativeArray_1__ctor_m56AF04C27C0726837EF83B371884D091929C7B38 (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m56AF04C27C0726837EF83B371884D091929C7B38_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+}
+inline bool NativeArray_1_get_IsCreated_mD1FD81B92F92C8D521883438F8C9173AE07A248E_inline (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*, const RuntimeMethod*))NativeArray_1_get_IsCreated_mD1FD81B92F92C8D521883438F8C9173AE07A248E_gshared_inline)(__this, method);
+}
+inline void NativeArray_1_Dispose_m5CE2F5F7BB845FF867F7466CCAC74D212443E91E (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*, const RuntimeMethod*))NativeArray_1_Dispose_m5CE2F5F7BB845FF867F7466CCAC74D212443E91E_gshared)(__this, method);
+}
+inline Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D MemoryExtensions_AsSpan_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m4DB24EF13F815816599C7E01A747F008218876F1_inline (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___0_array, const RuntimeMethod* method)
+{
+	return ((  Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D (*) (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m4DB24EF13F815816599C7E01A747F008218876F1_gshared_inline)(___0_array, method);
+}
+inline void MotionStorage_3_GrowStorage_mFBDFA767E1C4E91562A15CECFFA163F6E5CF794A (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
+{
+	((  void (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, const RuntimeMethod*))MotionStorage_3_GrowStorage_mFBDFA767E1C4E91562A15CECFFA163F6E5CF794A_gshared)(__this, ___0_minimumCapacity, method);
+}
+inline void ArrayHelper_EnsureCapacity_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m0C5D84AE7B4E852F7399E71968E3DEC628AC3C18_inline (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
+{
+	((  void (*) (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m0C5D84AE7B4E852F7399E71968E3DEC628AC3C18_gshared_inline)(___0_array, ___1_minimumCapacity, method);
+}
+inline bool MotionBuilder_3_get_HasConfiguration_mD60D3CE2F04C6C39FEB93E577D5685F9F6885975_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, const RuntimeMethod*))MotionBuilder_3_get_HasConfiguration_mD60D3CE2F04C6C39FEB93E577D5685F9F6885975_gshared_inline)(__this, method);
+}
+inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m1C3B3D33CDE9DB25A8961C316C328C70CBBD6722_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method)
+{
+	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, MotionBindData_tEC26E82716468225475648374331AC1843C49231*, const RuntimeMethod*))MotionStorage_3_CreateDefault_m1C3B3D33CDE9DB25A8961C316C328C70CBBD6722_gshared_inline)(__this, ___0_builder, ___1_bindData, method);
+}
+inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m42EC5F97A4068B350F0C15E934E8F5D41889B2E7 (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method)
+{
+	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, MotionBindData_tEC26E82716468225475648374331AC1843C49231*, uint8_t, const RuntimeMethod*))MotionStorage_3_CreateConfigured_m42EC5F97A4068B350F0C15E934E8F5D41889B2E7_gshared)(__this, ___0_builder, ___1_bindData, ___2_timeKind, method);
+}
+inline void MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
+{
+	((  void (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, const RuntimeMethod*))MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_gshared_inline)(__this, ___0_minimumCapacity, method);
+}
+inline void MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___0_values, const RuntimeMethod* method)
+{
+	((  void (*) (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5*, const RuntimeMethod*))MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_gshared_inline)(__this, ___0_values, method);
+}
+inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method)
+{
+	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, float, const RuntimeMethod*))MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_gshared_inline)(__this, ___0_index, ___1_duration, method);
+}
+inline bool MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, const RuntimeMethod*))MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E FixedString512BytesMotionAdapter_LitMotion_IMotionAdapterU3CUnity_Collections_FixedString512BytesU2CLitMotion_StringOptionsU3E_Evaluate_mE3ED5A53934BC012C266B801697A7FAEA505124E (FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___0_startValue, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_endValue, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* ___3_context, const RuntimeMethod* method) ;
+inline void MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*, const RuntimeMethod*))MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_gshared_inline)(___0_bindData, ___1_value, method);
+}
+inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, const RuntimeMethod*))MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_gshared_inline)(__this, ___0_index, method);
+}
+inline Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F** UnsafeUtility_As_TisRuntimeObject_TisAction_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F_mF63A9F5097071DAB38C9F2365EB9CE1D8562BDC2_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
+{
+	return ((  Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
+}
+inline void Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_inline (Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, const RuntimeMethod*))Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_gshared_inline)(__this, ___0_obj, method);
+}
+inline Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45** UnsafeUtility_As_TisRuntimeObject_TisAction_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45_m6A8C2621D517264BBD219CF8779BAF17CBCAFB6B_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
+{
+	return ((  Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
+}
+inline void Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_inline (Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method)
+{
+	((  void (*) (Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, RuntimeObject*, const RuntimeMethod*))Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_gshared_inline)(__this, ___0_arg1, ___1_arg2, method);
+}
+inline Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA** UnsafeUtility_As_TisRuntimeObject_TisAction_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA_m75E16DA7F8E5175A2788FB318FB15A86AC73F6C2_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
+{
+	return ((  Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
+}
+inline void Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_inline (Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method)
+{
+	((  void (*) (Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, method);
+}
+inline Action_4_tE95E568F599E88191708BF57FB8664E83EA55281** UnsafeUtility_As_TisRuntimeObject_TisAction_4_tE95E568F599E88191708BF57FB8664E83EA55281_mA6A8C8657C501206FDD9845989E2E29176CCE1E0_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
+{
+	return ((  Action_4_tE95E568F599E88191708BF57FB8664E83EA55281** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
+}
+inline void Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_inline (Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method)
+{
+	((  void (*) (Action_4_tE95E568F599E88191708BF57FB8664E83EA55281*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, method);
+}
+inline bool MotionBuilder_3_get_CancelOnError_m3542323A8B4C558F0F329277B0B97D42183E83D9_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, const RuntimeMethod*))MotionBuilder_3_get_CancelOnError_m3542323A8B4C558F0F329277B0B97D42183E83D9_gshared_inline)(__this, method);
+}
+inline bool MotionBuilder_3_get_SkipValuesDuringDelay_mC45B453DE80C1895691B84B604C810D0E552BEF5_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA*, const RuntimeMethod*))MotionBuilder_3_get_SkipValuesDuringDelay_mC45B453DE80C1895691B84B604C810D0E552BEF5_gshared_inline)(__this, method);
+}
+inline void MotionStorage_3_InvokeImmediate_mDB8843EF8A926767AC6460E311C064A89EBD2558 (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___1_values, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, float ___3_progress, const RuntimeMethod* method)
+{
+	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5*, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7*, float, const RuntimeMethod*))MotionStorage_3_InvokeImmediate_mDB8843EF8A926767AC6460E311C064A89EBD2558_gshared)(___0_bindData, ___1_values, ___2_options, ___3_progress, method);
+}
+inline AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_mE6E67A5F29A5B403796921E5DEFD3CB24DBB1853 (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method)
+{
+	return ((  AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, const RuntimeMethod*))MotionStorage_3_GetCurveAllocator_mE6E67A5F29A5B403796921E5DEFD3CB24DBB1853_gshared)(__this, method);
+}
+inline int32_t MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, const RuntimeMethod*))MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_gshared_inline)(__this, method);
+}
+inline void* NativeArrayUnsafeUtility_GetUnsafePtr_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_m073E3D0CBED24264358C6B2E5B8BA9E754781F3A (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 ___0_nativeArray, const RuntimeMethod* method)
+{
+	return ((  void* (*) (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3, const RuntimeMethod*))NativeArrayUnsafeUtility_GetUnsafePtr_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_m073E3D0CBED24264358C6B2E5B8BA9E754781F3A_gshared)(___0_nativeArray, method);
+}
+inline void MotionStorage_3_RemoveAt_m1A5CF4B3628A080BDD84FD066E6E1F3A1040F566_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_outputPtr, const RuntimeMethod* method)
+{
+	((  void (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*, const RuntimeMethod*))MotionStorage_3_RemoveAt_m1A5CF4B3628A080BDD84FD066E6E1F3A1040F566_gshared_inline)(__this, ___0_denseIndex, ___1_outputPtr, method);
+}
+inline bool MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, const RuntimeMethod* method)
+{
+	return ((  bool (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, const RuntimeMethod*))MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_gshared_inline)(__this, ___0_denseIndex, method);
+}
+inline bool MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method)
+{
+	return ((  bool (*) (int32_t, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, const RuntimeMethod*))MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_gshared_inline)(___0_version, ___1_handle, method);
+}
+inline int32_t MotionStorage_3_TryCancelCore_mADBE30247F24F035E002F4D3185FD2580A1B7BCC (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCancelCore_mADBE30247F24F035E002F4D3185FD2580A1B7BCC_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
+}
+inline int32_t MotionStorage_3_TryCompleteCore_m4EDDA163BE07B43E00F421216561F6B76683481E (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCompleteCore_m4EDDA163BE07B43E00F421216561F6B76683481E_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
+}
+inline FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method)
+{
+	return ((  FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, int32_t, double, float, const RuntimeMethod*))MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_gshared_inline)(__this, ___0_index, ___1_time, ___2_progress, method);
+}
+inline void MotionBinding_UpdateUnsafe_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_mF575BEC52EBA258C910ED0C163E039A0C6C71369_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562*, uint8_t, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*, const RuntimeMethod*))MotionBinding_UpdateUnsafe_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_mF575BEC52EBA258C910ED0C163E039A0C6C71369_gshared_inline)(__this, ___0_stateCount, ___1_value, method);
+}
+inline int32_t MotionStorage_3_GetCurrentDenseIndex_m4F7190947068054D3366CDFA3B02C171E3278180 (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, int32_t, const RuntimeMethod*))MotionStorage_3_GetCurrentDenseIndex_m4F7190947068054D3366CDFA3B02C171E3278180_gshared)(__this, ___0_handle, ___1_versionBeforeCallbacks, method);
+}
+inline Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
+{
+	return ((  Slot_tB6002893C782FCD2D9792AF666F295B90700F710* (*) (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_gshared_inline)(__this, ___0_handle, ___1_checkIsInSequence, method);
+}
+inline void Span_1_Clear_m696B395F487A52FB9696CFAAC0444295CCE98C1C_inline (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D*, const RuntimeMethod*))Span_1_Clear_m696B395F487A52FB9696CFAAC0444295CCE98C1C_gshared_inline)(__this, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SparseIndex__ctor_mE2B01B52B0AAF9C71B3A3348D72571D1F459EBF6 (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, int32_t ___0_index, int32_t ___1_version, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MotionData_GetEasedValue_mDE2CC8C13F67B1B2D52651726F564695895E9360_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float ___0_value, const RuntimeMethod* method) ;
@@ -7295,9 +7853,9 @@ inline void Span_1__ctor_m894455B23FF1FC83B6A9246F00AC4C8341026212_inline (Span_
 {
 	((  void (*) (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219*, MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*, const RuntimeMethod*))Span_1__ctor_m894455B23FF1FC83B6A9246F00AC4C8341026212_gshared_inline)(__this, ___0_array, method);
 }
-inline void Span_1__ctor_m4D353D031745F3903A116227659D7654EB5487FC_inline (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76* __this, MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___0_array, const RuntimeMethod* method)
+inline void Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method)
 {
-	((  void (*) (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76*, MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366*, const RuntimeMethod*))Span_1__ctor_m4D353D031745F3903A116227659D7654EB5487FC_gshared_inline)(__this, ___0_array, method);
+	((  void (*) (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36*, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4*, const RuntimeMethod*))Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_gshared_inline)(__this, ___0_array, method);
 }
 inline void Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method)
 {
@@ -7315,9 +7873,9 @@ inline void Array_Resize_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399
 {
 	((  void (*) (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5EE60E2CED7F6DFE5877159230CAAA8D6B4B38FF_gshared)(___0_array, ___1_newSize, method);
 }
-inline void Array_Resize_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_m8A5F08DC2ADB42A9185FE1393F44ED05D0D9BBDC (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
+inline void Array_Resize_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m2724A82C274581F71A31BFE327AE09952D8DFB6A (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
 {
-	((  void (*) (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_m8A5F08DC2ADB42A9185FE1393F44ED05D0D9BBDC_gshared)(___0_array, ___1_newSize, method);
+	((  void (*) (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m2724A82C274581F71A31BFE327AE09952D8DFB6A_gshared)(___0_array, ___1_newSize, method);
 }
 inline void Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
 {
@@ -7335,13 +7893,13 @@ inline void Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5
 {
 	((  void (*) (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**, int32_t, const RuntimeMethod*))Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297_gshared)(___0_array, ___1_newSize, method);
 }
-inline bool MotionBuilder_3_get_UsesPooledValues_m2F46D64B6948A1B35D8378DC7CBF709D0D957388_inline (const RuntimeMethod* method)
+inline bool MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_inline (const RuntimeMethod* method)
 {
-	return ((  bool (*) (const RuntimeMethod*))MotionBuilder_3_get_UsesPooledValues_m2F46D64B6948A1B35D8378DC7CBF709D0D957388_gshared_inline)(method);
+	return ((  bool (*) (const RuntimeMethod*))MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_gshared_inline)(method);
 }
-inline void PooledValues_Read_m721BE3CC1F5C00E7F249ED93074BD98F34975602 (PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F* __this, int32_t ___0_expectedVersion, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___1_result, const RuntimeMethod* method)
+inline void PooledValues_Read_m68BE7B36A75DCC490D3A84B66E44BB875F4028C1 (PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34* __this, int32_t ___0_expectedVersion, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_result, const RuntimeMethod* method)
 {
-	((  void (*) (PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F*, int32_t, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107*, const RuntimeMethod*))PooledValues_Read_m721BE3CC1F5C00E7F249ED93074BD98F34975602_gshared)(__this, ___0_expectedVersion, ___1_result, method);
+	((  void (*) (PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34*, int32_t, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12*, const RuntimeMethod*))PooledValues_Read_m68BE7B36A75DCC490D3A84B66E44BB875F4028C1_gshared)(__this, ___0_expectedVersion, ___1_result, method);
 }
 inline void Span_1__ctor_m9BAC4ED1E302C4ACF321FA2203A7C01FB97B7DFD_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method)
 {
@@ -7357,22 +7915,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpanHelpers_ClearWithReferences_m9641D8B
 inline void Span_1__ctor_m99BE1F21C535A4900E29FD0972E520AC8DC29FFE_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method)
 {
 	((  void (*) (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7*, MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*, const RuntimeMethod*))Span_1__ctor_m99BE1F21C535A4900E29FD0972E520AC8DC29FFE_gshared_inline)(__this, ___0_array, method);
-}
-inline void Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36*, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4*, const RuntimeMethod*))Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_gshared_inline)(__this, ___0_array, method);
-}
-inline void Array_Resize_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m2724A82C274581F71A31BFE327AE09952D8DFB6A (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
-{
-	((  void (*) (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m2724A82C274581F71A31BFE327AE09952D8DFB6A_gshared)(___0_array, ___1_newSize, method);
-}
-inline bool MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_inline (const RuntimeMethod* method)
-{
-	return ((  bool (*) (const RuntimeMethod*))MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_gshared_inline)(method);
-}
-inline void PooledValues_Read_m68BE7B36A75DCC490D3A84B66E44BB875F4028C1 (PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34* __this, int32_t ___0_expectedVersion, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_result, const RuntimeMethod* method)
-{
-	((  void (*) (PooledValues_t7A53A39DD52F3A6A93AF2A1DF2D433023131EA34*, int32_t, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12*, const RuntimeMethod*))PooledValues_Read_m68BE7B36A75DCC490D3A84B66E44BB875F4028C1_gshared)(__this, ___0_expectedVersion, ___1_result, method);
 }
 inline void Span_1__ctor_mE6717E211C2A9350C887E05954BC51CF7CD58D7C_inline (Span_1_t1BAA44B4FD341D311EE6A9BADCA618068E4238A9* __this, MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643* ___0_array, const RuntimeMethod* method)
 {
@@ -7430,6 +7972,22 @@ inline void PooledValues_Read_m3F7E62596049A39B2ABB7E917C9A54816238FA5F (PooledV
 {
 	((  void (*) (PooledValues_tCDB283DF573E10DFB7095328C8A1A6707578275A*, int32_t, MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098*, const RuntimeMethod*))PooledValues_Read_m3F7E62596049A39B2ABB7E917C9A54816238FA5F_gshared)(__this, ___0_expectedVersion, ___1_result, method);
 }
+inline void Span_1__ctor_m79CC7FD9EDD5D98EDFC0A2E4B9FED7798D4F89E0_inline (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D* __this, MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D*, MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A*, const RuntimeMethod*))Span_1__ctor_m79CC7FD9EDD5D98EDFC0A2E4B9FED7798D4F89E0_gshared_inline)(__this, ___0_array, method);
+}
+inline void Array_Resize_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m36A666798A179D657A37C42A6804E2D375439E45 (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
+{
+	((  void (*) (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m36A666798A179D657A37C42A6804E2D375439E45_gshared)(___0_array, ___1_newSize, method);
+}
+inline bool MotionBuilder_3_get_UsesPooledValues_m9DA1B2DCD35989E35CCEE0D1C7AE39EE013D5C34_inline (const RuntimeMethod* method)
+{
+	return ((  bool (*) (const RuntimeMethod*))MotionBuilder_3_get_UsesPooledValues_m9DA1B2DCD35989E35CCEE0D1C7AE39EE013D5C34_gshared_inline)(method);
+}
+inline void PooledValues_Read_m5ACF33537361AD7A4E3F0B491B2226DD0A8F538B (PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E* __this, int32_t ___0_expectedVersion, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___1_result, const RuntimeMethod* method)
+{
+	((  void (*) (PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E*, int32_t, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5*, const RuntimeMethod*))PooledValues_Read_m5ACF33537361AD7A4E3F0B491B2226DD0A8F538B_gshared)(__this, ___0_expectedVersion, ___1_result, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float NativeAnimationCurve_Evaluate_m7ED7143984E71AF465407ABAA94BE754CBF8A8A4 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, float ___0_time, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_min_m29A6A5FB36524D911D13DDB4866FF005C7BF00D5_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_max_m8830F8721EFC73BCF991CD497115A103B86BF3BE_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) ;
@@ -7440,4104 +7998,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsNaN_mF2BC6D1FD48131
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67756
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:63>
-		int32_t L_0 = __this->___U3CIdU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67757
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m8503792F7C245979DB4A2EB9C461A6337DDA6D0D_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:64>
-		int32_t L_0 = __this->___tail;
-		return L_0;
-	}
-}
-// Method Definition Index: 67758
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_mC8EBF86CA30BEDD54850A86C4DACB454C08A3E28_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:65>
-		int32_t L_0 = __this->___customEaseCount;
-		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67759
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = __this->___U3CHasCurveAllocatorU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67760
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5DAF26A61A66871F2BFC78D888F51939BED4E227_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, bool ___0_value, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = ___0_value;
-		__this->___U3CHasCurveAllocatorU3Ek__BackingField = L_0;
-		return;
-	}
-}
-// Method Definition Index: 67761
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_mD910B10CF5BB3DC96BC88C31369A982E7B63E55B_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:68>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67762
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* MotionStorage_3_get_ValuesArray_m1CAE386A64F98C99DE5F886C8C2F9E8752144ED8_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:69>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_0 = __this->___valuesArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67763
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* MotionStorage_3_get_OptionsArray_m50CE0CA850634D6CDF0B640B1B7D199B4AD1E550_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:70>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_0 = __this->___optionsArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67764
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m2CA912F1547B2053C65AE3C3C8B83F356CEF5A53_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:71>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67765
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_m8F59F0B5FEAAAB25B40584BC5650778303CDC4E4_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:72>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67766
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mBEE741F279B099717E84B324046384B15C7A4B8D_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:73>
-		int32_t L_0 = __this->___dispatchVersion;
-		return L_0;
-	}
-}
-// Method Definition Index: 67767
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_mC1499923A3EBE2DDF61BDE2E60945A180CF81B64_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:94>
-		int32_t L_0 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		return;
-	}
-}
-// Method Definition Index: 67768
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m5A0C96F69627842A2EC9380FC8EDC34B4718630F_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_id, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:75>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F*)il2cpp_codegen_object_new(SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F_il2cpp_TypeInfo_var);
-		SparseSetCore__ctor_mB5E552E9C3313F0B9E3665B22A58FD367F254AEF(L_0, ((int32_t)32), NULL);
-		__this->___sparseSetCore = L_0;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___sparseSetCore), (void*)L_0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:76>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_1 = (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*)(SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*)SZArrayNew(SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___sparseIndexLookup = L_1;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___sparseIndexLookup), (void*)L_1);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:78>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_2 = (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*)(MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*)SZArrayNew(MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___coreArray = L_2;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___coreArray), (void*)L_2);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:79>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_3 = (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366*)(MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 3), (uint32_t)((int32_t)32));
-		__this->___valuesArray = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___valuesArray), (void*)L_3);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:80>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_4 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)(NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 4), (uint32_t)((int32_t)32));
-		__this->___optionsArray = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___optionsArray), (void*)L_4);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:81>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_5 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)SZArrayNew(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___bindingArray = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___bindingArray), (void*)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:82>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_6 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)SZArrayNew(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___callbackArray = L_6;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___callbackArray), (void*)L_6);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:83>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___dispatchFlagsArray = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___dispatchFlagsArray), (void*)L_7);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:96>
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:98>
-		int32_t L_8 = ___0_id;
-		__this->___U3CIdU3Ek__BackingField = L_8;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:99>
-		il2cpp_codegen_runtime_class_init_inline(RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		RewindableAllocatorFactory_Initialize_mD79E43076F88992056BE03CDE7AD3AB5C23E05AA(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:100>
-		return;
-	}
-}
-// Method Definition Index: 67769
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m7219D737598AD9FE71A22B0E323E5812DDCD82AF_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:104>
-		bool L_0;
-		L_0 = MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
-		if (L_0)
-		{
-			goto IL_001a;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:106>
-		il2cpp_codegen_runtime_class_init_inline(RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 L_1;
-		L_1 = RewindableAllocatorFactory_CreateAllocator_mDC1E8527A976304B6E5E2DBA18C4DBB935650AC7(NULL);
-		__this->___allocator = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:107>
-		MotionStorage_3_set_HasCurveAllocator_m5DAF26A61A66871F2BFC78D888F51939BED4E227_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-	}
-
-IL_001a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:110>
-		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* L_2 = (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*)(&__this->___allocator);
-		RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* L_3;
-		L_3 = AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73(L_2, AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_4;
-		L_4 = RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline(L_3, NULL);
-		return L_4;
-	}
-}
-// Method Definition Index: 67770
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D MotionStorage_3_GetUpdateOutput_m0CC89D0676AEF8133FEB2EC3FD72846F82DF398A_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_count, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:115>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* L_0 = (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*)(&__this->___updateOutput);
-		int32_t L_1;
-		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:116>
-		int32_t L_2 = ___0_count;
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_2) > ((int32_t)L_3)))
-		{
-			goto IL_0016;
-		}
-	}
-	{
-		int32_t L_4 = ___0_count;
-		int32_t L_5 = V_0;
-		if ((((int32_t)L_4) > ((int32_t)((int32_t)(L_5/4)))))
-		{
-			goto IL_0037;
-		}
-	}
-
-IL_0016:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:118>
-		MotionStorage_3_ReleaseUpdateBuffers_m68F817434AA1D5C162DF3761A89C731F56476EF6(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:120>
-		int32_t L_6 = ___0_count;
-		int32_t L_7 = ___0_count;
-		int32_t L_8;
-		L_8 = math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline(L_7, NULL);
-		int32_t L_9;
-		L_9 = math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline(L_6, L_8, NULL);
-		V_1 = L_9;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:121>
-		int32_t L_10 = V_1;
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D L_11;
-		memset((&L_11), 0, sizeof(L_11));
-		NativeArray_1__ctor_mE3E0CC624396EE2CF282ADD8B942B09323AF30E8((&L_11), L_10, (int32_t)4, (int32_t)0, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
-		__this->___updateOutput = L_11;
-	}
-
-IL_0037:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:124>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D L_12 = __this->___updateOutput;
-		return L_12;
-	}
-}
-// Method Definition Index: 67771
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_mE05E177C83EED2C2441781F47C3B913FB1DCF974_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:129>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_0 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		bool L_1;
-		L_1 = NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline(L_0, NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		if (L_1)
-		{
-			goto IL_002b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:130>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* L_2 = (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*)(&__this->___updateOutput);
-		int32_t L_3;
-		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_2)->___m_Length);
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_4;
-		L_4 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D((int32_t)4, NULL);
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 L_5;
-		memset((&L_5), 0, sizeof(L_5));
-		NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA((&L_5), L_3, L_4, NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_RuntimeMethod_var);
-		__this->___updateCompletedIndices = L_5;
-		goto IL_0036;
-	}
-
-IL_002b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:132>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_6 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D(L_6, NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_RuntimeMethod_var);
-	}
-
-IL_0036:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:134>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 L_7 = __this->___updateCompletedIndices;
-		return L_7;
-	}
-}
-// Method Definition Index: 67772
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m68F817434AA1D5C162DF3761A89C731F56476EF6_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:139>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* L_0 = (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*)(&__this->___updateOutput);
-		bool L_1;
-		L_1 = NativeArray_1_get_IsCreated_m60E0066AC25C7F4A75F4B60C02E89BF5094BE852_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		if (!L_1)
-		{
-			goto IL_0018;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:139>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* L_2 = (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*)(&__this->___updateOutput);
-		NativeArray_1_Dispose_mB472C86D24172D0BAE7EF37E55779C93CE130E8C(L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
-	}
-
-IL_0018:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:140>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_3 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		bool L_4;
-		L_4 = NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline(L_3, NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		if (!L_4)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:140>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_5 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E(L_5, NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_RuntimeMethod_var);
-	}
-
-IL_0030:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:141>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* L_6 = (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*)(&__this->___updateOutput);
-		il2cpp_codegen_initobj(L_6, sizeof(NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:142>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_7 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		il2cpp_codegen_initobj(L_7, sizeof(NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:143>
-		return;
-	}
-}
-// Method Definition Index: 67773
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_mBBAC76A9E51AD83E2C2A58254D4F8432A0938C2E_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:146>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_inline(L_0, MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		return L_1;
-	}
-}
-// Method Definition Index: 67774
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 MotionStorage_3_GetValuesSpan_mC74E417737F2AACC16CA6499862EDDAFE0982407_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:147>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_0 = __this->___valuesArray;
-		Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mE49951F848A3FF97D178F1478DFD0E076AAF25C3_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
-		return L_1;
-	}
-}
-// Method Definition Index: 67775
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MotionStorage_3_GetOptionsSpan_mEDBCA3FC6158E098FCC0B8F500B6C9D63471B27A_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:148>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_0 = __this->___optionsArray;
-		Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
-		return L_1;
-	}
-}
-// Method Definition Index: 67776
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_m0A494615D82873F3F9FE7E4F755435DFFFD24557_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:149>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
-		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline(L_0, MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		return L_1;
-	}
-}
-// Method Definition Index: 67777
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_mD5058265970E41B3453F360E5DE6600CF7BBFD29_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:152>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_2 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)))->___State);
-		return L_2;
-	}
-}
-// Method Definition Index: 67778
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_m2594EE59E95C407E865AD2E3F1E51DB1A9D1DA67_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:155>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_0 = __this->___callbackArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-	}
-}
-// Method Definition Index: 67779
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m5AD50641E449456DE2722D29FD0C7895BD188263_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:158>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)0);
-		return;
-	}
-}
-// Method Definition Index: 67780
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:163>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
-		NullCheck(L_0);
-		int32_t L_1 = ___0_minimumCapacity;
-		if ((((int32_t)((int32_t)(((RuntimeArray*)L_0)->max_length))) >= ((int32_t)L_1)))
-		{
-			goto IL_0012;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:164>
-		int32_t L_2 = ___0_minimumCapacity;
-		MotionStorage_3_GrowStorage_mDFC34FEC1C37E55190F30FD58BFFFFF715BB1B6E(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-	}
-
-IL_0012:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:165>
-		return;
-	}
-}
-// Method Definition Index: 67781
-IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_mDFC34FEC1C37E55190F30FD58BFFFFF715BB1B6E_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:170>
-		int32_t L_0 = __this->___layoutVersion;
-		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:171>
-		int32_t L_1 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:172>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_2 = __this->___sparseSetCore;
-		int32_t L_3 = ___0_minimumCapacity;
-		NullCheck(L_2);
-		SparseSetCore_EnsureCapacity_mA7A43DB29C33527D4F0CA5AD784D3EB7882D9263(L_2, L_3, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:173>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** L_4 = (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB**)(&__this->___sparseIndexLookup);
-		int32_t L_5 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_inline(L_4, L_5, ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:174>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** L_6 = (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**)(&__this->___coreArray);
-		int32_t L_7 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_inline(L_6, L_7, ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:175>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** L_8 = (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366**)(&__this->___valuesArray);
-		int32_t L_9 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mF775D862F9BC01384BDD59AE8647865B621FFF8A_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:176>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_10 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)(&__this->___optionsArray);
-		int32_t L_11 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_inline(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 21));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:177>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_12 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)(&__this->___bindingArray);
-		int32_t L_13 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_inline(L_12, L_13, ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:178>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_14 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)(&__this->___callbackArray);
-		int32_t L_15 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_inline(L_14, L_15, ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:179>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_16 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)(&__this->___dispatchFlagsArray);
-		int32_t L_17 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_inline(L_16, L_17, ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:180>
-		return;
-	}
-}
-// Method Definition Index: 67782
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_m1F95F76836F7BB6C1BE6E7E24258B198382946F8_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:185>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_0 = ___0_builder;
-		bool L_1;
-		L_1 = MotionBuilder_3_get_HasConfiguration_mBF1C17E65F318ED94EBCC3EB26D8DCB3A79CFF2E_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 24));
-		if (L_1)
-		{
-			goto IL_0014;
-		}
-	}
-	{
-		uint8_t L_2 = ___2_timeKind;
-		if (L_2)
-		{
-			goto IL_0014;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:186>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_3 = ___0_builder;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_4 = ___1_bindData;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_5;
-		L_5 = MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_inline(__this, L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
-		return L_5;
-	}
-
-IL_0014:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:188>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_6 = ___0_builder;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_7 = ___1_bindData;
-		uint8_t L_8 = ___2_timeKind;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9;
-		L_9 = MotionStorage_3_CreateConfigured_m35842590DC18955272DB8AF5B5613B0F425A4C29(__this, L_6, L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		return L_9;
-	}
-}
-// Method Definition Index: 67783
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
-{
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	float V_1 = 0.0f;
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	int32_t V_3 = 0;
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_4 = NULL;
-	int32_t V_5 = 0;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:194>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___1_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		if (L_1)
-		{
-			goto IL_003c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:196>
-		int32_t L_2 = __this->___tail;
-		V_5 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:197>
-		int32_t L_3 = V_5;
-		MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_inline(__this, ((int32_t)il2cpp_codegen_add(L_3, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:198>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_4 = ___0_builder;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_5 = __this->___valuesArray;
-		int32_t L_6 = V_5;
-		NullCheck(L_5);
-		MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_inline(L_4, ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:199>
-		int32_t L_7 = V_5;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_8 = ___0_builder;
-		float L_9 = L_8->___Duration;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10;
-		L_10 = MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_inline(__this, L_7, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_10;
-	}
-
-IL_003c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:202>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_11 = ___0_builder;
-		MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_inline(L_11, (&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:203>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_12 = ___0_builder;
-		float L_13 = L_12->___Duration;
-		V_1 = L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:204>
-		il2cpp_codegen_initobj((&V_2), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:205>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_14 = ___0_builder;
-		bool L_15;
-		L_15 = MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_inline(L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
-		if (!L_15)
-		{
-			goto IL_0092;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:207>
-		ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* L_16 = (&V_7);
-		il2cpp_codegen_initobj(L_16, sizeof(ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC));
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_17 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&(&V_0)->___Start);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_18 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&(&V_0)->___End);
-		MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* L_19 = (&V_8);
-		il2cpp_codegen_initobj(L_19, sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
-		L_20 = ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0(L_16, L_17, L_18, (&V_2), L_19, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		V_6 = L_20;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:208>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_inline(L_21, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-	}
-
-IL_0092:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:211>
-		int32_t L_22 = __this->___tail;
-		V_3 = L_22;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:212>
-		int32_t L_23 = V_3;
-		MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_inline(__this, ((int32_t)il2cpp_codegen_add(L_23, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:213>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_24 = __this->___valuesArray;
-		int32_t L_25 = V_3;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 L_26 = V_0;
-		NullCheck(L_24);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107)L_26);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:214>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_27 = __this->___optionsArray;
-		int32_t L_28 = V_3;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_29 = V_2;
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_29);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:215>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_30 = __this->___bindingArray;
-		int32_t L_31 = V_3;
-		NullCheck(L_30);
-		V_4 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:216>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_32 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_33 = ___1_bindData;
-		RuntimeObject* L_34 = L_33->___UpdateAction;
-		L_32->___UpdateAction = L_34;
-		Il2CppCodeGenWriteBarrier((void**)(&L_32->___UpdateAction), (void*)L_34);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_35 = ___1_bindData;
-		RuntimeObject* L_36 = L_35->___State0;
-		if (!L_36)
-		{
-			goto IL_00ec;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_37 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_38 = ___1_bindData;
-		RuntimeObject* L_39 = L_38->___State0;
-		L_37->___State0 = L_39;
-		Il2CppCodeGenWriteBarrier((void**)(&L_37->___State0), (void*)L_39);
-	}
-
-IL_00ec:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_40 = ___1_bindData;
-		RuntimeObject* L_41 = L_40->___State1;
-		if (!L_41)
-		{
-			goto IL_0101;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_42 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_43 = ___1_bindData;
-		RuntimeObject* L_44 = L_43->___State1;
-		L_42->___State1 = L_44;
-		Il2CppCodeGenWriteBarrier((void**)(&L_42->___State1), (void*)L_44);
-	}
-
-IL_0101:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_45 = ___1_bindData;
-		RuntimeObject* L_46 = L_45->___State2;
-		if (!L_46)
-		{
-			goto IL_0116;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_47 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
-		RuntimeObject* L_49 = L_48->___State2;
-		L_47->___State2 = L_49;
-		Il2CppCodeGenWriteBarrier((void**)(&L_47->___State2), (void*)L_49);
-	}
-
-IL_0116:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:220>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_50 = __this->___coreArray;
-		int32_t L_51 = V_3;
-		NullCheck(L_50);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_52 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_50)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_51)))->___Parameters);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_53 = ___1_bindData;
-		uint8_t L_54 = L_53->___StateCount;
-		L_52->___BindingMeta = (uint8_t)((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_54)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:222>
-		int32_t L_55 = V_3;
-		float L_56 = V_1;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_57;
-		L_57 = MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_inline(__this, L_55, L_56, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_57;
-	}
-}
-// Method Definition Index: 67784
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:229>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:230>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_3 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_2->___State);
-		L_3->___Status = (uint8_t)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:231>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_4 = L_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_5 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_4->___Parameters);
-		L_5->___PlaybackSpeed = (1.0f);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:232>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_6 = L_4;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_7 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		float L_8 = ___1_duration;
-		L_7->___Duration = L_8;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:233>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_9 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		L_9->___Loops = 1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:234>
-		int32_t L_10 = ___0_index;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11;
-		L_11 = MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_inline(__this, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
-		return L_11;
-	}
-}
-// Method Definition Index: 67785
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method) 
-{
-	RuntimeObject* V_0 = NULL;
-	uint8_t V_1 = 0x0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:240>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___0_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:241>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_2 = ___0_bindData;
-		uint8_t L_3 = L_2->___StateCount;
-		V_1 = L_3;
-		uint8_t L_4 = V_1;
-		switch (L_4)
-		{
-			case 0:
-			{
-				goto IL_0025;
-			}
-			case 1:
-			{
-				goto IL_0039;
-			}
-			case 2:
-			{
-				goto IL_0053;
-			}
-			case 3:
-			{
-				goto IL_0073;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22** L_5;
-		L_5 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_m295930FB97CF0D41A30F3E8C9F624793D5B27FFB_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 45));
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_6 = *((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22**)L_5);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_7 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_7);
-		NullCheck(L_6);
-		Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_inline(L_6, L_8, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 48));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		return;
-	}
-
-IL_0039:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3** L_9;
-		L_9 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3_mAD191420EDBC8C8FBCA5A1B3D4A0AD0948AF4B90_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 49));
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* L_10 = *((Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3**)L_9);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_11 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_12 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_11);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_13 = ___0_bindData;
-		RuntimeObject* L_14 = L_13->___State0;
-		NullCheck(L_10);
-		Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_inline(L_10, L_12, L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 52));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		return;
-	}
-
-IL_0053:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA** L_15;
-		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA_m460423BDA437B7EF990381DEC752A22431B354D8_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 53));
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* L_16 = *((Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA**)L_15);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_17 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_17);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___0_bindData;
-		RuntimeObject* L_20 = L_19->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___0_bindData;
-		RuntimeObject* L_22 = L_21->___State1;
-		NullCheck(L_16);
-		Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_inline(L_16, L_18, L_20, L_22, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 56));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		return;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:246>
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4** L_23;
-		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4_mC6B512170AB2DD6EAE2B8BAF3665D5B63B5A1D95_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 57));
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* L_24 = *((Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4**)L_23);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_25 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_26 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_25);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_27 = ___0_bindData;
-		RuntimeObject* L_28 = L_27->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_29 = ___0_bindData;
-		RuntimeObject* L_30 = L_29->___State1;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_31 = ___0_bindData;
-		RuntimeObject* L_32 = L_31->___State2;
-		NullCheck(L_24);
-		Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_inline(L_24, L_26, L_28, L_30, L_32, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 60));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:248>
-		return;
-	}
-}
-// Method Definition Index: 67786
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m35842590DC18955272DB8AF5B5613B0F425A4C29_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
-{
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	bool V_5 = false;
-	bool V_6 = false;
-	int32_t V_7 = 0;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* V_11 = NULL;
-	NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 V_12;
-	memset((&V_12), 0, sizeof(V_12));
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B2_0 = NULL;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B1_0 = NULL;
-	int32_t G_B3_0 = 0;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B3_1 = NULL;
-	int32_t G_B8_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:252>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:253>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:254>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:255>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:256>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:257>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:258>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:259>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:260>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:261>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:262>
-		il2cpp_codegen_initobj((&V_8), sizeof(MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC));
-		uint8_t L_0 = ___2_timeKind;
-		(&V_8)->___TimeKind = L_0;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_1 = ___0_builder;
-		float L_2 = L_1->___Duration;
-		(&V_8)->___Duration = L_2;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_3 = ___0_builder;
-		float L_4 = L_3->___Delay;
-		(&V_8)->___Delay = L_4;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_5 = ___0_builder;
-		uint8_t L_6 = L_5->___DelayType;
-		(&V_8)->___DelayType = L_6;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_7 = ___0_builder;
-		int32_t L_8 = L_7->___Ease;
-		(&V_8)->___Ease = L_8;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_9 = ___0_builder;
-		int32_t L_10 = L_9->___Loops;
-		(&V_8)->___Loops = L_10;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_11 = ___0_builder;
-		uint8_t L_12 = L_11->___LoopType;
-		(&V_8)->___LoopType = L_12;
-		(&V_8)->___PlaybackSpeed = (1.0f);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_13 = V_8;
-		V_0 = L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:263>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_14 = ___0_builder;
-		MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_inline(L_14, (&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:264>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_15 = ___0_builder;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_16 = L_15->___Options;
-		V_2 = L_16;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:265>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:266>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:267>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:268>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:269>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:270>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:271>
-		il2cpp_codegen_initobj((&V_9), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_17 = ___1_bindData;
-		RuntimeObject* L_18 = L_17->___UpdateAction;
-		(&V_9)->___UpdateAction = L_18;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___UpdateAction), (void*)L_18);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___1_bindData;
-		RuntimeObject* L_20 = L_19->___State0;
-		(&V_9)->___State0 = L_20;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State0), (void*)L_20);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
-		RuntimeObject* L_22 = L_21->___State1;
-		(&V_9)->___State1 = L_22;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State1), (void*)L_22);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_23 = ___1_bindData;
-		RuntimeObject* L_24 = L_23->___State2;
-		(&V_9)->___State2 = L_24;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State2), (void*)L_24);
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_25 = V_9;
-		V_3 = L_25;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:272>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:273>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:274>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:275>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:276>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:277>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:278>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:279>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:280>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:281>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:282>
-		il2cpp_codegen_initobj((&V_10), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_26 = ___0_builder;
-		bool L_27;
-		L_27 = MotionBuilder_3_get_CancelOnError_m54559EBE07E0675CBFB45A1374334B68F3CD9716_inline(L_26, il2cpp_rgctx_method(method->klass->rgctx_data, 61));
-		(&V_10)->___CancelOnError = L_27;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_28 = ___0_builder;
-		bool L_29;
-		L_29 = MotionBuilder_3_get_SkipValuesDuringDelay_m81F4FA2F9BD1778EECD2C38D7A02F68AC97A0321_inline(L_28, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		(&V_10)->___SkipValuesDuringDelay = L_29;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_30 = ___0_builder;
-		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_31 = L_30->___OnLoopCompleteAction;
-		(&V_10)->___OnLoopCompleteAction = L_31;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnLoopCompleteAction), (void*)L_31);
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_32 = ___0_builder;
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_33 = L_32->___OnCancelAction;
-		(&V_10)->___OnCancelAction = L_33;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnCancelAction), (void*)L_33);
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_34 = ___0_builder;
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_35 = L_34->___OnCompleteAction;
-		(&V_10)->___OnCompleteAction = L_35;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnCompleteAction), (void*)L_35);
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_36 = V_10;
-		V_4 = L_36;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:283>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:284>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:285>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_37 = ___1_bindData;
-		RuntimeObject* L_38 = L_37->___UpdateAction;
-		if (L_38)
-		{
-			G_B2_0 = (&V_0);
-			goto IL_0115;
-		}
-		G_B1_0 = (&V_0);
-	}
-	{
-		G_B3_0 = 0;
-		G_B3_1 = G_B1_0;
-		goto IL_011e;
-	}
-
-IL_0115:
-	{
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_39 = ___1_bindData;
-		uint8_t L_40 = L_39->___StateCount;
-		G_B3_0 = ((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_40)));
-		G_B3_1 = G_B2_0;
-	}
-
-IL_011e:
-	{
-		G_B3_1->___BindingMeta = (uint8_t)G_B3_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:286>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_41 = ___0_builder;
-		bool L_42;
-		L_42 = MotionBuilder_3_get_SkipValuesDuringDelay_m81F4FA2F9BD1778EECD2C38D7A02F68AC97A0321_inline(L_41, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		if (!L_42)
-		{
-			goto IL_0138;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:286>
-		uint8_t* L_43 = (uint8_t*)(&(&V_0)->___BindingMeta);
-		uint8_t* L_44 = L_43;
-		int32_t L_45 = *((uint8_t*)L_44);
-		*((int8_t*)L_44) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_45|8)));
-	}
-
-IL_0138:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:287>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_46 = ___0_builder;
-		bool L_47;
-		L_47 = MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_inline(L_46, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
-		if (!L_47)
-		{
-			goto IL_014b;
-		}
-	}
-	{
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
-		RuntimeObject* L_49 = L_48->___UpdateAction;
-		G_B8_0 = ((!(((RuntimeObject*)(RuntimeObject*)L_49) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		goto IL_014c;
-	}
-
-IL_014b:
-	{
-		G_B8_0 = 0;
-	}
-
-IL_014c:
-	{
-		V_5 = (bool)G_B8_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:288>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_50 = V_0;
-		int32_t L_51 = L_50.___Ease;
-		V_6 = (bool)((((int32_t)L_51) == ((int32_t)((int32_t)31)))? 1 : 0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:289>
-		bool L_52 = V_6;
-		if (!L_52)
-		{
-			goto IL_01d5;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:291>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_53 = ___0_builder;
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_54 = L_53->___AnimationCurve;
-		V_11 = L_54;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:292>
-		bool L_55 = V_5;
-		if (!L_55)
-		{
-			goto IL_01bf;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:295>
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_56 = V_11;
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_57;
-		L_57 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D((int32_t)2, NULL);
-		NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2((&V_12), L_56, L_57, NULL);
-	}
-	{
-		auto __finallyBlock = il2cpp::utils::Finally([&]
-		{
-
-FINALLY_01b1:
-			{
-				NativeAnimationCurve_Dispose_m1C0E5159BB7F29FAD12B387C593A5C3A4E088E3C((&V_12), NULL);
-				return;
-			}
-		});
-		try
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:296>
-			MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_58 = ___1_bindData;
-			AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_59 = V_11;
-			NullCheck(L_59);
-			float L_60;
-			L_60 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_59, (0.0f), NULL);
-			il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-			MotionStorage_3_InvokeImmediate_m2351BE63364E1F3A747509FBA7E3F44C391A4747(L_58, (&V_1), (&V_2), L_60, il2cpp_rgctx_method(method->klass->rgctx_data, 63));
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:297>
-			AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_61;
-			L_61 = MotionStorage_3_GetCurveAllocator_m7219D737598AD9FE71A22B0E323E5812DDCD82AF(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 64));
-			NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 L_62;
-			memset((&L_62), 0, sizeof(L_62));
-			NativeAnimationCurve__ctor_m3AD50473C7E68E08F43BDA4D59FF9DCA8EC4ADA4((&L_62), L_61, NULL);
-			(&V_0)->___AnimationCurve = L_62;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:298>
-			NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* L_63 = (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969*)(&(&V_0)->___AnimationCurve);
-			NativeAnimationCurve_CopyFrom_m7BA8522B4BF457E0D81780864E70DFD81004CE24(L_63, (&V_12), NULL);
-			goto IL_01f3;
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			__finallyBlock.StoreException(e.ex);
-		}
-	}
-
-IL_01bf:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:302>
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_64 = V_11;
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_65;
-		L_65 = MotionStorage_3_GetCurveAllocator_m7219D737598AD9FE71A22B0E323E5812DDCD82AF(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 64));
-		NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 L_66;
-		memset((&L_66), 0, sizeof(L_66));
-		NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2((&L_66), L_64, L_65, NULL);
-		(&V_0)->___AnimationCurve = L_66;
-		goto IL_01f3;
-	}
-
-IL_01d5:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:305>
-		bool L_67 = V_5;
-		if (!L_67)
-		{
-			goto IL_01f3;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:307>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_68 = ___1_bindData;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_69 = V_0;
-		int32_t L_70 = L_69.___Ease;
-		float L_71;
-		L_71 = EaseUtility_Evaluate_m81A1498D9148087F83081BED41176712D7EC4E50((0.0f), L_70, NULL);
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		MotionStorage_3_InvokeImmediate_m2351BE63364E1F3A747509FBA7E3F44C391A4747(L_68, (&V_1), (&V_2), L_71, il2cpp_rgctx_method(method->klass->rgctx_data, 63));
-	}
-
-IL_01f3:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:310>
-		int32_t L_72 = __this->___tail;
-		V_7 = L_72;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:311>
-		int32_t L_73 = V_7;
-		MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_inline(__this, ((int32_t)il2cpp_codegen_add(L_73, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:312>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_74 = __this->___coreArray;
-		int32_t L_75 = V_7;
-		NullCheck(L_74);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_76 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_74)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_75)))->___State);
-		L_76->___Status = (uint8_t)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:313>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_77 = __this->___coreArray;
-		int32_t L_78 = V_7;
-		NullCheck(L_77);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_79 = V_0;
-		((L_77)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_78)))->___Parameters = L_79;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:314>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_80 = __this->___valuesArray;
-		int32_t L_81 = V_7;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 L_82 = V_1;
-		NullCheck(L_80);
-		(L_80)->SetAt(static_cast<il2cpp_array_size_t>(L_81), (MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107)L_82);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:315>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_83 = __this->___optionsArray;
-		int32_t L_84 = V_7;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_85 = V_2;
-		NullCheck(L_83);
-		(L_83)->SetAt(static_cast<il2cpp_array_size_t>(L_84), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_85);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:316>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_86 = __this->___bindingArray;
-		int32_t L_87 = V_7;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_88 = V_3;
-		NullCheck(L_86);
-		(L_86)->SetAt(static_cast<il2cpp_array_size_t>(L_87), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_88);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:317>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_89 = __this->___callbackArray;
-		int32_t L_90 = V_7;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_91 = V_4;
-		NullCheck(L_89);
-		(L_89)->SetAt(static_cast<il2cpp_array_size_t>(L_90), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_91);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:318>
-		bool L_92 = V_6;
-		if (!L_92)
-		{
-			goto IL_027b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:318>
-		int32_t L_93 = __this->___customEaseCount;
-		__this->___customEaseCount = ((int32_t)il2cpp_codegen_add(L_93, 1));
-	}
-
-IL_027b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:319>
-		int32_t L_94 = V_7;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_95;
-		L_95 = MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_inline(__this, L_94, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
-		return L_95;
-	}
-}
-// Method Definition Index: 67787
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m2351BE63364E1F3A747509FBA7E3F44C391A4747_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method) 
-{
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:324>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:325>
-		ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* L_0 = (&V_1);
-		il2cpp_codegen_initobj(L_0, sizeof(ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC));
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_1 = ___1_values;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_2 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&L_1->___Start);
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_3 = ___1_values;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_4 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&L_3->___End);
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* L_5 = ___2_options;
-		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		float L_6 = ___3_progress;
-		(&V_2)->___Progress = L_6;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_7;
-		L_7 = ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0(L_0, L_2, L_4, L_5, (&V_2), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 39));
-		V_0 = L_7;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:326>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_8 = ___0_bindData;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 43));
-		MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_inline(L_8, (&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 42));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:327>
-		return;
-	}
-}
-// Method Definition Index: 67788
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:332>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_2;
-		L_2 = SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline(L_0, L_1, NULL);
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:333>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_3 = __this->___sparseIndexLookup;
-		int32_t L_4 = ___0_index;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_5 = V_0;
-		NullCheck(L_3);
-		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:334>
-		int32_t L_6 = ___0_index;
-		__this->___tail = ((int32_t)il2cpp_codegen_add(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:335>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:336>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:337>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:338>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:339>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:340>
-		il2cpp_codegen_initobj((&V_1), sizeof(MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375));
-		int32_t L_7;
-		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_0), NULL);
-		(&V_1)->___Index = L_7;
-		int32_t L_8;
-		L_8 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_0), NULL);
-		(&V_1)->___Version = L_8;
-		int32_t L_9;
-		L_9 = MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
-		(&V_1)->___StorageId = L_9;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = V_1;
-		return L_10;
-	}
-}
-// Method Definition Index: 67789
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m5B836DA3F962DAEFF1F911A9F65A921A5D44739F_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_outputPtr, const RuntimeMethod* method) 
-{
-	uint8_t V_0 = 0x0;
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:346>
-		int32_t L_0 = __this->___customEaseCount;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_1 = __this->___coreArray;
-		int32_t L_2 = ___0_denseIndex;
-		NullCheck(L_1);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_3 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2)))->___Parameters);
-		int32_t L_4 = L_3->___Ease;
-		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)31)))))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:348>
-		int32_t L_5 = __this->___customEaseCount;
-		__this->___customEaseCount = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
-	}
-
-IL_0031:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:350>
-		int32_t L_6 = __this->___tail;
-		__this->___tail = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:353>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		int32_t L_8 = ___0_denseIndex;
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_9 = __this->___coreArray;
-		int32_t L_10 = __this->___tail;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		NullCheck(L_7);
-		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399)L_12);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:354>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = __this->___tail;
-		NullCheck(L_13);
-		il2cpp_codegen_initobj(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14))), sizeof(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:355>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_15 = __this->___valuesArray;
-		int32_t L_16 = ___0_denseIndex;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_17 = __this->___valuesArray;
-		int32_t L_18 = __this->___tail;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		NullCheck(L_15);
-		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107)L_20);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:356>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_21 = __this->___valuesArray;
-		int32_t L_22 = __this->___tail;
-		NullCheck(L_21);
-		il2cpp_codegen_initobj(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), sizeof(MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:357>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_23 = __this->___optionsArray;
-		int32_t L_24 = ___0_denseIndex;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_25 = __this->___optionsArray;
-		int32_t L_26 = __this->___tail;
-		NullCheck(L_25);
-		int32_t L_27 = L_26;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
-		NullCheck(L_23);
-		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_28);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:358>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_29 = __this->___optionsArray;
-		int32_t L_30 = __this->___tail;
-		NullCheck(L_29);
-		il2cpp_codegen_initobj(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:359>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_31 = __this->___bindingArray;
-		int32_t L_32 = ___0_denseIndex;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_33 = __this->___bindingArray;
-		int32_t L_34 = __this->___tail;
-		NullCheck(L_33);
-		int32_t L_35 = L_34;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
-		NullCheck(L_31);
-		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_36);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:360>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
-		int32_t L_38 = __this->___tail;
-		NullCheck(L_37);
-		il2cpp_codegen_initobj(((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38))), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:361>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
-		int32_t L_40 = ___0_denseIndex;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_41 = __this->___callbackArray;
-		int32_t L_42 = __this->___tail;
-		NullCheck(L_41);
-		int32_t L_43 = L_42;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
-		NullCheck(L_39);
-		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_44);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:362>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_45 = __this->___callbackArray;
-		int32_t L_46 = __this->___tail;
-		NullCheck(L_45);
-		il2cpp_codegen_initobj(((L_45)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_46))), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:363>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___dispatchFlagsArray;
-		int32_t L_48 = __this->___tail;
-		NullCheck(L_47);
-		int32_t L_49 = L_48;
-		uint8_t L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
-		V_0 = L_50;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:364>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___dispatchFlagsArray;
-		int32_t L_52 = ___0_denseIndex;
-		uint8_t L_53 = V_0;
-		NullCheck(L_51);
-		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(L_52), (uint8_t)L_53);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:365>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = __this->___dispatchFlagsArray;
-		int32_t L_55 = __this->___tail;
-		NullCheck(L_54);
-		(L_54)->SetAt(static_cast<il2cpp_array_size_t>(L_55), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:366>
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_56 = ___1_outputPtr;
-		if ((((intptr_t)L_56) == ((intptr_t)((uintptr_t)0))))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		int32_t L_57 = ___0_denseIndex;
-		int32_t L_58 = __this->___tail;
-		if ((((int32_t)L_57) == ((int32_t)L_58)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		uint8_t L_59 = V_0;
-		if (!((int32_t)((int32_t)L_59&4)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:368>
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_60 = ___1_outputPtr;
-		int32_t L_61 = ___0_denseIndex;
-		uint32_t L_62 = sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_63 = ___1_outputPtr;
-		int32_t L_64 = __this->___tail;
-		uint32_t L_65 = sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_66 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)((Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_64), (int32_t)L_65)))));
-		*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)((Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_61), (int32_t)L_62)))) = L_66;
-	}
-
-IL_01a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:372>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_67 = __this->___sparseIndexLookup;
-		int32_t L_68 = ___0_denseIndex;
-		NullCheck(L_67);
-		int32_t L_69 = L_68;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
-		V_1 = L_70;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:373>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_71 = __this->___sparseIndexLookup;
-		int32_t L_72 = ___0_denseIndex;
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_73 = __this->___sparseIndexLookup;
-		int32_t L_74 = __this->___tail;
-		NullCheck(L_73);
-		int32_t L_75 = L_74;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_76 = (L_73)->GetAt(static_cast<il2cpp_array_size_t>(L_75));
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_77 = L_76;
-		V_3 = L_77;
-		NullCheck(L_71);
-		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(L_72), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_77);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_78 = V_3;
-		V_2 = L_78;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:374>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_79 = __this->___sparseIndexLookup;
-		int32_t L_80 = __this->___tail;
-		NullCheck(L_79);
-		il2cpp_codegen_initobj(((L_79)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_80))), sizeof(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:377>
-		int32_t L_81;
-		L_81 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_2), NULL);
-		if (!L_81)
-		{
-			goto IL_0206;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:379>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_82 = __this->___sparseSetCore;
-		int32_t L_83;
-		L_83 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_2), NULL);
-		NullCheck(L_82);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_84;
-		L_84 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_82, L_83, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:380>
-		int32_t L_85 = ___0_denseIndex;
-		L_84->___DenseIndex = L_85;
-	}
-
-IL_0206:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:384>
-		int32_t L_86;
-		L_86 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_1), NULL);
-		if (!L_86)
-		{
-			goto IL_021b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:386>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_87 = __this->___sparseSetCore;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_88 = V_1;
-		NullCheck(L_87);
-		SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline(L_87, L_88, NULL);
-	}
-
-IL_021b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:388>
-		return;
-	}
-}
-// Method Definition Index: 67790
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_m714044730DFB5045C73176C0F8EBEFD66F1BA060_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* V_1 = NULL;
-	int32_t V_2 = 0;
-	int32_t V_3 = 0;
-	uintptr_t G_B6_0;
-	memset((&G_B6_0), 0, sizeof(G_B6_0));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:392>
-		int32_t L_0 = __this->___layoutVersion;
-		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:393>
-		int32_t L_1 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:394>
-		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_2;
-		L_2 = NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6((&___0_completedIndices), NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_RuntimeMethod_var);
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
-		V_2 = 0;
-		goto IL_004c;
-	}
-
-IL_0028:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:398>
-		int32_t L_3 = V_2;
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_4 = __this->___sparseIndexLookup;
-		int32_t L_5 = V_2;
-		int32_t L_6;
-		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_5);
-		NullCheck(L_4);
-		int32_t L_7;
-		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline(((L_4)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_3, (L_7));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
-		int32_t L_8 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_8, 1));
-	}
-
-IL_004c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
-		int32_t L_9 = V_2;
-		int32_t L_10;
-		L_10 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
-		if ((((int32_t)L_9) < ((int32_t)L_10)))
-		{
-			goto IL_0028;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:401>
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* L_11 = (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D*)(&__this->___updateOutput);
-		bool L_12;
-		L_12 = NativeArray_1_get_IsCreated_m60E0066AC25C7F4A75F4B60C02E89BF5094BE852_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		if (L_12)
-		{
-			goto IL_0067;
-		}
-	}
-	{
-		G_B6_0 = ((uintptr_t)0);
-		goto IL_0072;
-	}
-
-IL_0067:
-	{
-		NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D L_13 = __this->___updateOutput;
-		void* L_14;
-		L_14 = NativeArrayUnsafeUtility_GetUnsafePtr_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m685912C6447C1E5AB4D3FFECEF82F8E5BC575D62(L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
-		G_B6_0 = ((uintptr_t)(intptr_t)(L_14));
-	}
-
-IL_0072:
-	{
-		V_1 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)G_B6_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
-		V_3 = 0;
-		goto IL_009a;
-	}
-
-IL_0077:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:404>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_15 = __this->___sparseSetCore;
-		int32_t L_16 = V_3;
-		int32_t L_17;
-		L_17 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_16);
-		NullCheck(L_15);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_18;
-		L_18 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_15, L_17, NULL);
-		int32_t L_19 = L_18->___DenseIndex;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_20 = V_1;
-		MotionStorage_3_RemoveAt_m5B836DA3F962DAEFF1F911A9F65A921A5D44739F_inline(__this, L_19, L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 68));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
-		int32_t L_21 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_21, 1));
-	}
-
-IL_009a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
-		int32_t L_22 = V_3;
-		int32_t L_23;
-		L_23 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
-		if ((((int32_t)L_22) < ((int32_t)L_23)))
-		{
-			goto IL_0077;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:406>
-		return;
-	}
-}
-// Method Definition Index: 67791
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_m66526F3E490178B629B7AE7B1CF001957A07C4E9_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:411>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:412>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:412>
-		return (bool)0;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:413>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
-		int32_t L_8 = L_7->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_10;
-		L_10 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_10)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:413>
-		return (bool)0;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:414>
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67792
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m529F75F400A86AD551952700ED602A68E4BA75EE_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_1 = NULL;
-	uint8_t V_2 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:420>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:421>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:421>
-		return (bool)0;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:422>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
-		int32_t L_8 = L_7->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_10;
-		L_10 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_10)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:422>
-		return (bool)0;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:424>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_11 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_12 = V_0;
-		int32_t L_13 = L_12->___DenseIndex;
-		NullCheck(L_11);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
-		V_1 = L_14;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:425>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:426>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = V_1;
-		uint8_t L_16 = L_15->___Status;
-		V_2 = L_16;
-		uint8_t L_17 = V_2;
-		if ((((int32_t)L_17) == ((int32_t)1)))
-		{
-			goto IL_006e;
-		}
-	}
-	{
-		uint8_t L_18 = V_2;
-		if ((((int32_t)L_18) == ((int32_t)2)))
-		{
-			goto IL_006e;
-		}
-	}
-	{
-		uint8_t L_19 = V_2;
-		if ((((int32_t)L_19) == ((int32_t)3)))
-		{
-			goto IL_006e;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_20 = V_1;
-		uint8_t L_21 = L_20->___Status;
-		if ((!(((uint32_t)L_21) == ((uint32_t)4))))
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_22 = V_1;
-		bool L_23 = L_22->___IsPreserved;
-		return L_23;
-	}
-
-IL_006c:
-	{
-		return (bool)0;
-	}
-
-IL_006e:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67793
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_mEEA8B0ABE6B75DBED80B3919F40671BF406E94A7_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	uint8_t V_1 = 0;
-	int32_t G_B8_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:432>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:433>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:433>
-		return (bool)0;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:434>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
-		int32_t L_8 = L_7->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_10;
-		L_10 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_10)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:434>
-		return (bool)0;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:436>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_11 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_12 = V_0;
-		int32_t L_13 = L_12->___DenseIndex;
-		NullCheck(L_11);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:437>
-		uint8_t L_15 = L_14->___Status;
-		V_1 = L_15;
-		uint8_t L_16 = V_1;
-		if ((((int32_t)L_16) == ((int32_t)1)))
-		{
-			goto IL_005f;
-		}
-	}
-	{
-		uint8_t L_17 = V_1;
-		if ((((int32_t)L_17) == ((int32_t)2)))
-		{
-			goto IL_005f;
-		}
-	}
-	{
-		uint8_t L_18 = V_1;
-		G_B8_0 = ((((int32_t)((((int32_t)L_18) == ((int32_t)3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		goto IL_0060;
-	}
-
-IL_005f:
-	{
-		G_B8_0 = 0;
-	}
-
-IL_0060:
-	{
-		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67794
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m5D2D14419BE1B4C1B2F50BBF9F5DA1D8D48EFDC3_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:442>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCancelCore_m75F22531984077932442C153BF7E69B6C52A158B(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 71));
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67795
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_mDEACF85012DEA2C5BEC7A4DF84C7D184ED8A4FD2_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:447>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCancelCore_m75F22531984077932442C153BF7E69B6C52A158B(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 71));
-		V_0 = L_2;
-		int32_t L_3 = V_0;
-		switch (((int32_t)il2cpp_codegen_subtract(L_3, 1)))
-		{
-			case 0:
-			{
-				goto IL_001e;
-			}
-			case 1:
-			{
-				goto IL_0024;
-			}
-			case 2:
-			{
-				goto IL_002a;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_001e:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:450>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:451>
-		return;
-	}
-
-IL_0024:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:453>
-		Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:454>
-		return;
-	}
-
-IL_002a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:456>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:457>
-		return;
-	}
-}
-// Method Definition Index: 67796
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_m75F22531984077932442C153BF7E69B6C52A158B_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	int32_t V_1 = 0;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_2 = NULL;
-	uint8_t V_3 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:463>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:464>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		V_1 = L_5;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:465>
-		int32_t L_6 = V_1;
-		bool L_7;
-		L_7 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_7)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_11;
-		L_11 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_11)
-		{
-			goto IL_0032;
-		}
-	}
-
-IL_0030:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:467>
-		return 1;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:470>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_12 = __this->___coreArray;
-		int32_t L_13 = V_1;
-		NullCheck(L_12);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_12)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
-		V_2 = L_14;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:472>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:473>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = V_2;
-		uint8_t L_16 = L_15->___Status;
-		V_3 = L_16;
-		uint8_t L_17 = V_3;
-		if ((((int32_t)L_17) == ((int32_t)0)))
-		{
-			goto IL_0064;
-		}
-	}
-	{
-		uint8_t L_18 = V_3;
-		if ((((int32_t)L_18) == ((int32_t)5)))
-		{
-			goto IL_0064;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = V_2;
-		uint8_t L_20 = L_19->___Status;
-		if ((!(((uint32_t)L_20) == ((uint32_t)4))))
-		{
-			goto IL_0066;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_21 = V_2;
-		bool L_22 = L_21->___IsPreserved;
-		if (L_22)
-		{
-			goto IL_0066;
-		}
-	}
-
-IL_0064:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:475>
-		return 2;
-	}
-
-IL_0066:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:478>
-		bool L_23 = ___1_checkIsInSequence;
-		if (!L_23)
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_24 = V_2;
-		bool L_25 = L_24->___IsInSequence;
-		if (!L_25)
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:480>
-		return 3;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:483>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_26 = V_2;
-		L_26->___Status = (uint8_t)5;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:484>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___dispatchFlagsArray;
-		int32_t L_28 = V_1;
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:486>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_29 = __this->___callbackArray;
-		int32_t L_30 = V_1;
-		NullCheck(L_29);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:487>
-		MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:489>
-		return 0;
-	}
-}
-// Method Definition Index: 67797
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_mF17D20D0A8244CD41C659C58B5DF1779D1F39C48_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:494>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCompleteCore_m0A5FADF3D1459E41C1ADBEBE725489190B9A563D(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 72));
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67798
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_m3B163CC3061E8240D0EA57EBD7227E4DD50BEA31_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:499>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCompleteCore_m0A5FADF3D1459E41C1ADBEBE725489190B9A563D(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 72));
-		V_0 = L_2;
-		int32_t L_3 = V_0;
-		switch (((int32_t)il2cpp_codegen_subtract(L_3, 1)))
-		{
-			case 0:
-			{
-				goto IL_0022;
-			}
-			case 1:
-			{
-				goto IL_0028;
-			}
-			case 2:
-			{
-				goto IL_002e;
-			}
-			case 3:
-			{
-				goto IL_0034;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:502>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:503>
-		return;
-	}
-
-IL_0028:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:505>
-		Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:506>
-		return;
-	}
-
-IL_002e:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:508>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:509>
-		return;
-	}
-
-IL_0034:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:511>
-		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
-		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFA447AD4515BB77A01BE9445A16972D652C670F0)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
-	}
-}
-// Method Definition Index: 67799
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_m0A5FADF3D1459E41C1ADBEBE725489190B9A563D_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	int32_t V_1 = 0;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_2 = NULL;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_3 = NULL;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* V_4 = NULL;
-	float V_5 = 0.0f;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	uint16_t V_7 = 0;
-	uint16_t V_8 = 0;
-	int32_t V_9 = 0;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_11 = NULL;
-	uint8_t V_12 = 0;
-	int32_t V_13 = 0;
-	Exception_t* V_14 = NULL;
-	int32_t V_15 = 0;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B17_0 = NULL;
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B16_0 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B23_0 = NULL;
-	int32_t G_B29_0 = 0;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B32_0 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B31_0 = NULL;
-	uint16_t G_B33_0 = 0;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B33_1 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B37_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:517>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_4 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_3);
-		V_0 = L_4;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:518>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_5 = V_0;
-		int32_t L_6 = L_5.___DenseIndex;
-		V_1 = L_6;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:520>
-		int32_t L_7 = V_1;
-		bool L_8;
-		L_8 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_8)
-		{
-			goto IL_0035;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_9 = V_0;
-		int32_t L_10 = L_9.___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_12;
-		L_12 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_12)
-		{
-			goto IL_0037;
-		}
-	}
-
-IL_0035:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:522>
-		return 1;
-	}
-
-IL_0037:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:525>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = V_1;
-		NullCheck(L_13);
-		V_2 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:526>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_15 = V_2;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_16 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_15->___State);
-		V_3 = L_16;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:527>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_17 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_18 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_17->___Parameters);
-		V_4 = L_18;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:529>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = V_3;
-		uint8_t L_20 = L_19->___Status;
-		V_12 = L_20;
-		uint8_t L_21 = V_12;
-		if ((((int32_t)L_21) == ((int32_t)0)))
-		{
-			goto IL_006a;
-		}
-	}
-	{
-		uint8_t L_22 = V_12;
-		if ((((int32_t)L_22) == ((int32_t)5)))
-		{
-			goto IL_006a;
-		}
-	}
-	{
-		uint8_t L_23 = V_12;
-		if ((!(((uint32_t)L_23) == ((uint32_t)4))))
-		{
-			goto IL_006c;
-		}
-	}
-
-IL_006a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:531>
-		return 2;
-	}
-
-IL_006c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:534>
-		bool L_24 = ___1_checkIsInSequence;
-		if (!L_24)
-		{
-			goto IL_0079;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_25 = V_3;
-		bool L_26 = L_25->___IsInSequence;
-		if (!L_26)
-		{
-			goto IL_0079;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:536>
-		return 3;
-	}
-
-IL_0079:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:539>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_27 = V_4;
-		int32_t L_28 = L_27->___Loops;
-		if ((((int32_t)L_28) >= ((int32_t)0)))
-		{
-			goto IL_0085;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:541>
-		return 4;
-	}
-
-IL_0085:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:544>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___dispatchFlagsArray;
-		int32_t L_30 = V_1;
-		NullCheck(L_29);
-		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_30), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:545>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_31 = V_2;
-		MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline(L_31, (&V_5), NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:546>
-		int32_t L_32 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_33 = V_3;
-		double L_34 = L_33->___Time;
-		float L_35 = V_5;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_36;
-		L_36 = MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_inline(__this, L_32, L_34, L_35, il2cpp_rgctx_method(method->klass->rgctx_data, 73));
-		V_6 = L_36;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:547>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_37 = V_3;
-		uint16_t L_38 = L_37->___CompletedLoops;
-		V_7 = L_38;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:548>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_39 = V_3;
-		uint16_t L_40 = L_39->___PrevCompletedLoops;
-		V_8 = L_40;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:549>
-		int32_t L_41 = __this->___resetVersion;
-		V_9 = L_41;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:551>
-		il2cpp_codegen_initobj((&V_10), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:552>
-		V_11 = (&V_10);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:553>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_42 = __this->___callbackArray;
-		int32_t L_43 = V_1;
-		NullCheck(L_42);
-		V_11 = ((L_42)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_43)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:555>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_44 = V_4;
-		uint8_t L_45 = L_44->___BindingMeta;
-		if (!((int32_t)((int32_t)L_45&4)))
-		{
-			goto IL_016d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:557>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_46 = V_11;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_47 = (*(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092*)L_46);
-		V_10 = L_47;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:558>
-		int32_t L_48 = __this->___layoutVersion;
-		V_13 = L_48;
-	}
-	try
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:561>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_49 = __this->___bindingArray;
-		int32_t L_50 = V_1;
-		NullCheck(L_49);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_51 = V_4;
-		uint8_t L_52 = L_51->___BindingMeta;
-		MotionBinding_UpdateUnsafe_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m800CB1663C7CF7B40AD359D14500B6F13B04C9EF_inline(((L_49)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_50))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_52&3))), (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:562>
-		goto IL_012d;
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_0117;
-		}
-		throw e;
-	}
-
-CATCH_0117:
-	{
-		{
-			Exception_t* L_53 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:563>
-			V_14 = L_53;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:565>
-			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MotionDispatcher_t1390D0649134C8A06154D3B03FD2C726E353ED08_il2cpp_TypeInfo_var)));
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_54;
-			L_54 = MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline(NULL);
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_55 = L_54;
-			if (L_55)
-			{
-				G_B17_0 = L_55;
-				goto IL_0124;
-			}
-			G_B16_0 = L_55;
-		}
-		{
-			goto IL_012b;
-		}
-
-IL_0124:
-		{
-			Exception_t* L_56 = V_14;
-			NullCheck(G_B17_0);
-			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(G_B17_0, L_56, NULL);
-		}
-
-IL_012b:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:566>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_012d;
-		}
-	}
-
-IL_012d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:568>
-		int32_t L_57 = __this->___layoutVersion;
-		int32_t L_58 = V_13;
-		if ((((int32_t)L_57) == ((int32_t)L_58)))
-		{
-			goto IL_016d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:570>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_59 = ___0_handle;
-		int32_t L_60 = V_9;
-		int32_t L_61;
-		L_61 = MotionStorage_3_GetCurrentDenseIndex_m6545BF0EF01703C9C91041456ED51AE655976E0D(__this, L_59, L_60, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		V_1 = L_61;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:571>
-		int32_t L_62 = V_1;
-		if ((((int32_t)L_62) < ((int32_t)0)))
-		{
-			goto IL_0153;
-		}
-	}
-	{
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_63 = __this->___callbackArray;
-		int32_t L_64 = V_1;
-		NullCheck(L_63);
-		G_B23_0 = ((L_63)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_64)));
-		goto IL_0155;
-	}
-
-IL_0153:
-	{
-		G_B23_0 = (&V_10);
-	}
-
-IL_0155:
-	{
-		V_11 = G_B23_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:572>
-		int32_t L_65 = V_1;
-		if ((((int32_t)L_65) < ((int32_t)0)))
-		{
-			goto IL_016d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:572>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_66 = __this->___coreArray;
-		int32_t L_67 = V_1;
-		NullCheck(L_66);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_68 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_66)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_67)))->___State);
-		V_3 = L_68;
-	}
-
-IL_016d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:576>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:577>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_69 = V_11;
-		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_70 = L_69->___OnLoopCompleteAction;
-		if (!L_70)
-		{
-			goto IL_01da;
-		}
-	}
-	{
-		int32_t L_71 = V_1;
-		if ((((int32_t)L_71) < ((int32_t)0)))
-		{
-			goto IL_0182;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_72 = V_3;
-		bool L_73;
-		L_73 = MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C(L_72, NULL);
-		G_B29_0 = ((int32_t)(L_73));
-		goto IL_0188;
-	}
-
-IL_0182:
-	{
-		uint16_t L_74 = V_7;
-		uint16_t L_75 = V_8;
-		G_B29_0 = ((((int32_t)L_74) > ((int32_t)L_75))? 1 : 0);
-	}
-
-IL_0188:
-	{
-		if (!G_B29_0)
-		{
-			goto IL_01da;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:579>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_76 = V_11;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_77 = (*(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092*)L_76);
-		V_10 = L_77;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:580>
-		int32_t L_78 = __this->___layoutVersion;
-		V_15 = L_78;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:581>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_79 = V_11;
-		int32_t L_80 = V_1;
-		if ((((int32_t)L_80) < ((int32_t)0)))
-		{
-			G_B32_0 = L_79;
-			goto IL_01a9;
-		}
-		G_B31_0 = L_79;
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_81 = V_3;
-		uint16_t L_82 = L_81->___CompletedLoops;
-		G_B33_0 = L_82;
-		G_B33_1 = G_B31_0;
-		goto IL_01ab;
-	}
-
-IL_01a9:
-	{
-		uint16_t L_83 = V_7;
-		G_B33_0 = L_83;
-		G_B33_1 = G_B32_0;
-	}
-
-IL_01ab:
-	{
-		MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline(G_B33_1, (int32_t)G_B33_0, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:582>
-		int32_t L_84 = __this->___layoutVersion;
-		int32_t L_85 = V_15;
-		if ((((int32_t)L_84) == ((int32_t)L_85)))
-		{
-			goto IL_01da;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:584>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_86 = ___0_handle;
-		int32_t L_87 = V_9;
-		int32_t L_88;
-		L_88 = MotionStorage_3_GetCurrentDenseIndex_m6545BF0EF01703C9C91041456ED51AE655976E0D(__this, L_86, L_87, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		V_1 = L_88;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:585>
-		int32_t L_89 = V_1;
-		if ((((int32_t)L_89) < ((int32_t)0)))
-		{
-			goto IL_01d6;
-		}
-	}
-	{
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_90 = __this->___callbackArray;
-		int32_t L_91 = V_1;
-		NullCheck(L_90);
-		G_B37_0 = ((L_90)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_91)));
-		goto IL_01d8;
-	}
-
-IL_01d6:
-	{
-		G_B37_0 = (&V_10);
-	}
-
-IL_01d8:
-	{
-		V_11 = G_B37_0;
-	}
-
-IL_01da:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:589>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_92 = V_11;
-		MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline(L_92, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:591>
-		return 0;
-	}
-}
-// Method Definition Index: 67800
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m6545BF0EF01703C9C91041456ED51AE655976E0D_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:596>
-		int32_t L_0 = ___1_versionBeforeCallbacks;
-		int32_t L_1 = __this->___resetVersion;
-		if ((((int32_t)L_0) == ((int32_t)L_1)))
-		{
-			goto IL_000b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:596>
-		return (-1);
-	}
-
-IL_000b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:598>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_2 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_3 = ___0_handle;
-		int32_t L_4 = L_3.___Index;
-		NullCheck(L_2);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_5;
-		L_5 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_2, L_4, NULL);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_6 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_5);
-		V_0 = L_6;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:599>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_7 = V_0;
-		int32_t L_8 = L_7.___DenseIndex;
-		bool L_9;
-		L_9 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_9)
-		{
-			goto IL_003e;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_10 = V_0;
-		int32_t L_11 = L_10.___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_13;
-		L_13 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_13)
-		{
-			goto IL_0040;
-		}
-	}
-
-IL_003e:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:599>
-		return (-1);
-	}
-
-IL_0040:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:601>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_14 = V_0;
-		int32_t L_15 = L_14.___DenseIndex;
-		return L_15;
-	}
-}
-// Method Definition Index: 67801
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_m70C8CF4E3E771793AADAEED67AB27A24B6237736_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	int32_t V_1 = 0;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_2 = NULL;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_3 = NULL;
-	double V_4 = 0.0;
-	float V_5 = 0.0f;
-	uint8_t V_6 = 0;
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_7 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_8 = NULL;
-	double V_9 = 0.0;
-	bool V_10 = false;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_11;
-	memset((&V_11), 0, sizeof(V_11));
-	uint8_t V_12 = 0;
-	double V_13 = 0.0;
-	float V_14 = 0.0f;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_15;
-	memset((&V_15), 0, sizeof(V_15));
-	int32_t V_16 = 0;
-	uint8_t V_17 = 0x0;
-	Exception_t* V_18 = NULL;
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_19;
-	memset((&V_19), 0, sizeof(V_19));
-	int32_t V_20 = 0;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_21 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_22 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	int32_t G_B18_0 = 0;
-	int32_t G_B28_0 = 0;
-	int32_t G_B30_0 = 0;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F G_B37_0;
-	memset((&G_B37_0), 0, sizeof(G_B37_0));
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B42_0 = NULL;
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B41_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:606>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:608>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		V_1 = L_5;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:609>
-		int32_t L_6 = V_1;
-		bool L_7;
-		L_7 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_7)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_11;
-		L_11 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_11)
-		{
-			goto IL_0039;
-		}
-	}
-
-IL_0030:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:611>
-		bool L_12 = ___2_checkIsInSequence;
-		if (!L_12)
-		{
-			goto IL_0038;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:611>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0038:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:612>
-		return;
-	}
-
-IL_0039:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:615>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = V_1;
-		NullCheck(L_13);
-		V_2 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:616>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_15 = V_2;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_16 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_15->___State);
-		V_3 = L_16;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:618>
-		bool L_17 = ___2_checkIsInSequence;
-		if (!L_17)
-		{
-			goto IL_005d;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_18 = V_3;
-		bool L_19 = L_18->___IsInSequence;
-		if (!L_19)
-		{
-			goto IL_005d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:618>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-	}
-
-IL_005d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:619>
-		bool L_20 = ___2_checkIsInSequence;
-		if (L_20)
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_21 = V_3;
-		uint8_t L_22 = L_21->___Status;
-		V_12 = L_22;
-		uint8_t L_23 = V_12;
-		if ((((int32_t)L_23) == ((int32_t)5)))
-		{
-			goto IL_0072;
-		}
-	}
-	{
-		uint8_t L_24 = V_12;
-		if ((!(((uint32_t)L_24) == ((uint32_t)6))))
-		{
-			goto IL_0073;
-		}
-	}
-
-IL_0072:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:619>
-		return;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:621>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___dispatchFlagsArray;
-		int32_t L_26 = V_1;
-		NullCheck(L_25);
-		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(L_26), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:622>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_27 = V_3;
-		double L_28 = L_27->___Time;
-		V_4 = L_28;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:624>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_29 = V_3;
-		bool L_30 = L_29->___IsInSequence;
-		if (!L_30)
-		{
-			goto IL_0097;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:624>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_31 = V_2;
-		double L_32 = ___1_time;
-		MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline(L_31, L_32, (&V_5), NULL);
-		goto IL_00a0;
-	}
-
-IL_0097:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:625>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_33 = V_2;
-		double L_34 = ___1_time;
-		MotionData_Update_m5B3BC2C8E45492DB4682325ACCFBC36BE289538F(L_33, L_34, (&V_5), NULL);
-	}
-
-IL_00a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:627>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_35 = V_3;
-		uint8_t L_36 = L_35->___Status;
-		V_6 = L_36;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:628>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
-		int32_t L_38 = V_1;
-		NullCheck(L_37);
-		V_7 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:629>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
-		int32_t L_40 = V_1;
-		NullCheck(L_39);
-		V_8 = ((L_39)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_40)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:631>
-		double L_41 = ___1_time;
-		V_9 = L_41;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:632>
-		uint8_t L_42 = V_6;
-		if ((((int32_t)L_42) == ((int32_t)3)))
-		{
-			goto IL_00d3;
-		}
-	}
-	{
-		uint8_t L_43 = V_6;
-		G_B18_0 = ((((int32_t)L_43) == ((int32_t)4))? 1 : 0);
-		goto IL_00d4;
-	}
-
-IL_00d3:
-	{
-		G_B18_0 = 1;
-	}
-
-IL_00d4:
-	{
-		V_10 = (bool)G_B18_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:633>
-		uint8_t L_44 = V_6;
-		if ((!(((uint32_t)L_44) == ((uint32_t)2))))
-		{
-			goto IL_0160;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:635>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_45 = V_8;
-		bool L_46 = L_45->___SkipValuesDuringDelay;
-		V_10 = (bool)((((int32_t)L_46) == ((int32_t)0))? 1 : 0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:636>
-		bool L_47 = V_10;
-		if (L_47)
-		{
-			goto IL_0160;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_48 = V_3;
-		bool L_49 = L_48->___IsInSequence;
-		if (L_49)
-		{
-			goto IL_0104;
-		}
-	}
-	{
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_50 = V_7;
-		RuntimeObject* L_51 = L_50->___State0;
-		if (!((MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5*)IsInstSealed((RuntimeObject*)L_51, MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_il2cpp_TypeInfo_var)))
-		{
-			goto IL_0160;
-		}
-	}
-
-IL_0104:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:638>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:639>
-		double L_52 = ___1_time;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_53 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_54 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_53->___Parameters);
-		float L_55 = L_54->___Delay;
-		if ((!(((double)L_52) < ((double)((double)L_55)))))
-		{
-			goto IL_0145;
-		}
-	}
-	{
-		double L_56 = V_4;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_57 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_58 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_57->___Parameters);
-		float L_59 = L_58->___Delay;
-		if ((!(((double)L_56) >= ((double)((double)L_59)))))
-		{
-			goto IL_0145;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_60 = V_3;
-		uint8_t L_61 = L_60->___PrevStatus;
-		V_12 = L_61;
-		uint8_t L_62 = V_12;
-		if ((((int32_t)L_62) == ((int32_t)3)))
-		{
-			goto IL_013f;
-		}
-	}
-	{
-		uint8_t L_63 = V_12;
-		if ((((int32_t)L_63) == ((int32_t)4)))
-		{
-			goto IL_013f;
-		}
-	}
-	{
-		uint8_t L_64 = V_12;
-		G_B28_0 = ((((int32_t)((((int32_t)L_64) == ((int32_t)2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		goto IL_0140;
-	}
-
-IL_013f:
-	{
-		G_B28_0 = 0;
-	}
-
-IL_0140:
-	{
-		G_B30_0 = ((((int32_t)G_B28_0) == ((int32_t)0))? 1 : 0);
-		goto IL_0146;
-	}
-
-IL_0145:
-	{
-		G_B30_0 = 0;
-	}
-
-IL_0146:
-	{
-		V_10 = (bool)G_B30_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:640>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_65 = V_2;
-		double L_66 = ___1_time;
-		bool L_67;
-		L_67 = MotionData_TryGetPreviousLoopEnd_m42F5A9893ED5A1493B996BBAC40705A3F25F77A3(L_65, L_66, (&V_13), (&V_14), NULL);
-		if (!L_67)
-		{
-			goto IL_0160;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:642>
-		double L_68 = V_13;
-		V_9 = L_68;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:643>
-		float L_69 = V_14;
-		V_5 = L_69;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:644>
-		V_10 = (bool)1;
-	}
-
-IL_0160:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:649>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:650>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:651>
-		bool L_70 = V_10;
-		if (L_70)
-		{
-			goto IL_017f;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_71 = V_3;
-		bool L_72 = L_71->___IsInSequence;
-		if (!L_72)
-		{
-			goto IL_017f;
-		}
-	}
-	{
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_73 = ((MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->klass->rgctx_data, 43)))->___CanSkipEvaluationDuringSequenceDelay;
-		if (!L_73)
-		{
-			goto IL_017f;
-		}
-	}
-	{
-		il2cpp_codegen_initobj((&V_15), sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F));
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_74 = V_15;
-		G_B37_0 = L_74;
-		goto IL_018a;
-	}
-
-IL_017f:
-	{
-		int32_t L_75 = V_1;
-		double L_76 = V_9;
-		float L_77 = V_5;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_78;
-		L_78 = MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_inline(__this, L_75, L_76, L_77, il2cpp_rgctx_method(method->klass->rgctx_data, 73));
-		G_B37_0 = L_78;
-	}
-
-IL_018a:
-	{
-		V_11 = G_B37_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:652>
-		bool L_79 = V_10;
-		if (!L_79)
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:654>
-		int32_t L_80 = __this->___resetVersion;
-		V_16 = L_80;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:655>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_81 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_82 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_81->___Parameters);
-		uint8_t L_83 = L_82->___BindingMeta;
-		V_17 = L_83;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:656>
-		uint8_t L_84 = V_17;
-		if (!((int32_t)((int32_t)L_84&4)))
-		{
-			goto IL_0287;
-		}
-	}
-	try
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:660>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_85 = V_7;
-		uint8_t L_86 = V_17;
-		MotionBinding_UpdateUnsafe_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m800CB1663C7CF7B40AD359D14500B6F13B04C9EF_inline(L_85, (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_86&3))), (&V_11), il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:661>
-		goto IL_0287;
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01c4;
-		}
-		throw e;
-	}
-
-CATCH_01c4:
-	{
-		{
-			Exception_t* L_87 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:662>
-			V_18 = L_87;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:664>
-			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MotionDispatcher_t1390D0649134C8A06154D3B03FD2C726E353ED08_il2cpp_TypeInfo_var)));
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_88;
-			L_88 = MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline(NULL);
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_89 = L_88;
-			if (L_89)
-			{
-				G_B42_0 = L_89;
-				goto IL_01d1;
-			}
-			G_B41_0 = L_89;
-		}
-		{
-			goto IL_01d8;
-		}
-
-IL_01d1:
-		{
-			Exception_t* L_90 = V_18;
-			NullCheck(G_B42_0);
-			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(G_B42_0, L_90, NULL);
-		}
-
-IL_01d8:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:666>
-			int32_t L_91 = V_16;
-			int32_t L_92 = __this->___resetVersion;
-			if ((((int32_t)L_91) == ((int32_t)L_92)))
-			{
-				goto IL_01e7;
-			}
-		}
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:666>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_01e7:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:667>
-			SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_93 = __this->___sparseSetCore;
-			MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_94 = ___0_handle;
-			int32_t L_95 = L_94.___Index;
-			NullCheck(L_93);
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_96;
-			L_96 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_93, L_95, NULL);
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_97 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_96);
-			V_19 = L_97;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:668>
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_98 = V_19;
-			int32_t L_99 = L_98.___DenseIndex;
-			V_20 = L_99;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:669>
-			int32_t L_100 = V_20;
-			bool L_101;
-			L_101 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_100, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-			if (L_101)
-			{
-				goto IL_0221;
-			}
-		}
-		{
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_102 = V_19;
-			int32_t L_103 = L_102.___Version;
-			MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_104 = ___0_handle;
-			il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-			bool L_105;
-			L_105 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_103, L_104, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-			if (!L_105)
-			{
-				goto IL_0226;
-			}
-		}
-
-IL_0221:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:669>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_0226:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:671>
-			MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_106 = __this->___coreArray;
-			int32_t L_107 = V_20;
-			NullCheck(L_106);
-			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_108 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_106)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_107)))->___State);
-			V_21 = L_108;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:672>
-			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_109 = V_21;
-			uint8_t L_110 = L_109->___Status;
-			V_12 = L_110;
-			uint8_t L_111 = V_12;
-			if ((((int32_t)L_111) == ((int32_t)5)))
-			{
-				goto IL_024d;
-			}
-		}
-		{
-			uint8_t L_112 = V_12;
-			if ((!(((uint32_t)L_112) == ((uint32_t)6))))
-			{
-				goto IL_0252;
-			}
-		}
-
-IL_024d:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:672>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_0252:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:674>
-			MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_113 = __this->___callbackArray;
-			int32_t L_114 = V_20;
-			NullCheck(L_113);
-			V_22 = ((L_113)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_114)));
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:675>
-			MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_115 = V_22;
-			bool L_116 = L_115->___CancelOnError;
-			if (!L_116)
-			{
-				goto IL_0285;
-			}
-		}
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:677>
-			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_117 = V_21;
-			L_117->___Status = (uint8_t)5;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:678>
-			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_118 = __this->___dispatchFlagsArray;
-			int32_t L_119 = V_20;
-			NullCheck(L_118);
-			(L_118)->SetAt(static_cast<il2cpp_array_size_t>(L_119), (uint8_t)0);
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:679>
-			MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_120 = V_22;
-			MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline(L_120, NULL);
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:680>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_0285:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:682>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_0287;
-		}
-	}
-
-IL_0287:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:685>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_121 = V_3;
-		uint8_t L_122 = L_121->___Status;
-		uint8_t L_123 = V_6;
-		if ((!(((uint32_t)L_122) == ((uint32_t)L_123))))
-		{
-			goto IL_029f;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_124 = V_3;
-		double* L_125 = (double*)(&L_124->___Time);
-		double L_126 = ___1_time;
-		bool L_127;
-		L_127 = Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138(L_125, L_126, NULL);
-		if (L_127)
-		{
-			goto IL_02a0;
-		}
-	}
-
-IL_029f:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:685>
-		return;
-	}
-
-IL_02a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:687>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_128 = V_3;
-		bool L_129;
-		L_129 = MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C(L_128, NULL);
-		if (!L_129)
-		{
-			goto IL_02b5;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:689>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_130 = V_8;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_131 = V_3;
-		uint16_t L_132 = L_131->___CompletedLoops;
-		MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline(L_130, (int32_t)L_132, NULL);
-	}
-
-IL_02b5:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:692>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:693>
-		uint8_t L_133 = V_6;
-		if ((!(((uint32_t)L_133) == ((uint32_t)4))))
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_134 = V_3;
-		uint8_t L_135 = L_134->___Status;
-		uint8_t L_136 = V_6;
-		if ((!(((uint32_t)L_135) == ((uint32_t)L_136))))
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_137 = V_3;
-		double* L_138 = (double*)(&L_137->___Time);
-		double L_139 = ___1_time;
-		bool L_140;
-		L_140 = Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138(L_138, L_139, NULL);
-		if (!L_140)
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_141 = V_3;
-		bool L_142;
-		L_142 = MotionState_get_WasStatusChanged_m9618DFD6BA628253A183FE3C50464674CDCEA95A(L_141, NULL);
-		if (!L_142)
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:695>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_143 = V_8;
-		MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline(L_143, NULL);
-	}
-
-IL_02e1:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:698>
-		return;
-	}
-}
-// Method Definition Index: 67802
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
-{
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* V_0 = NULL;
-	ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:703>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_0 = __this->___valuesArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		V_0 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:704>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:705>
-		ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* L_2 = (&V_1);
-		il2cpp_codegen_initobj(L_2, sizeof(ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC));
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_3 = V_0;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_4 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&L_3->___Start);
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_5 = V_0;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_6 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&L_5->___End);
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_7 = __this->___optionsArray;
-		int32_t L_8 = ___0_index;
-		NullCheck(L_7);
-		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		double L_9 = ___1_time;
-		(&V_2)->___Time = L_9;
-		float L_10 = ___2_progress;
-		(&V_2)->___Progress = L_10;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11;
-		L_11 = ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0(L_2, L_4, L_6, ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8))), (&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		return L_11;
-	}
-}
-// Method Definition Index: 67803
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_m4412B7A205899BFCFC26329AF042E77F534748D5_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* V_1 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B2_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B1_0 = NULL;
-	float* G_B4_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B4_1 = NULL;
-	float* G_B3_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B3_1 = NULL;
-	float G_B5_0 = 0.0f;
-	float* G_B5_1 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B5_2 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B7_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B6_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:710>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_1;
-		L_1 = MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_inline(__this, L_0, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:711>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_2 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3 = V_0;
-		int32_t L_4 = L_3->___DenseIndex;
-		NullCheck(L_2);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:713>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_5 = ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4)));
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_6 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_5->___State);
-		uint8_t L_7 = L_6->___Status;
-		if ((((int32_t)L_7) == ((int32_t)1)))
-		{
-			G_B2_0 = L_5;
-			goto IL_0033;
-		}
-		G_B1_0 = L_5;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:715>
-		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
-		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4FF70D99DF4B08DDBA7925FBB6293A3B5A6F92B9)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, method);
-	}
-
-IL_0033:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:718>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_9 = G_B2_0;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_10 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_9->___Parameters);
-		V_1 = L_10;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:719>
-		double* L_11 = ___1_motionDuration;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_12 = V_1;
-		double L_13;
-		L_13 = MotionParameters_get_TotalDuration_mB7A505F6BCE808D3071AF959E08FC6B1ECCD9047(L_12, NULL);
-		*((double*)L_11) = (double)L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:720>
-		float* L_14 = ___2_initialDelay;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_15 = __this->___callbackArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_16 = V_0;
-		int32_t L_17 = L_16->___DenseIndex;
-		NullCheck(L_15);
-		bool L_18 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_17)))->___SkipValuesDuringDelay;
-		if (L_18)
-		{
-			G_B4_0 = L_14;
-			G_B4_1 = L_9;
-			goto IL_0062;
-		}
-		G_B3_0 = L_14;
-		G_B3_1 = L_9;
-	}
-	{
-		G_B5_0 = (0.0f);
-		G_B5_1 = G_B3_0;
-		G_B5_2 = G_B3_1;
-		goto IL_0072;
-	}
-
-IL_0062:
-	{
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_19 = V_1;
-		float L_20 = L_19->___Delay;
-		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		float L_21;
-		L_21 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), L_20, NULL);
-		G_B5_0 = L_21;
-		G_B5_1 = G_B4_0;
-		G_B5_2 = G_B4_1;
-	}
-
-IL_0072:
-	{
-		*((float*)G_B5_1) = (float)G_B5_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:721>
-		double* L_22 = ___1_motionDuration;
-		double L_23 = *((double*)L_22);
-		bool L_24;
-		L_24 = Double_IsInfinity_mF1F2BB1A8094AF95520E754AE9888993EA948B34_inline(L_23, NULL);
-		if (!L_24)
-		{
-			G_B7_0 = G_B5_2;
-			goto IL_0087;
-		}
-		G_B6_0 = G_B5_2;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:723>
-		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_25 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
-		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_25, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral73BD537365A1E2A7B6C8786081D412B6FEEFBCA8)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_25, method);
-	}
-
-IL_0087:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:726>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_26 = G_B7_0;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_27 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_26->___State);
-		L_27->___IsPreserved = (bool)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:727>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_28 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_26->___State);
-		L_28->___IsInSequence = (bool)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:728>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___dispatchFlagsArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_30 = V_0;
-		int32_t L_31 = L_30->___DenseIndex;
-		NullCheck(L_29);
-		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_31), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:729>
-		return;
-	}
-}
-// Method Definition Index: 67804
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_mB83D8287A2C34589C45CE1A4627C2552663FDDFA_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:733>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
-		L_2 = MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:734>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_3 = __this->___bindingArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		NullCheck(L_3);
-		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
-	}
-}
-// Method Definition Index: 67805
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_m38A74015024BC11BF11CBCFCB1D48C5672998A47_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:739>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
-		L_2 = MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:740>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_3 = __this->___callbackArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		NullCheck(L_3);
-		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
-	}
-}
-// Method Definition Index: 67806
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_m3EE50262BC085DD3EDF3321FCB0FD916FA7A6CAA_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:745>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
-		L_2 = MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:746>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_3 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		NullCheck(L_3);
-		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
-	}
-}
-// Method Definition Index: 67807
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_m2B2186A444A21A99C3D95F7362E64433E7EFC5D9_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:751>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_1;
-		L_1 = MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_inline(__this, L_0, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:752>
-		int32_t L_2 = L_1->___DenseIndex;
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:753>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:754>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:755>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:756>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:757>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:758>
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_3 = (MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C*)il2cpp_codegen_object_new(MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C_il2cpp_TypeInfo_var);
-		MotionDebugInfo__ctor_mD0436D1CCB3B2E357110455A51A6F80EAE89A23B(L_3, NULL);
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_4 = L_3;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_5 = __this->___valuesArray;
-		int32_t L_6 = V_0;
-		NullCheck(L_5);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_7 = ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)))->___Start;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8 = L_7;
-		RuntimeObject* L_9 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37), &L_8);
-		NullCheck(L_4);
-		L_4->___StartValue = L_9;
-		Il2CppCodeGenWriteBarrier((void**)(&L_4->___StartValue), (void*)L_9);
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_10 = L_4;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_11 = __this->___valuesArray;
-		int32_t L_12 = V_0;
-		NullCheck(L_11);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_13 = ((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_12)))->___End;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_14 = L_13;
-		RuntimeObject* L_15 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37), &L_14);
-		NullCheck(L_10);
-		L_10->___EndValue = L_15;
-		Il2CppCodeGenWriteBarrier((void**)(&L_10->___EndValue), (void*)L_15);
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_16 = L_10;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_17 = __this->___optionsArray;
-		int32_t L_18 = V_0;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_21 = L_20;
-		RuntimeObject* L_22 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 34), &L_21);
-		NullCheck(L_16);
-		L_16->___Options = L_22;
-		Il2CppCodeGenWriteBarrier((void**)(&L_16->___Options), (void*)L_22);
-		return L_16;
-	}
-}
-// Method Definition Index: 67808
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_1 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:764>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0025;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:767>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___DenseIndex;
-		NullCheck(L_7);
-		V_1 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:769>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_10 = V_0;
-		int32_t L_11 = L_10->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_13;
-		L_13 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (L_13)
-		{
-			goto IL_0052;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_14 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_14->___State);
-		uint8_t L_16 = L_15->___Status;
-		if (L_16)
-		{
-			goto IL_0057;
-		}
-	}
-
-IL_0052:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:771>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0057:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:774>
-		bool L_17 = ___1_checkIsInSequence;
-		if (!L_17)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_18 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_18->___State);
-		bool L_20 = L_19->___IsInSequence;
-		if (!L_20)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:776>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-	}
-
-IL_006c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:779>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_21 = V_0;
-		return L_21;
-	}
-}
-// Method Definition Index: 67809
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_m23CBD3BCE5753BBE581C2347253C69B80F6C8115_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:784>
-		int32_t L_0 = __this->___resetVersion;
-		__this->___resetVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:785>
-		int32_t L_1 = __this->___layoutVersion;
-		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:786>
-		int32_t L_2 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_2, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:787>
-		MotionStorage_3_ReleaseUpdateBuffers_m68F817434AA1D5C162DF3761A89C731F56476EF6(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:788>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_3 = __this->___sparseSetCore;
-		NullCheck(L_3);
-		SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline(L_3, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:789>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_4 = __this->___sparseIndexLookup;
-		Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B L_5;
-		L_5 = MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_inline(L_4, MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_RuntimeMethod_var);
-		V_0 = L_5;
-		Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_inline((&V_0), Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:790>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_6 = __this->___coreArray;
-		Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 L_7;
-		L_7 = MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_inline(L_6, MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		V_1 = L_7;
-		Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_inline((&V_1), Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:791>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_8 = __this->___valuesArray;
-		Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 L_9;
-		L_9 = MemoryExtensions_AsSpan_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mE49951F848A3FF97D178F1478DFD0E076AAF25C3_inline(L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
-		V_2 = L_9;
-		Span_1_Clear_m1141F760D3A80FD05CF080952B7077974A68BFDF_inline((&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 77));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:792>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_10 = __this->___optionsArray;
-		Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 L_11;
-		L_11 = MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_inline(L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
-		V_3 = L_11;
-		Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_inline((&V_3), il2cpp_rgctx_method(method->klass->rgctx_data, 79));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:793>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_12 = __this->___bindingArray;
-		Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 L_13;
-		L_13 = MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_inline(L_12, MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_RuntimeMethod_var);
-		V_4 = L_13;
-		Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_inline((&V_4), Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:794>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_14 = __this->___callbackArray;
-		Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 L_15;
-		L_15 = MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_inline(L_14, MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_RuntimeMethod_var);
-		V_5 = L_15;
-		Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_inline((&V_5), Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:795>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___dispatchFlagsArray;
-		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_17;
-		L_17 = MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline(L_16, MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		V_6 = L_17;
-		Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_inline((&V_6), Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:796>
-		__this->___tail = 0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:797>
-		__this->___customEaseCount = 0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:798>
-		bool L_18;
-		L_18 = MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
-		if (!L_18)
-		{
-			goto IL_00e9;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:798>
-		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* L_19 = (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*)(&__this->___allocator);
-		RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* L_20;
-		L_20 = AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73(L_19, AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		RewindableAllocator_Rewind_m8EB623F05C707C3AF52FF082A7C095FE3A1CE595(L_20, NULL);
-	}
-
-IL_00e9:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:799>
-		return;
-	}
-}
-// Method Definition Index: 67810
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_gshared (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:804>
-		int32_t L_0 = ___0_denseIndex;
-		if ((((int32_t)L_0) < ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_denseIndex;
-		int32_t L_2 = __this->___tail;
-		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67811
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:810>
-		int32_t L_0 = ___0_version;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_2 = ___1_handle;
-		int32_t L_3 = L_2.___Version;
-		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67812
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_m6931F72CE1FF8019C2FBD8FED90119CA6562936F_gshared (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DoubleMotionAdapter_t26AD1BF4730C3908B41614B68C3B38E0B310FB5D_0_0_0_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_0_0_0_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	int32_t G_B3_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:60>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:61>
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(InitializedTypeInfo(method->klass)->rgctx_data, 81)) };
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
-		Type_t* L_1;
-		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_2 = { reinterpret_cast<intptr_t> (FloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_0_0_0_var) };
-		Type_t* L_3;
-		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
-		bool L_4;
-		L_4 = Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC(L_1, L_3, NULL);
-		if (L_4)
-		{
-			goto IL_0036;
-		}
-	}
-	{
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_5 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(InitializedTypeInfo(method->klass)->rgctx_data, 81)) };
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
-		Type_t* L_6;
-		L_6 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_5, NULL);
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_7 = { reinterpret_cast<intptr_t> (DoubleMotionAdapter_t26AD1BF4730C3908B41614B68C3B38E0B310FB5D_0_0_0_var) };
-		Type_t* L_8;
-		L_8 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_7, NULL);
-		bool L_9;
-		L_9 = Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC(L_6, L_8, NULL);
-		G_B3_0 = ((int32_t)(L_9));
-		goto IL_0037;
-	}
-
-IL_0036:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_0037:
-	{
-		((MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 43)))->___CanSkipEvaluationDuringSequenceDelay = (bool)G_B3_0;
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m159622E58C6E58795C1B7F8EEEDC2CE445D31A06_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11546,7 +8007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m159622E58C6E5
 		return L_0;
 	}
 }
-// Method Definition Index: 67757
+// Method Definition Index: 67691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m0C8EA76A871D834259FC6B3B40E10B0737D9C1D1_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11555,7 +8016,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m0C8EA76A87
 		return L_0;
 	}
 }
-// Method Definition Index: 67758
+// Method Definition Index: 67692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m4C4909FFCF910CDBA7EE6856C9154E799290EE19_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11564,7 +8025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m4C490
 		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11573,7 +8034,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mA
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -11583,7 +8044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5
 		return;
 	}
 }
-// Method Definition Index: 67761
+// Method Definition Index: 67695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_m31CC5922BEA11CFFF1FB161D3B557A5518A5EDB4_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11592,7 +8053,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F77
 		return L_0;
 	}
 }
-// Method Definition Index: 67762
+// Method Definition Index: 67696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* MotionStorage_3_get_ValuesArray_m219B275A976A022F8934F13B8B3B1E9B581528B9_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11601,7 +8062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C7
 		return L_0;
 	}
 }
-// Method Definition Index: 67763
+// Method Definition Index: 67697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* MotionStorage_3_get_OptionsArray_m9E793CE0A5B3B58A41D2C86714028E1FFD615340_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11610,7 +8071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C479
 		return L_0;
 	}
 }
-// Method Definition Index: 67764
+// Method Definition Index: 67698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m76468A411D2D6961119CD0B2BBA3B9BFDD76D115_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11619,7 +8080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A0
 		return L_0;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 67699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_m7B2B452DD0566694E337A80CD23DA4F677961C9D_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11628,7 +8089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_0;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 67700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mD88ED1ECE42D02FD7B3840B6FB6133583C7BB749_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11637,7 +8098,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67767
+// Method Definition Index: 67701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_m57FB40CB40C7634FEB229CBFFFEE11D738AE5FC9_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11647,7 +8108,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion
 		return;
 	}
 }
-// Method Definition Index: 67768
+// Method Definition Index: 67702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m0080AF0DEA7B56306B2AC8C857F3B15282CC4E5E_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11708,7 +8169,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m0080AF0DEA7B56306
 		return;
 	}
 }
-// Method Definition Index: 67769
+// Method Definition Index: 67703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m949F84E9C5186C621CED1D83A026B6DC522D9FBF_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11748,7 +8209,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 67770
+// Method Definition Index: 67704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5 MotionStorage_3_GetUpdateOutput_mB09885C46971C1B223A9939EF8A52E7C9233DE25_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -11803,7 +8264,7 @@ IL_0037:
 		return L_12;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 67705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_mEF387D71A857123977845D260786F24FA899D553_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11852,7 +8313,7 @@ IL_0036:
 		return L_7;
 	}
 }
-// Method Definition Index: 67772
+// Method Definition Index: 67706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m5CBB4A660551FB28F47AECAE365D8A00E736AC48_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11907,7 +8368,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 67707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_mAD874F7A9AF7AA1D510546023691E365BCBE5613_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11924,7 +8385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773
 		return L_1;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 67708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MotionStorage_3_GetValuesSpan_mEE4FEE9D13EAE8F120FBD415E421DDC0F5E6A586_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11935,7 +8396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t5716413F398C3D475B4A5E5F31D2703FE311D
 		return L_1;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 67709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MotionStorage_3_GetOptionsSpan_m6B4E3BCAB27C775A2F14647827580C58F3093B76_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -11946,7 +8407,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB
 		return L_1;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 67710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_m5433E5FD24DFED25C8ACBDED1053096FF9282601_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11963,7 +8424,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39
 		return L_1;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 67711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_m8BBBB4B330375D2BAC569F3272373B82992824EE_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -11975,7 +8436,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1
 		return L_2;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 67712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_mD49B09F34F4E22AB6B0F025FC11EDAB074778BEB_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -11986,7 +8447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67779
+// Method Definition Index: 67713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_mBC0DA3B6C08CA11744117E59DF55E6F309D20A88_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -11998,7 +8459,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_mBC0DA
 		return;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3B28BCDE023F6DE09F4859E1298097E204EDBF6F_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -12023,7 +8484,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 67715
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m2C6C187159D65AAE89364A31E54FED78E1F9C19D_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12080,7 +8541,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowSto
 		return;
 	}
 }
-// Method Definition Index: 67782
+// Method Definition Index: 67716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_mF08A905BA4DE3C115C625F451F13443EB59570AB_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -12120,7 +8581,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m168EDB8C36038A0DDEA34FD68EAF52250BB21AFE_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 V_0;
@@ -12308,7 +8769,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m6C2D2F215923251DAE50BEEB647151CD775700EA_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -12339,7 +8800,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_11;
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m3E19AA55B1B61198BAAFC7CD75A725B32FA73C85_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, double* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -12446,7 +8907,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67786
+// Method Definition Index: 67720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mD30703B46E9A3DDB2991CC60A2E2899938C127B8_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
@@ -12818,7 +9279,7 @@ IL_027b:
 		return L_95;
 	}
 }
-// Method Definition Index: 67787
+// Method Definition Index: 67721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mA789FCA2DEE4BBA40F93A84EAEC080718C5B1EE0_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method) 
 {
 	double V_0 = 0.0;
@@ -12850,7 +9311,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mA789FCA
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_mE72298D5E1B60BA443B5CB15413612F8A55B9CB2_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -12894,7 +9355,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_10;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m77C4859AB2911C87F7FEDA3642C13F2E6C1D324E_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_denseIndex, double* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -13134,7 +9595,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67790
+// Method Definition Index: 67724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_m5C4C99EB114809394415B4597DADC46571A02EB3_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13259,7 +9720,7 @@ IL_009a:
 		return;
 	}
 }
-// Method Definition Index: 67791
+// Method Definition Index: 67725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_m871CB28A44BE2320A433E1A9EBF21E832CED8CC5_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -13312,7 +9773,7 @@ IL_0032:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 67726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m3B15C68D904BAAF2C87FF362FCBCE1178416DAF7_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -13419,7 +9880,7 @@ IL_006e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67793
+// Method Definition Index: 67727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_mFE31B24D72D5608EE2E9B1B68EBE8F5B8FBFD45E_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -13508,7 +9969,7 @@ IL_0060:
 		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67794
+// Method Definition Index: 67728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m33B6E14B386CBFB3B95F78A006BCF659B24F0DE6_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -13520,7 +9981,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m33B6E14B386CB
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67795
+// Method Definition Index: 67729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_mB73E01C035BC2B3F267D2C8B455AF1701CA5A75D_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -13576,7 +10037,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 67796
+// Method Definition Index: 67730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mB40F818BFFFEEE0B2D4D91492C48DD268847A315_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -13715,7 +10176,7 @@ IL_0073:
 		return 0;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 67731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_mD418E257FEE04FA9E0C77F3F9AFC57F434166B85_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -13727,7 +10188,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_mD418E257FEE
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67798
+// Method Definition Index: 67732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_m41C8D25DD327A5A2452F1E478C00850557D16D0B_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -13795,7 +10256,7 @@ IL_0034:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
 	}
 }
-// Method Definition Index: 67799
+// Method Definition Index: 67733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_mEF15A3C90E6A335F24B3276E7B50F2DDC6F3D509_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -14246,7 +10707,7 @@ IL_01da:
 		return 0;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 67734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_mB0ABA27C94C6208FEA5A3715D952DE18B34AFF53_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -14313,7 +10774,7 @@ IL_0040:
 		return L_15;
 	}
 }
-// Method Definition Index: 67801
+// Method Definition Index: 67735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mA3D0C237131DF20E17020BA9B691BA6CA40BDFBD_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15019,7 +11480,7 @@ IL_02e1:
 		return;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double MotionStorage_3_Evaluate_mD044EF92F993B24EA20FBCC98E3731423D8CCFD2_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* V_0 = NULL;
@@ -15054,7 +11515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double MotionStorage_3_Evaluate_mD044EF92F993
 		return L_11;
 	}
 }
-// Method Definition Index: 67803
+// Method Definition Index: 67737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_m71E24BDAFF65BBAD53F5425F3B0B333F37B20E67_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15193,7 +11654,7 @@ IL_0087:
 		return;
 	}
 }
-// Method Definition Index: 67804
+// Method Definition Index: 67738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_m1F2607C537940CEBB0965DA2135DDE9C94768892_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -15212,7 +11673,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDD
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67805
+// Method Definition Index: 67739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_m5A4727CDEA8C2D72881BDA61B985F35297B90249_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -15231,7 +11692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67806
+// Method Definition Index: 67740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_mFECE4B90D3B017165EC56323C5BAC1E641F75F3A_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -15250,7 +11711,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67807
+// Method Definition Index: 67741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_m6A39CD66CACAD183AF72E00A32DD84105BFE5CC9_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15310,7 +11771,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B69738
 		return L_16;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_mF566652521F81A4181A2BF7D38EC67885894ECA9_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -15405,7 +11866,7 @@ IL_006c:
 		return L_21;
 	}
 }
-// Method Definition Index: 67809
+// Method Definition Index: 67743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_mE54E72476160DF9920F3BE9122BCC56E59068304_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15522,7 +11983,7 @@ IL_00e9:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m31DED43A4DCBD7A2D672E9BFC8D8D5DF5DD580D1_gshared (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -15544,7 +12005,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mB3FE26BA1D1E211069E4E4BB6A6C4CC8831101CB_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -15567,7 +12028,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67812
+// Method Definition Index: 67746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_mF06BAF77A168E9D71B3357D762CFE115C4A7F07E_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15628,7 +12089,7 @@ IL_0037:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m16CD0037C594BF3938AFC937CE9EBAA6E2F8DCBD_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15637,7 +12098,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m16CD0037C594B
 		return L_0;
 	}
 }
-// Method Definition Index: 67757
+// Method Definition Index: 67691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_mF4A7E2E66587FACE831B650274D84F8BE9E1EF05_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15646,7 +12107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_mF4A7E2E665
 		return L_0;
 	}
 }
-// Method Definition Index: 67758
+// Method Definition Index: 67692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m413F7E82ACF8AA0619060DF18928C097E82AFF70_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15655,7 +12116,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m413F7
 		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m5244E817526A9D7B588DEC797DE43748CC2191F9_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15664,7 +12125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m5
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_mE033CC5CB079C53A2C190627DF24D104A107D5AF_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -15674,7 +12135,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_mE
 		return;
 	}
 }
-// Method Definition Index: 67761
+// Method Definition Index: 67695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_m9B7F156B0842DFB20457E5C9E025B4314F3B02A4_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15683,7 +12144,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F77
 		return L_0;
 	}
 }
-// Method Definition Index: 67762
+// Method Definition Index: 67696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643* MotionStorage_3_get_ValuesArray_m5015A44C52C0F947A56A9E17888DD3B7AF53F658_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15692,7 +12153,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A88
 		return L_0;
 	}
 }
-// Method Definition Index: 67763
+// Method Definition Index: 67697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* MotionStorage_3_get_OptionsArray_m73208DC007E9F51F912007F3824069E665438147_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15701,7 +12162,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE988416
 		return L_0;
 	}
 }
-// Method Definition Index: 67764
+// Method Definition Index: 67698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m340F8DAC0703287C0D89B772BCC519F604B645F8_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15710,7 +12171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A0
 		return L_0;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 67699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_mB52B9B6E42F00587D278FE7AEED6CA648BF5C07D_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15719,7 +12180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_0;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 67700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mEC9610C6E8470E246AF2DFBF7FDD7C2052305458_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15728,7 +12189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67767
+// Method Definition Index: 67701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_mEDE8C535B4E17FF03686881DB776501C7D707C93_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -15738,7 +12199,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion
 		return;
 	}
 }
-// Method Definition Index: 67768
+// Method Definition Index: 67702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m1282E05D975E1378FFF8544FF4452163ECCD7F1A_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15799,7 +12260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m1282E05D975E1378F
 		return;
 	}
 }
-// Method Definition Index: 67769
+// Method Definition Index: 67703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_mC0F8D4798171423D713F2D0E75D701F58EAD02F0_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15839,7 +12300,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 67770
+// Method Definition Index: 67704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t0215017C25A7FD4BE98E0A8000F004E7D119560D MotionStorage_3_GetUpdateOutput_mBC1ABC4161DA665F3FFBCBED680213803311A3E2_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -15894,7 +12355,7 @@ IL_0037:
 		return L_12;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 67705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_m358F3CF3763C539BE2E76D33ACA32B52B87CADED_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15943,7 +12404,7 @@ IL_0036:
 		return L_7;
 	}
 }
-// Method Definition Index: 67772
+// Method Definition Index: 67706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m8BB5CC5B8078266D0B01302AC6C2354EF531E08F_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15998,7 +12459,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 67707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_mDCDB90598533D0EDE9CD2A3B6D87A6859718E732_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16015,7 +12476,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773
 		return L_1;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 67708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t1BAA44B4FD341D311EE6A9BADCA618068E4238A9 MotionStorage_3_GetValuesSpan_mCDD262AD61D46FD49558BE9FF69F0A0DD7F82905_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16026,7 +12487,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t1BAA44B4FD341D311EE6A9BADCA618068E423
 		return L_1;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 67709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 MotionStorage_3_GetOptionsSpan_mF68AF3034C410D8DF900D8DA7A8A3F2EB9DA577F_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -16037,7 +12498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA
 		return L_1;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 67710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_m578C61D5EC0CF54C65BEDF2E64B4A2B6ADDF04E9_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16054,7 +12515,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39
 		return L_1;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 67711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_mB26119E687A537BA6477E160D842E7131E33294D_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -16066,7 +12527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1
 		return L_2;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 67712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_m582AFD539D737C84C45088A0E96E4DFD6DAAB7B8_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -16077,7 +12538,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67779
+// Method Definition Index: 67713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m293AE08CB22E5352ED27C059F7F7E2D71848ADA7_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -16089,7 +12550,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m293AE
 		return;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3AD699F0D3BA2B7CA40181790764CF8A64E50DAC_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -16114,7 +12575,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 67715
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_mF8CE26D609382F11DA57E6194DD7FD69F7480A07_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16171,7 +12632,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowSto
 		return;
 	}
 }
-// Method Definition Index: 67782
+// Method Definition Index: 67716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_mE6A0FCCCC72F2272069DECFBB811EB22E61EA607_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -16211,7 +12672,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mDF18BEC0FACC030999BE0B58D7B980ED12D1ACF1_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB V_0;
@@ -16400,7 +12861,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m4977F8FF3638F4BABA5A4A5466A03E2EDD36B4C7_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -16431,7 +12892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_11;
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m9919B0E4DF096573BA71707420C4C94FD3B10766_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -16538,7 +12999,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67786
+// Method Definition Index: 67720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mAA61A98634A19E5FE4CB8E46E50367EDED89ECAF_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
@@ -16910,7 +13371,7 @@ IL_027b:
 		return L_95;
 	}
 }
-// Method Definition Index: 67787
+// Method Definition Index: 67721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mF0A0C1FD877B60C449CCF718ABBD3D3B3638DA09_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB* ___1_values, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, float ___3_progress, const RuntimeMethod* method) 
 {
 	FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 V_0;
@@ -16943,7 +13404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mF0A0C1F
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m8C5462E1787AB11F3DE633489D4F96BD95C005B7_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -16987,7 +13448,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_10;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m2179FA2C21B524CD5EEBAAABD73FB6F24D032C97_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_denseIndex, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -17227,7 +13688,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67790
+// Method Definition Index: 67724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_mE5BD7D8B04C4FF9B3BB0C42F1310B80725B263F9_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17352,7 +13813,7 @@ IL_009a:
 		return;
 	}
 }
-// Method Definition Index: 67791
+// Method Definition Index: 67725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_m67365FE3B0CCD52CAC716CEB3BC8767A346D3F0D_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -17405,7 +13866,7 @@ IL_0032:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 67726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m1800C2167089AC3E31DA8D3299F027FAC0E5D31C_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -17512,7 +13973,7 @@ IL_006e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67793
+// Method Definition Index: 67727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_m81E3034FAB596B46924D4D52387D77E93BDBD7F0_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -17601,7 +14062,7 @@ IL_0060:
 		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67794
+// Method Definition Index: 67728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_mDCCA63A78864BC04BEF09AB374FB48EAA73CF415_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -17613,7 +14074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_mDCCA63A78864B
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67795
+// Method Definition Index: 67729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_mC99DDEB4436F3262E38067050CBA66A3F7728B6E_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17669,7 +14130,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 67796
+// Method Definition Index: 67730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_m5655424EC6F1176660F5BE99938334AF302667A0_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -17808,7 +14269,7 @@ IL_0073:
 		return 0;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 67731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m75DEDE9E480AE5C0D5CC453633B68D256F050B91_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -17820,7 +14281,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m75DEDE9E480
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67798
+// Method Definition Index: 67732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_mD92FEE7C76BDB7D4A76A0FB01F2D7FAD01FC2B20_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -17888,7 +14349,7 @@ IL_0034:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
 	}
 }
-// Method Definition Index: 67799
+// Method Definition Index: 67733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_mBD218BF0D1050111C54F87633F47806F5E159A61_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -18340,7 +14801,7 @@ IL_01da:
 		return 0;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 67734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_mAD8D12282EE23C1D1CDEFAEA4C0661C7B8B03BA5_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -18407,7 +14868,7 @@ IL_0040:
 		return L_15;
 	}
 }
-// Method Definition Index: 67801
+// Method Definition Index: 67735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mA3F4D708D21AC44725DFA04C4BD7115E72C83DF9_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19116,7 +15577,7 @@ IL_02e1:
 		return;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 MotionStorage_3_Evaluate_mCC769F66B37F665AB96365CC3C18F89BD9B1BD61_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB* V_0 = NULL;
@@ -19151,7 +15612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString128Bytes_tEBC488E0CC30C6D842951A4E
 		return L_11;
 	}
 }
-// Method Definition Index: 67803
+// Method Definition Index: 67737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_mB5ED53ECA689F16B8EEDB8A38B856516D4B6EF2E_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19290,7 +15751,7 @@ IL_0087:
 		return;
 	}
 }
-// Method Definition Index: 67804
+// Method Definition Index: 67738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_m44E76314701ED8805AC27BE55BCB0F1D5BFF90D6_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -19309,7 +15770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDD
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67805
+// Method Definition Index: 67739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_mE592657C4D808C512600B2A9E4FB6D5C40F52949_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -19328,7 +15789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67806
+// Method Definition Index: 67740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_m18B11F091F23129826BDC7C8DC9DC7BEB10EE431_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -19347,7 +15808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67807
+// Method Definition Index: 67741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_m6FE48AC360B9FF9C3590C0A4BB968FFD52F9F3BA_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19407,7 +15868,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B69738
 		return L_16;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m57ADB672A86C21323A74A8CB6845982751E51FDF_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -19502,7 +15963,7 @@ IL_006c:
 		return L_21;
 	}
 }
-// Method Definition Index: 67809
+// Method Definition Index: 67743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_mD56FC5BDA6A16D2B7F54562142B747BD432EBE7C_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19619,7 +16080,7 @@ IL_00e9:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m7ADC0AF576FB7CB92F4C5D771E400725652F6DE7_gshared (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -19641,7 +16102,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m9229011691189F1E97D341DAA8476F6BC4C6A442_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -19664,7 +16125,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67812
+// Method Definition Index: 67746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_m9E78992C0A8FDDA182516949C09C8F4798307004_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19725,7 +16186,7 @@ IL_0037:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m61120DD8B511BDAC7573082EBAE99090805CAD63_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19734,7 +16195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m61120DD8B511B
 		return L_0;
 	}
 }
-// Method Definition Index: 67757
+// Method Definition Index: 67691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_mD2B4E81C6ED8F3F95A892ED660E773CA8CFDF957_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19743,7 +16204,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_mD2B4E81C6E
 		return L_0;
 	}
 }
-// Method Definition Index: 67758
+// Method Definition Index: 67692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m22B6AEEFF3C9644AECC043FEF869D61A5F6A97C6_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19752,7 +16213,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m22B6A
 		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mF912F10FD30B9418A236F333CE125E0303FD1838_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19761,7 +16222,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mF
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m3EFA7F05527492BCD279B53417DAA7FCF2FA7A8B_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -19771,7 +16232,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m3
 		return;
 	}
 }
-// Method Definition Index: 67761
+// Method Definition Index: 67695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_mD080ABF95388176399B9065DF3A8DBCC2274466D_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19780,7 +16241,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F77
 		return L_0;
 	}
 }
-// Method Definition Index: 67762
+// Method Definition Index: 67696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tFF6967FFF4C4923A49A7C02A48BC1D819574DCB1* MotionStorage_3_get_ValuesArray_m4ECAF8D09DEDE99D277AC7594AA7A848B66161DD_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19789,7 +16250,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tFF6967FFF4C4923A49A7C02
 		return L_0;
 	}
 }
-// Method Definition Index: 67763
+// Method Definition Index: 67697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* MotionStorage_3_get_OptionsArray_m71ED33D7B3884EDFB39BC40030A3B41EE77AF35E_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19798,7 +16259,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE988416
 		return L_0;
 	}
 }
-// Method Definition Index: 67764
+// Method Definition Index: 67698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m0887B5FC303439B939EDD934D99E9D957A83F5D7_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19807,7 +16268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A0
 		return L_0;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 67699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_m4FB321CAFC4378472E39522330A94F0586791952_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19816,7 +16277,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_0;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 67700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mEAFF577EAC7EF5EEF98E1A891A85CEDBF07E5CAF_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19825,7 +16286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67767
+// Method Definition Index: 67701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_m461E18F8545BE6D29D8585751309741942CD2695_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -19835,7 +16296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion
 		return;
 	}
 }
-// Method Definition Index: 67768
+// Method Definition Index: 67702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m8A4A3C81A2918366F98EE2E591C820C5E07B3087_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19896,7 +16357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m8A4A3C81A2918366F
 		return;
 	}
 }
-// Method Definition Index: 67769
+// Method Definition Index: 67703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m83C70F2C21C291BE54038E8AC5DB0DC849E390BD_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19936,7 +16397,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 67770
+// Method Definition Index: 67704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tD2AC540FCA903EE47A5E7246742119B42615F931 MotionStorage_3_GetUpdateOutput_m9DDE32C58B2F763419BF084E9880AB17AB2EA26D_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -19991,7 +16452,7 @@ IL_0037:
 		return L_12;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 67705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_mA62446E8DB5D42F441CA526A16290594DF0AB499_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20040,7 +16501,7 @@ IL_0036:
 		return L_7;
 	}
 }
-// Method Definition Index: 67772
+// Method Definition Index: 67706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m4832CE85200B12C81CEDEC8A88A2C85BF4626CC0_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20095,7 +16556,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 67707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_mCCEDC956C4CEC003CBD357905B6DAB92F5B82288_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20112,7 +16573,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773
 		return L_1;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 67708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t02EB56AB6F390FF5F88AABEEF09FFF138832309E MotionStorage_3_GetValuesSpan_m008C1C22050CE4143F9D2C6077AB69798894022F_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20123,7 +16584,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t02EB56AB6F390FF5F88AABEEF09FFF1388323
 		return L_1;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 67709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 MotionStorage_3_GetOptionsSpan_mCE1832C2D77444BD928F34E188AB942DE3204B21_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -20134,7 +16595,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA
 		return L_1;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 67710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_mB53051540DB73A893F2A55AF1AB488D63A03FFBB_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20151,7 +16612,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39
 		return L_1;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 67711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_m037F6FAA496AFF172F1D41212398A7B18F2D59AD_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -20163,7 +16624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1
 		return L_2;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 67712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_mC9A75D65B2FC9D2A3B185C8AA95733D68F5E951B_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -20174,7 +16635,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67779
+// Method Definition Index: 67713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m165D14C42FD2F57879431D8AFEA06B91827D2A6C_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -20186,7 +16647,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m165D1
 		return;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m65CB25A884730E181D265808F9AC031AD4FA9533_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -20211,7 +16672,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 67715
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m536424D8AD56AEEDACB9AE228977038D3D677879_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20268,7 +16729,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowSto
 		return;
 	}
 }
-// Method Definition Index: 67782
+// Method Definition Index: 67716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_mB830153FA661B759E0EA5A93590B126EC0D217E6_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -20308,7 +16769,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m95B68AE86C324DDCF32BD57C87D115C4A593B140_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18 V_0;
@@ -20497,7 +16958,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mE838A66DDF214C2840EB82C7E34A9B587640015E_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -20528,7 +16989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_11;
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m4E4D737F4C36D42274978137D8484CA081BA3E9E_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -20635,7 +17096,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67786
+// Method Definition Index: 67720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mD156DDA914A36A20B2A644F6DE39D0FAB1A06311_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
@@ -21007,7 +17468,7 @@ IL_027b:
 		return L_95;
 	}
 }
-// Method Definition Index: 67787
+// Method Definition Index: 67721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mF0557CD109995357C65A43EA631A9C70638A701C_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18* ___1_values, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, float ___3_progress, const RuntimeMethod* method) 
 {
 	FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824 V_0;
@@ -21040,7 +17501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mF0557CD
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0C361ABE17DF3B582A612FC9BD3B1395640C805F_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -21084,7 +17545,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_10;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m2D4E4A3532C9309EA6FE0F47E21BD602711520B5_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_denseIndex, FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -21324,7 +17785,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67790
+// Method Definition Index: 67724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_m0ACEA147AF000AD252F8360ED0FC2145DB0E9052_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21449,7 +17910,7 @@ IL_009a:
 		return;
 	}
 }
-// Method Definition Index: 67791
+// Method Definition Index: 67725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_mBC786B094F72751FB44ED4B6972B85E13FB16D2E_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -21502,7 +17963,7 @@ IL_0032:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 67726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m5A80E2CA6559D5F7FD8F8D740182AD1D4665E4BC_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -21609,7 +18070,7 @@ IL_006e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67793
+// Method Definition Index: 67727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_m6F01CAA5651CDBCC670DF967F64007439448A193_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -21698,7 +18159,7 @@ IL_0060:
 		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67794
+// Method Definition Index: 67728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m802C1AAFC7D6A535D340DE6B3ACB2F02C462FD57_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -21710,7 +18171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m802C1AAFC7D6A
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67795
+// Method Definition Index: 67729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_m400C17A42C4C4790E766D1B9DF44FF72699B40E9_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -21766,7 +18227,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 67796
+// Method Definition Index: 67730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mA56B44886F63C194AFD22AB4F5560856F2F2B1C4_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -21905,7 +18366,7 @@ IL_0073:
 		return 0;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 67731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m7090AF6FBFC9850FF282CC7A2AF2958BCE9C6593_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -21917,7 +18378,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m7090AF6FBFC
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67798
+// Method Definition Index: 67732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_m76EE3F6B4CFA47048462A7A1249607FDD7BB7A6D_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -21985,7 +18446,7 @@ IL_0034:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
 	}
 }
-// Method Definition Index: 67799
+// Method Definition Index: 67733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_m83F8BC72CF0F03890603D0E341B7DE636D7905D1_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -22437,7 +18898,7 @@ IL_01da:
 		return 0;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 67734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m95BB1DAF8F8AADB38DD6A5B4E655F18A7FAD4B59_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -22504,7 +18965,7 @@ IL_0040:
 		return L_15;
 	}
 }
-// Method Definition Index: 67801
+// Method Definition Index: 67735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mCB134EE1F8B2EA95F3FA0FE8DA2DD8C435618445_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23213,7 +19674,7 @@ IL_02e1:
 		return;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824 MotionStorage_3_Evaluate_mED22AF3E66D55E60BE1164B2700919EC1AAFCE94_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18* V_0 = NULL;
@@ -23248,7 +19709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString32Bytes_t0FB200DC482825CC1EF24B464
 		return L_11;
 	}
 }
-// Method Definition Index: 67803
+// Method Definition Index: 67737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_mE6F43EBC612E802956ED63E8C5100774F43396D1_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23387,7 +19848,7 @@ IL_0087:
 		return;
 	}
 }
-// Method Definition Index: 67804
+// Method Definition Index: 67738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_m086E62354E0E171623CD2B49449CACCA63E6DB11_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -23406,7 +19867,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDD
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67805
+// Method Definition Index: 67739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_mA9049577DB4BB78DF353D74457D1057BD6A19CA8_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -23425,7 +19886,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67806
+// Method Definition Index: 67740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_m5CD19EFC8AF0D7FD5F3AB9C28FBEEAFD0AE5E901_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -23444,7 +19905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67807
+// Method Definition Index: 67741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_mC5373A6C4B94FD9BDE1222A7FA5C83F35D6A19CA_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23504,7 +19965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B69738
 		return L_16;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_mC69C1FB2206F3A89F37B92453BF3DD2F66E2F537_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -23599,7 +20060,7 @@ IL_006c:
 		return L_21;
 	}
 }
-// Method Definition Index: 67809
+// Method Definition Index: 67743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_m5C7F1502CAFBCF24B2F36D740A85DCCB20928AB2_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23716,7 +20177,7 @@ IL_00e9:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_mCAEAE2E94CD20158635A90FA6694FECD000BA312_gshared (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -23738,7 +20199,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mC225EB5FC7F50D663C392579B4EEE29FEF6B1282_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -23761,7 +20222,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67812
+// Method Definition Index: 67746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_mE5B62E4C870DC19849E6BF37A4753E800E24A480_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23822,7 +20283,7 @@ IL_0037:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mD714F003C52B3D02A59486C5C0AD6EF98F3BCF3E_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23831,7 +20292,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mD714F003C52B3
 		return L_0;
 	}
 }
-// Method Definition Index: 67757
+// Method Definition Index: 67691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m42AEF94A0BD7BB77354EE732BFF8A986F1E4E75B_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23840,7 +20301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m42AEF94A0B
 		return L_0;
 	}
 }
-// Method Definition Index: 67758
+// Method Definition Index: 67692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m818888302C086C829366A060BF64076733E76253_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23849,7 +20310,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m81888
 		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m39FA5777F053965E543B30DA69FACEE13CD9E512_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23858,7 +20319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m3
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m788929A70247171DE40F51EC95FB91D1A6710AFA_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -23868,7 +20329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m7
 		return;
 	}
 }
-// Method Definition Index: 67761
+// Method Definition Index: 67695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_mA86D39A553D6BFB3EE8818CE882E88B2A31B4E15_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23877,7 +20338,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F77
 		return L_0;
 	}
 }
-// Method Definition Index: 67762
+// Method Definition Index: 67696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA11EEEC28C3431085F* MotionStorage_3_get_ValuesArray_mA6EBCDD9FAB6A8797C324824E227CBC4CA38A9F3_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23886,7 +20347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA
 		return L_0;
 	}
 }
-// Method Definition Index: 67763
+// Method Definition Index: 67697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* MotionStorage_3_get_OptionsArray_m31F0EA8CEB49C5D5628B9043373FAEE6F30BE620_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23895,7 +20356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE988416
 		return L_0;
 	}
 }
-// Method Definition Index: 67764
+// Method Definition Index: 67698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_mB2AFAD7AF101CC666C97DB8AAFD81FC0F4FBF2F7_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23904,7 +20365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A0
 		return L_0;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 67699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_mC0EF4DD90FB040FBBC486845D5210E34622E37EB_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23913,7 +20374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_0;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 67700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_m3AD4DF36598F216C3E02F3F71BB3ACB1E94D12CE_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23922,7 +20383,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67767
+// Method Definition Index: 67701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_mE577D22AD4350039570C14AC993C52C4EEA25A36_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -23932,7 +20393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion
 		return;
 	}
 }
-// Method Definition Index: 67768
+// Method Definition Index: 67702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_mF6B45ABB4D1DEE0AEBBD13AC552D86E8602CFF13_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23993,7 +20454,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_mF6B45ABB4D1DEE0AE
 		return;
 	}
 }
-// Method Definition Index: 67769
+// Method Definition Index: 67703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m19F2A6A8519BC7A94C556E8FFF03846EC39358A1_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24033,7 +20494,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 67770
+// Method Definition Index: 67704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tDE29B0ED23AFA32C7BE9737F86F3FD7F71482AD4 MotionStorage_3_GetUpdateOutput_mD15E1D82EB683F5AE6547CA5ABC244C81C7CD831_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -24088,7 +20549,7 @@ IL_0037:
 		return L_12;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 67705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_m0ABE23D9D1A0DBCE8DF96191B7B60F2B8E42EC48_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24137,7 +20598,7 @@ IL_0036:
 		return L_7;
 	}
 }
-// Method Definition Index: 67772
+// Method Definition Index: 67706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m59462FE01202D57594EA9F1F8C658BE75040022C_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24192,7 +20653,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 67707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_m23A28803CFE4C97C48577856E42625FC547185D3_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24209,7 +20670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773
 		return L_1;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 67708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t9441258996DBEDBCCE7037315A81C0A54E6C72BC MotionStorage_3_GetValuesSpan_m7C0E32373294E62BC3BFA12095BD205F61B6296A_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24220,7 +20681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t9441258996DBEDBCCE7037315A81C0A54E6C7
 		return L_1;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 67709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 MotionStorage_3_GetOptionsSpan_mBD4F9917F71EDE29E56EFCBB900D543BD9BE26B2_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -24231,7 +20692,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA
 		return L_1;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 67710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_mE284F9AB16472DE56AA2C95C31CEDC929301E2AE_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24248,7 +20709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39
 		return L_1;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 67711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_m05080A9346BE41A320E88193C426E407E3984882_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -24260,7 +20721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1
 		return L_2;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 67712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_m851E9C580D6545A89FF91188F8AEFBDD40934B4F_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -24271,7 +20732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67779
+// Method Definition Index: 67713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_mD5B55588E3F118A589FB69BCAF05FEE9065C0868_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -24283,7 +20744,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_mD5B55
 		return;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m5213DEA0B592862B3103F7406E5D8639A82D4107_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -24308,7 +20769,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 67715
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m81491CAF6C1664D6CDA72E76B180080637108002_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24365,7 +20826,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowSto
 		return;
 	}
 }
-// Method Definition Index: 67782
+// Method Definition Index: 67716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_mEB471B3F944284E4F95DE5F30EF7D010134ACEF9_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -24405,7 +20866,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m5A7EDEFBC12B94CAA69C0A731325045236159FDB_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098 V_0;
@@ -24594,7 +21055,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m7D6576D0E805CB805227BF6B50320A1062292685_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -24625,7 +21086,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_11;
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mDCA8D4A2FCE08DAB0114AC21AA201D19926F7C53_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -24732,7 +21193,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67786
+// Method Definition Index: 67720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m29C9070567DE5C9453477AC0003376BCF7D2C61E_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
@@ -25104,7 +21565,7 @@ IL_027b:
 		return L_95;
 	}
 }
-// Method Definition Index: 67787
+// Method Definition Index: 67721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m3FA3422C8E9D5DFEE9A5CF19D144B36792603AF6_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098* ___1_values, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, float ___3_progress, const RuntimeMethod* method) 
 {
 	FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21 V_0;
@@ -25137,7 +21598,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m3FA3422
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0D02EE00355429C481DF7252ECF9F7284BEE3021_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -25181,7 +21642,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_10;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_mA39E9A40BED1E2F199E13CE79BAF3983759A7F6A_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_denseIndex, FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -25421,7 +21882,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67790
+// Method Definition Index: 67724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_m87F533337F23EF9B6C6EA330A7C9083F911389CB_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25546,7 +22007,7 @@ IL_009a:
 		return;
 	}
 }
-// Method Definition Index: 67791
+// Method Definition Index: 67725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_mBD898458BB9CF2E48F4E0587115E34250DD9DC62_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -25599,7 +22060,7 @@ IL_0032:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 67726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m20C8B39F6169911129C28F8337F11F05C5582ED7_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -25706,7 +22167,7 @@ IL_006e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67793
+// Method Definition Index: 67727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_mD73C8DDE6F05B8B1420877BD7E51CF0954462E7C_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -25795,7 +22256,7 @@ IL_0060:
 		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67794
+// Method Definition Index: 67728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m387CAA5AF082549B87A4EE51182718EDF05A62A6_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -25807,7 +22268,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m387CAA5AF0825
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67795
+// Method Definition Index: 67729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_m3BCF8AB0337808CFF1F26E8B8DA0B4A9B6A630A3_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -25863,7 +22324,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 67796
+// Method Definition Index: 67730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mEA9340A4847FE6F5AF6D4E40D5EB8DD2F8447B91_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -26002,7 +22463,7 @@ IL_0073:
 		return 0;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 67731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m2D107109822EAC011EF1DC979CF04E46AABE3D6B_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -26014,7 +22475,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m2D107109822
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67798
+// Method Definition Index: 67732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_mDCFF8F78660C28315C5BC7B64EB60A5060881C47_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -26082,7 +22543,7 @@ IL_0034:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
 	}
 }
-// Method Definition Index: 67799
+// Method Definition Index: 67733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_m9C23936F85840288BBECE5286C199B1BD2608FA4_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -26534,7 +22995,7 @@ IL_01da:
 		return 0;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 67734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_mCC0209C380C25C7FE52CCF605D413CB698966772_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -26601,7 +23062,7 @@ IL_0040:
 		return L_15;
 	}
 }
-// Method Definition Index: 67801
+// Method Definition Index: 67735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mFF1CA548F4C467049B983A7FA542F67952D8EFC9_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27310,7 +23771,7 @@ IL_02e1:
 		return;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21 MotionStorage_3_Evaluate_m0AE73AFE277189DDCB512B420514003863BF0934_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098* V_0 = NULL;
@@ -27345,7 +23806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString4096Bytes_t0F6BC703C749C343D1A18E0
 		return L_11;
 	}
 }
-// Method Definition Index: 67803
+// Method Definition Index: 67737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_m5D3B4A3053CCDE4010DF28FA6788362CA86BD21A_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27484,7 +23945,7 @@ IL_0087:
 		return;
 	}
 }
-// Method Definition Index: 67804
+// Method Definition Index: 67738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_mD934D17566D4C42AFCA7EB4F2C64B3B850B65015_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -27503,7 +23964,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDD
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67805
+// Method Definition Index: 67739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_mEA6E46CD7A94E87E634AF2B71C5967365744E851_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -27522,7 +23983,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67806
+// Method Definition Index: 67740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_m94D9F233175CE1D9FC49078CE6804BFAD2804767_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -27541,7 +24002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67807
+// Method Definition Index: 67741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_m41AA1477B4D298F2E3A5D6133702E86A1B71F807_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27601,7 +24062,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B69738
 		return L_16;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m82D257D8EE21AD3A6316180672C2FE63B5F0EC05_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -27696,7 +24157,7 @@ IL_006c:
 		return L_21;
 	}
 }
-// Method Definition Index: 67809
+// Method Definition Index: 67743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_m2381F389273AA03318FC1ACA501140509F110865_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27813,7 +24274,7 @@ IL_00e9:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m1CCAA0741383938E116BEC3271A0026BDEE710BC_gshared (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -27835,7 +24296,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m302A2AE68579D0467E68A50AF803E0715662C50E_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -27858,7 +24319,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67812
+// Method Definition Index: 67746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_mA61935B976D1CEB69DC2CB96FE67F8BB2E998096_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -27914,7 +24375,4104 @@ IL_0037:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 53535
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 67690
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:63>
+		int32_t L_0 = __this->___U3CIdU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 67691
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m85140F988F964FE10FCF63BC68F34EFCC5D39521_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:64>
+		int32_t L_0 = __this->___tail;
+		return L_0;
+	}
+}
+// Method Definition Index: 67692
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_m99317DF2C9725DF229F85D0885247F6E44FB8532_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:65>
+		int32_t L_0 = __this->___customEaseCount;
+		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 67693
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
+		bool L_0 = __this->___U3CHasCurveAllocatorU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 67694
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m4A2A5CF976CE2D8577F72EEF5C1BBDAB5099EABF_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
+		bool L_0 = ___0_value;
+		__this->___U3CHasCurveAllocatorU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 67695
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_m86402F9A2CBBE0D9E7AA392F0D77E546EBA6C449_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:68>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
+		return L_0;
+	}
+}
+// Method Definition Index: 67696
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* MotionStorage_3_get_ValuesArray_mA04344E72FB012827BD4206E1DD341A0C9CB673C_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:69>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_0 = __this->___valuesArray;
+		return L_0;
+	}
+}
+// Method Definition Index: 67697
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* MotionStorage_3_get_OptionsArray_m80CB606D257D602E06FDF01EFF465A27892E21CC_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:70>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_0 = __this->___optionsArray;
+		return L_0;
+	}
+}
+// Method Definition Index: 67698
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m89DF0F3F64E3930A8043BF37C3EAB4C354AB25D0_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:71>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
+		return L_0;
+	}
+}
+// Method Definition Index: 67699
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_mE7FA1035714B989D1B3D12F3D8EC3A20F6241055_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:72>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
+		return L_0;
+	}
+}
+// Method Definition Index: 67700
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mB729D6737665691D03DDC11F3C85A3D816ABC69F_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:73>
+		int32_t L_0 = __this->___dispatchVersion;
+		return L_0;
+	}
+}
+// Method Definition Index: 67701
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_mB06BFECD89C9C85181E44F61D62D54C1D17D35F1_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:94>
+		int32_t L_0 = __this->___dispatchVersion;
+		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		return;
+	}
+}
+// Method Definition Index: 67702
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m0F144A59D44FF46C48DC8621AC291D1F8AE363E9_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_id, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:75>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F*)il2cpp_codegen_object_new(SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F_il2cpp_TypeInfo_var);
+		SparseSetCore__ctor_mB5E552E9C3313F0B9E3665B22A58FD367F254AEF(L_0, ((int32_t)32), NULL);
+		__this->___sparseSetCore = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sparseSetCore), (void*)L_0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:76>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_1 = (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*)(SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*)SZArrayNew(SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___sparseIndexLookup = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sparseIndexLookup), (void*)L_1);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:78>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_2 = (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*)(MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*)SZArrayNew(MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___coreArray = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___coreArray), (void*)L_2);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:79>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_3 = (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A*)(MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 3), (uint32_t)((int32_t)32));
+		__this->___valuesArray = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___valuesArray), (void*)L_3);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:80>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_4 = (StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C*)(StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 4), (uint32_t)((int32_t)32));
+		__this->___optionsArray = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___optionsArray), (void*)L_4);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:81>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_5 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)SZArrayNew(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___bindingArray = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bindingArray), (void*)L_5);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:82>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_6 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)SZArrayNew(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___callbackArray = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___callbackArray), (void*)L_6);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:83>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
+		__this->___dispatchFlagsArray = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___dispatchFlagsArray), (void*)L_7);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:96>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:98>
+		int32_t L_8 = ___0_id;
+		__this->___U3CIdU3Ek__BackingField = L_8;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:99>
+		il2cpp_codegen_runtime_class_init_inline(RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
+		RewindableAllocatorFactory_Initialize_mD79E43076F88992056BE03CDE7AD3AB5C23E05AA(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:100>
+		return;
+	}
+}
+// Method Definition Index: 67703
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_mE6E67A5F29A5B403796921E5DEFD3CB24DBB1853_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:104>
+		bool L_0;
+		L_0 = MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		if (L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:106>
+		il2cpp_codegen_runtime_class_init_inline(RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
+		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 L_1;
+		L_1 = RewindableAllocatorFactory_CreateAllocator_mDC1E8527A976304B6E5E2DBA18C4DBB935650AC7(NULL);
+		__this->___allocator = L_1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:107>
+		MotionStorage_3_set_HasCurveAllocator_m4A2A5CF976CE2D8577F72EEF5C1BBDAB5099EABF_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
+	}
+
+IL_001a:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:110>
+		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* L_2 = (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*)(&__this->___allocator);
+		RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* L_3;
+		L_3 = AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73(L_2, AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
+		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_4;
+		L_4 = RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline(L_3, NULL);
+		return L_4;
+	}
+}
+// Method Definition Index: 67704
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 MotionStorage_3_GetUpdateOutput_m0D3AF2B09F382D96D5E7BD4A5DA5743F7E7C8D0D_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_count, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:115>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* L_0 = (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*)(&__this->___updateOutput);
+		int32_t L_1;
+		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
+		V_0 = L_1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:116>
+		int32_t L_2 = ___0_count;
+		int32_t L_3 = V_0;
+		if ((((int32_t)L_2) > ((int32_t)L_3)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		int32_t L_4 = ___0_count;
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_4) > ((int32_t)((int32_t)(L_5/4)))))
+		{
+			goto IL_0037;
+		}
+	}
+
+IL_0016:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:118>
+		MotionStorage_3_ReleaseUpdateBuffers_mC48AE6EA64B5922BA2C4B664B85BC705A5C4B335(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:120>
+		int32_t L_6 = ___0_count;
+		int32_t L_7 = ___0_count;
+		int32_t L_8;
+		L_8 = math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline(L_7, NULL);
+		int32_t L_9;
+		L_9 = math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline(L_6, L_8, NULL);
+		V_1 = L_9;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:121>
+		int32_t L_10 = V_1;
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		NativeArray_1__ctor_m56AF04C27C0726837EF83B371884D091929C7B38((&L_11), L_10, (int32_t)4, (int32_t)0, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
+		__this->___updateOutput = L_11;
+	}
+
+IL_0037:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:124>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 L_12 = __this->___updateOutput;
+		return L_12;
+	}
+}
+// Method Definition Index: 67705
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_m6C7E329021B62A895A872246F8F102AE2DD15AB1_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:129>
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_0 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
+		bool L_1;
+		L_1 = NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline(L_0, NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
+		if (L_1)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:130>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* L_2 = (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*)(&__this->___updateOutput);
+		int32_t L_3;
+		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_2)->___m_Length);
+		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_4;
+		L_4 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D((int32_t)4, NULL);
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA((&L_5), L_3, L_4, NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_RuntimeMethod_var);
+		__this->___updateCompletedIndices = L_5;
+		goto IL_0036;
+	}
+
+IL_002b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:132>
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_6 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
+		NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D(L_6, NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_RuntimeMethod_var);
+	}
+
+IL_0036:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:134>
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 L_7 = __this->___updateCompletedIndices;
+		return L_7;
+	}
+}
+// Method Definition Index: 67706
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_mC48AE6EA64B5922BA2C4B664B85BC705A5C4B335_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:139>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* L_0 = (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*)(&__this->___updateOutput);
+		bool L_1;
+		L_1 = NativeArray_1_get_IsCreated_mD1FD81B92F92C8D521883438F8C9173AE07A248E_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:139>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* L_2 = (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*)(&__this->___updateOutput);
+		NativeArray_1_Dispose_m5CE2F5F7BB845FF867F7466CCAC74D212443E91E(L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
+	}
+
+IL_0018:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:140>
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_3 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
+		bool L_4;
+		L_4 = NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline(L_3, NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
+		if (!L_4)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:140>
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_5 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
+		NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E(L_5, NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_RuntimeMethod_var);
+	}
+
+IL_0030:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:141>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* L_6 = (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*)(&__this->___updateOutput);
+		il2cpp_codegen_initobj(L_6, sizeof(NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:142>
+		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_7 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
+		il2cpp_codegen_initobj(L_7, sizeof(NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:143>
+		return;
+	}
+}
+// Method Definition Index: 67707
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_m0541E2F6336EA5D9D2E21328678F2A337B2F13F8_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:146>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
+		Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 L_1;
+		L_1 = MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_inline(L_0, MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
+		return L_1;
+	}
+}
+// Method Definition Index: 67708
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D MotionStorage_3_GetValuesSpan_m8B5F62FB0F4F7D5A0C45692B7F239CFC44656EB2_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:147>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_0 = __this->___valuesArray;
+		Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D L_1;
+		L_1 = MemoryExtensions_AsSpan_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m4DB24EF13F815816599C7E01A747F008218876F1_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return L_1;
+	}
+}
+// Method Definition Index: 67709
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 MotionStorage_3_GetOptionsSpan_m7DC55CB73B54F9782CBC66EE70C88E3343025A06_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:148>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_0 = __this->___optionsArray;
+		Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 L_1;
+		L_1 = MemoryExtensions_AsSpan_TisStringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7_m268262AE462E6B309E4858F291ED3BE42B5F51A5_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
+		return L_1;
+	}
+}
+// Method Definition Index: 67710
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_m8D8E7F01DDE9932D81D71612E08AA14A2FE4AE60_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:149>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
+		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_1;
+		L_1 = MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline(L_0, MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
+		return L_1;
+	}
+}
+// Method Definition Index: 67711
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_m79EECB31E4AC02EDE7EF283E9B070FBE843D66E4_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:152>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_2 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)))->___State);
+		return L_2;
+	}
+}
+// Method Definition Index: 67712
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_m07B66BA24403CF31D90BDD839EE0BBB15EFC0413_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:155>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_0 = __this->___callbackArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+	}
+}
+// Method Definition Index: 67713
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_mD8EDF0E79ECAD038ECE3BC1D6892451E4C8BBDCC_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:158>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)0);
+		return;
+	}
+}
+// Method Definition Index: 67714
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:163>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
+		NullCheck(L_0);
+		int32_t L_1 = ___0_minimumCapacity;
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_0)->max_length))) >= ((int32_t)L_1)))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:164>
+		int32_t L_2 = ___0_minimumCapacity;
+		MotionStorage_3_GrowStorage_mFBDFA767E1C4E91562A15CECFFA163F6E5CF794A(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+	}
+
+IL_0012:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:165>
+		return;
+	}
+}
+// Method Definition Index: 67715
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_mFBDFA767E1C4E91562A15CECFFA163F6E5CF794A_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:170>
+		int32_t L_0 = __this->___layoutVersion;
+		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:171>
+		int32_t L_1 = __this->___dispatchVersion;
+		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:172>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_2 = __this->___sparseSetCore;
+		int32_t L_3 = ___0_minimumCapacity;
+		NullCheck(L_2);
+		SparseSetCore_EnsureCapacity_mA7A43DB29C33527D4F0CA5AD784D3EB7882D9263(L_2, L_3, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:173>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** L_4 = (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB**)(&__this->___sparseIndexLookup);
+		int32_t L_5 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_inline(L_4, L_5, ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:174>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** L_6 = (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**)(&__this->___coreArray);
+		int32_t L_7 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_inline(L_6, L_7, ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:175>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** L_8 = (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A**)(&__this->___valuesArray);
+		int32_t L_9 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m0C5D84AE7B4E852F7399E71968E3DEC628AC3C18_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:176>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C** L_10 = (StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C**)(&__this->___optionsArray);
+		int32_t L_11 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisStringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7_m674FF5DCC6FE9824D23EFBEA61D754313B2BA8EC_inline(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 21));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:177>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_12 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)(&__this->___bindingArray);
+		int32_t L_13 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_inline(L_12, L_13, ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:178>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_14 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)(&__this->___callbackArray);
+		int32_t L_15 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_inline(L_14, L_15, ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:179>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_16 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)(&__this->___dispatchFlagsArray);
+		int32_t L_17 = ___0_minimumCapacity;
+		ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_inline(L_16, L_17, ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:180>
+		return;
+	}
+}
+// Method Definition Index: 67716
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_m8C26FE281AB0E06EEA3DF48BD7F9771F8A7618F4_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:185>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_0 = ___0_builder;
+		bool L_1;
+		L_1 = MotionBuilder_3_get_HasConfiguration_mD60D3CE2F04C6C39FEB93E577D5685F9F6885975_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 24));
+		if (L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		uint8_t L_2 = ___2_timeKind;
+		if (L_2)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:186>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_3 = ___0_builder;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_4 = ___1_bindData;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_5;
+		L_5 = MotionStorage_3_CreateDefault_m1C3B3D33CDE9DB25A8961C316C328C70CBBD6722_inline(__this, L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
+		return L_5;
+	}
+
+IL_0014:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:188>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_6 = ___0_builder;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_7 = ___1_bindData;
+		uint8_t L_8 = ___2_timeKind;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9;
+		L_9 = MotionStorage_3_CreateConfigured_m42EC5F97A4068B350F0C15E934E8F5D41889B2E7(__this, L_6, L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
+		return L_9;
+	}
+}
+// Method Definition Index: 67717
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m1C3B3D33CDE9DB25A8961C316C328C70CBBD6722_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
+{
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	int32_t V_3 = 0;
+	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_4 = NULL;
+	int32_t V_5 = 0;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:194>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___1_bindData;
+		RuntimeObject* L_1 = L_0->___UpdateAction;
+		if (L_1)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:196>
+		int32_t L_2 = __this->___tail;
+		V_5 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:197>
+		int32_t L_3 = V_5;
+		MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_inline(__this, ((int32_t)il2cpp_codegen_add(L_3, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:198>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_4 = ___0_builder;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_5 = __this->___valuesArray;
+		int32_t L_6 = V_5;
+		NullCheck(L_5);
+		MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_inline(L_4, ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:199>
+		int32_t L_7 = V_5;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_8 = ___0_builder;
+		float L_9 = L_8->___Duration;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10;
+		L_10 = MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_inline(__this, L_7, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
+		return L_10;
+	}
+
+IL_003c:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:202>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_11 = ___0_builder;
+		MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_inline(L_11, (&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:203>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_12 = ___0_builder;
+		float L_13 = L_12->___Duration;
+		V_1 = L_13;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:204>
+		il2cpp_codegen_initobj((&V_2), sizeof(StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:205>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_14 = ___0_builder;
+		bool L_15;
+		L_15 = MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_inline(L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
+		if (!L_15)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:207>
+		FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C* L_16 = (&V_7);
+		il2cpp_codegen_initobj(L_16, sizeof(FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C));
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_17 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&(&V_0)->___Start);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_18 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&(&V_0)->___End);
+		MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* L_19 = (&V_8);
+		il2cpp_codegen_initobj(L_19, sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_20;
+		L_20 = FixedString512BytesMotionAdapter_LitMotion_IMotionAdapterU3CUnity_Collections_FixedString512BytesU2CLitMotion_StringOptionsU3E_Evaluate_mE3ED5A53934BC012C266B801697A7FAEA505124E(L_16, L_17, L_18, (&V_2), L_19, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
+		V_6 = L_20;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:208>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_inline(L_21, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 42));
+	}
+
+IL_0092:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:211>
+		int32_t L_22 = __this->___tail;
+		V_3 = L_22;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:212>
+		int32_t L_23 = V_3;
+		MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_inline(__this, ((int32_t)il2cpp_codegen_add(L_23, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:213>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_24 = __this->___valuesArray;
+		int32_t L_25 = V_3;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 L_26 = V_0;
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5)L_26);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:214>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_27 = __this->___optionsArray;
+		int32_t L_28 = V_3;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_29 = V_2;
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7)L_29);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:215>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_30 = __this->___bindingArray;
+		int32_t L_31 = V_3;
+		NullCheck(L_30);
+		V_4 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:216>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_32 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_33 = ___1_bindData;
+		RuntimeObject* L_34 = L_33->___UpdateAction;
+		L_32->___UpdateAction = L_34;
+		Il2CppCodeGenWriteBarrier((void**)(&L_32->___UpdateAction), (void*)L_34);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_35 = ___1_bindData;
+		RuntimeObject* L_36 = L_35->___State0;
+		if (!L_36)
+		{
+			goto IL_00ec;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_37 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_38 = ___1_bindData;
+		RuntimeObject* L_39 = L_38->___State0;
+		L_37->___State0 = L_39;
+		Il2CppCodeGenWriteBarrier((void**)(&L_37->___State0), (void*)L_39);
+	}
+
+IL_00ec:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_40 = ___1_bindData;
+		RuntimeObject* L_41 = L_40->___State1;
+		if (!L_41)
+		{
+			goto IL_0101;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_42 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_43 = ___1_bindData;
+		RuntimeObject* L_44 = L_43->___State1;
+		L_42->___State1 = L_44;
+		Il2CppCodeGenWriteBarrier((void**)(&L_42->___State1), (void*)L_44);
+	}
+
+IL_0101:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_45 = ___1_bindData;
+		RuntimeObject* L_46 = L_45->___State2;
+		if (!L_46)
+		{
+			goto IL_0116;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_47 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
+		RuntimeObject* L_49 = L_48->___State2;
+		L_47->___State2 = L_49;
+		Il2CppCodeGenWriteBarrier((void**)(&L_47->___State2), (void*)L_49);
+	}
+
+IL_0116:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:220>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_50 = __this->___coreArray;
+		int32_t L_51 = V_3;
+		NullCheck(L_50);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_52 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_50)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_51)))->___Parameters);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_53 = ___1_bindData;
+		uint8_t L_54 = L_53->___StateCount;
+		L_52->___BindingMeta = (uint8_t)((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_54)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:222>
+		int32_t L_55 = V_3;
+		float L_56 = V_1;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_57;
+		L_57 = MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_inline(__this, L_55, L_56, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
+		return L_57;
+	}
+}
+// Method Definition Index: 67718
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:229>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:230>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_3 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_2->___State);
+		L_3->___Status = (uint8_t)1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:231>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_4 = L_2;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_5 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_4->___Parameters);
+		L_5->___PlaybackSpeed = (1.0f);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:232>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_6 = L_4;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_7 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
+		float L_8 = ___1_duration;
+		L_7->___Duration = L_8;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:233>
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_9 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
+		L_9->___Loops = 1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:234>
+		int32_t L_10 = ___0_index;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11;
+		L_11 = MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_inline(__this, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
+		return L_11;
+	}
+}
+// Method Definition Index: 67719
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	uint8_t V_1 = 0x0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:240>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___0_bindData;
+		RuntimeObject* L_1 = L_0->___UpdateAction;
+		V_0 = L_1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:241>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_2 = ___0_bindData;
+		uint8_t L_3 = L_2->___StateCount;
+		V_1 = L_3;
+		uint8_t L_4 = V_1;
+		switch (L_4)
+		{
+			case 0:
+			{
+				goto IL_0025;
+			}
+			case 1:
+			{
+				goto IL_0039;
+			}
+			case 2:
+			{
+				goto IL_0053;
+			}
+			case 3:
+			{
+				goto IL_0073;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0025:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F** L_5;
+		L_5 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F_mF63A9F5097071DAB38C9F2365EB9CE1D8562BDC2_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 45));
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* L_6 = *((Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F**)L_5);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_7 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_8 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_7);
+		NullCheck(L_6);
+		Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_inline(L_6, L_8, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 48));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
+		return;
+	}
+
+IL_0039:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45** L_9;
+		L_9 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45_m6A8C2621D517264BBD219CF8779BAF17CBCAFB6B_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 49));
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* L_10 = *((Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45**)L_9);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_11 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_12 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_11);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_13 = ___0_bindData;
+		RuntimeObject* L_14 = L_13->___State0;
+		NullCheck(L_10);
+		Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_inline(L_10, L_12, L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 52));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
+		return;
+	}
+
+IL_0053:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA** L_15;
+		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA_m75E16DA7F8E5175A2788FB318FB15A86AC73F6C2_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 53));
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* L_16 = *((Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA**)L_15);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_17 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_18 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_17);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___0_bindData;
+		RuntimeObject* L_20 = L_19->___State0;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___0_bindData;
+		RuntimeObject* L_22 = L_21->___State1;
+		NullCheck(L_16);
+		Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_inline(L_16, L_18, L_20, L_22, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 56));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
+		return;
+	}
+
+IL_0073:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:246>
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281** L_23;
+		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tE95E568F599E88191708BF57FB8664E83EA55281_mA6A8C8657C501206FDD9845989E2E29176CCE1E0_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 57));
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* L_24 = *((Action_4_tE95E568F599E88191708BF57FB8664E83EA55281**)L_23);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_25 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_26 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_25);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_27 = ___0_bindData;
+		RuntimeObject* L_28 = L_27->___State0;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_29 = ___0_bindData;
+		RuntimeObject* L_30 = L_29->___State1;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_31 = ___0_bindData;
+		RuntimeObject* L_32 = L_31->___State2;
+		NullCheck(L_24);
+		Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_inline(L_24, L_26, L_28, L_30, L_32, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 60));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:248>
+		return;
+	}
+}
+// Method Definition Index: 67720
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m42EC5F97A4068B350F0C15E934E8F5D41889B2E7_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
+{
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	bool V_5 = false;
+	bool V_6 = false;
+	int32_t V_7 = 0;
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 V_9;
+	memset((&V_9), 0, sizeof(V_9));
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* V_11 = NULL;
+	NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B2_0 = NULL;
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B1_0 = NULL;
+	int32_t G_B3_0 = 0;
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B3_1 = NULL;
+	int32_t G_B8_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:252>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:253>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:254>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:255>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:256>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:257>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:258>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:259>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:260>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:261>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:262>
+		il2cpp_codegen_initobj((&V_8), sizeof(MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC));
+		uint8_t L_0 = ___2_timeKind;
+		(&V_8)->___TimeKind = L_0;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_1 = ___0_builder;
+		float L_2 = L_1->___Duration;
+		(&V_8)->___Duration = L_2;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_3 = ___0_builder;
+		float L_4 = L_3->___Delay;
+		(&V_8)->___Delay = L_4;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_5 = ___0_builder;
+		uint8_t L_6 = L_5->___DelayType;
+		(&V_8)->___DelayType = L_6;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_7 = ___0_builder;
+		int32_t L_8 = L_7->___Ease;
+		(&V_8)->___Ease = L_8;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_9 = ___0_builder;
+		int32_t L_10 = L_9->___Loops;
+		(&V_8)->___Loops = L_10;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_11 = ___0_builder;
+		uint8_t L_12 = L_11->___LoopType;
+		(&V_8)->___LoopType = L_12;
+		(&V_8)->___PlaybackSpeed = (1.0f);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_13 = V_8;
+		V_0 = L_13;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:263>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_14 = ___0_builder;
+		MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_inline(L_14, (&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:264>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_15 = ___0_builder;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_16 = L_15->___Options;
+		V_2 = L_16;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:265>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:266>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:267>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:268>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:269>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:270>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:271>
+		il2cpp_codegen_initobj((&V_9), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_17 = ___1_bindData;
+		RuntimeObject* L_18 = L_17->___UpdateAction;
+		(&V_9)->___UpdateAction = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___UpdateAction), (void*)L_18);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___1_bindData;
+		RuntimeObject* L_20 = L_19->___State0;
+		(&V_9)->___State0 = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State0), (void*)L_20);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
+		RuntimeObject* L_22 = L_21->___State1;
+		(&V_9)->___State1 = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State1), (void*)L_22);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_23 = ___1_bindData;
+		RuntimeObject* L_24 = L_23->___State2;
+		(&V_9)->___State2 = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State2), (void*)L_24);
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_25 = V_9;
+		V_3 = L_25;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:272>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:273>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:274>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:275>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:276>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:277>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:278>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:279>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:280>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:281>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:282>
+		il2cpp_codegen_initobj((&V_10), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_26 = ___0_builder;
+		bool L_27;
+		L_27 = MotionBuilder_3_get_CancelOnError_m3542323A8B4C558F0F329277B0B97D42183E83D9_inline(L_26, il2cpp_rgctx_method(method->klass->rgctx_data, 61));
+		(&V_10)->___CancelOnError = L_27;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_28 = ___0_builder;
+		bool L_29;
+		L_29 = MotionBuilder_3_get_SkipValuesDuringDelay_mC45B453DE80C1895691B84B604C810D0E552BEF5_inline(L_28, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
+		(&V_10)->___SkipValuesDuringDelay = L_29;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_30 = ___0_builder;
+		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_31 = L_30->___OnLoopCompleteAction;
+		(&V_10)->___OnLoopCompleteAction = L_31;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnLoopCompleteAction), (void*)L_31);
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_32 = ___0_builder;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_33 = L_32->___OnCancelAction;
+		(&V_10)->___OnCancelAction = L_33;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnCancelAction), (void*)L_33);
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_34 = ___0_builder;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_35 = L_34->___OnCompleteAction;
+		(&V_10)->___OnCompleteAction = L_35;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnCompleteAction), (void*)L_35);
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_36 = V_10;
+		V_4 = L_36;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:283>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:284>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:285>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_37 = ___1_bindData;
+		RuntimeObject* L_38 = L_37->___UpdateAction;
+		if (L_38)
+		{
+			G_B2_0 = (&V_0);
+			goto IL_0115;
+		}
+		G_B1_0 = (&V_0);
+	}
+	{
+		G_B3_0 = 0;
+		G_B3_1 = G_B1_0;
+		goto IL_011e;
+	}
+
+IL_0115:
+	{
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_39 = ___1_bindData;
+		uint8_t L_40 = L_39->___StateCount;
+		G_B3_0 = ((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_40)));
+		G_B3_1 = G_B2_0;
+	}
+
+IL_011e:
+	{
+		G_B3_1->___BindingMeta = (uint8_t)G_B3_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:286>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_41 = ___0_builder;
+		bool L_42;
+		L_42 = MotionBuilder_3_get_SkipValuesDuringDelay_mC45B453DE80C1895691B84B604C810D0E552BEF5_inline(L_41, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
+		if (!L_42)
+		{
+			goto IL_0138;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:286>
+		uint8_t* L_43 = (uint8_t*)(&(&V_0)->___BindingMeta);
+		uint8_t* L_44 = L_43;
+		int32_t L_45 = *((uint8_t*)L_44);
+		*((int8_t*)L_44) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_45|8)));
+	}
+
+IL_0138:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:287>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_46 = ___0_builder;
+		bool L_47;
+		L_47 = MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_inline(L_46, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
+		if (!L_47)
+		{
+			goto IL_014b;
+		}
+	}
+	{
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
+		RuntimeObject* L_49 = L_48->___UpdateAction;
+		G_B8_0 = ((!(((RuntimeObject*)(RuntimeObject*)L_49) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		goto IL_014c;
+	}
+
+IL_014b:
+	{
+		G_B8_0 = 0;
+	}
+
+IL_014c:
+	{
+		V_5 = (bool)G_B8_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:288>
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_50 = V_0;
+		int32_t L_51 = L_50.___Ease;
+		V_6 = (bool)((((int32_t)L_51) == ((int32_t)((int32_t)31)))? 1 : 0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:289>
+		bool L_52 = V_6;
+		if (!L_52)
+		{
+			goto IL_01d5;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:291>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_53 = ___0_builder;
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_54 = L_53->___AnimationCurve;
+		V_11 = L_54;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:292>
+		bool L_55 = V_5;
+		if (!L_55)
+		{
+			goto IL_01bf;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:295>
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_56 = V_11;
+		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_57;
+		L_57 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D((int32_t)2, NULL);
+		NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2((&V_12), L_56, L_57, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_01b1:
+			{
+				NativeAnimationCurve_Dispose_m1C0E5159BB7F29FAD12B387C593A5C3A4E088E3C((&V_12), NULL);
+				return;
+			}
+		});
+		try
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:296>
+			MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_58 = ___1_bindData;
+			AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_59 = V_11;
+			NullCheck(L_59);
+			float L_60;
+			L_60 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_59, (0.0f), NULL);
+			il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+			MotionStorage_3_InvokeImmediate_mDB8843EF8A926767AC6460E311C064A89EBD2558(L_58, (&V_1), (&V_2), L_60, il2cpp_rgctx_method(method->klass->rgctx_data, 63));
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:297>
+			AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_61;
+			L_61 = MotionStorage_3_GetCurveAllocator_mE6E67A5F29A5B403796921E5DEFD3CB24DBB1853(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 64));
+			NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 L_62;
+			memset((&L_62), 0, sizeof(L_62));
+			NativeAnimationCurve__ctor_m3AD50473C7E68E08F43BDA4D59FF9DCA8EC4ADA4((&L_62), L_61, NULL);
+			(&V_0)->___AnimationCurve = L_62;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:298>
+			NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* L_63 = (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969*)(&(&V_0)->___AnimationCurve);
+			NativeAnimationCurve_CopyFrom_m7BA8522B4BF457E0D81780864E70DFD81004CE24(L_63, (&V_12), NULL);
+			goto IL_01f3;
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_01bf:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:302>
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_64 = V_11;
+		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_65;
+		L_65 = MotionStorage_3_GetCurveAllocator_mE6E67A5F29A5B403796921E5DEFD3CB24DBB1853(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 64));
+		NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 L_66;
+		memset((&L_66), 0, sizeof(L_66));
+		NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2((&L_66), L_64, L_65, NULL);
+		(&V_0)->___AnimationCurve = L_66;
+		goto IL_01f3;
+	}
+
+IL_01d5:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:305>
+		bool L_67 = V_5;
+		if (!L_67)
+		{
+			goto IL_01f3;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:307>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_68 = ___1_bindData;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_69 = V_0;
+		int32_t L_70 = L_69.___Ease;
+		float L_71;
+		L_71 = EaseUtility_Evaluate_m81A1498D9148087F83081BED41176712D7EC4E50((0.0f), L_70, NULL);
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		MotionStorage_3_InvokeImmediate_mDB8843EF8A926767AC6460E311C064A89EBD2558(L_68, (&V_1), (&V_2), L_71, il2cpp_rgctx_method(method->klass->rgctx_data, 63));
+	}
+
+IL_01f3:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:310>
+		int32_t L_72 = __this->___tail;
+		V_7 = L_72;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:311>
+		int32_t L_73 = V_7;
+		MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_inline(__this, ((int32_t)il2cpp_codegen_add(L_73, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:312>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_74 = __this->___coreArray;
+		int32_t L_75 = V_7;
+		NullCheck(L_74);
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_76 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_74)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_75)))->___State);
+		L_76->___Status = (uint8_t)1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:313>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_77 = __this->___coreArray;
+		int32_t L_78 = V_7;
+		NullCheck(L_77);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_79 = V_0;
+		((L_77)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_78)))->___Parameters = L_79;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:314>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_80 = __this->___valuesArray;
+		int32_t L_81 = V_7;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 L_82 = V_1;
+		NullCheck(L_80);
+		(L_80)->SetAt(static_cast<il2cpp_array_size_t>(L_81), (MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5)L_82);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:315>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_83 = __this->___optionsArray;
+		int32_t L_84 = V_7;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_85 = V_2;
+		NullCheck(L_83);
+		(L_83)->SetAt(static_cast<il2cpp_array_size_t>(L_84), (StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7)L_85);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:316>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_86 = __this->___bindingArray;
+		int32_t L_87 = V_7;
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_88 = V_3;
+		NullCheck(L_86);
+		(L_86)->SetAt(static_cast<il2cpp_array_size_t>(L_87), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_88);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:317>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_89 = __this->___callbackArray;
+		int32_t L_90 = V_7;
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_91 = V_4;
+		NullCheck(L_89);
+		(L_89)->SetAt(static_cast<il2cpp_array_size_t>(L_90), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_91);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:318>
+		bool L_92 = V_6;
+		if (!L_92)
+		{
+			goto IL_027b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:318>
+		int32_t L_93 = __this->___customEaseCount;
+		__this->___customEaseCount = ((int32_t)il2cpp_codegen_add(L_93, 1));
+	}
+
+IL_027b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:319>
+		int32_t L_94 = V_7;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_95;
+		L_95 = MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_inline(__this, L_94, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
+		return L_95;
+	}
+}
+// Method Definition Index: 67721
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_mDB8843EF8A926767AC6460E311C064A89EBD2558_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___1_values, StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* ___2_options, float ___3_progress, const RuntimeMethod* method) 
+{
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:324>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:325>
+		FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C* L_0 = (&V_1);
+		il2cpp_codegen_initobj(L_0, sizeof(FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C));
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_1 = ___1_values;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_2 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&L_1->___Start);
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_3 = ___1_values;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_4 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&L_3->___End);
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7* L_5 = ___2_options;
+		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
+		float L_6 = ___3_progress;
+		(&V_2)->___Progress = L_6;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_7;
+		L_7 = FixedString512BytesMotionAdapter_LitMotion_IMotionAdapterU3CUnity_Collections_FixedString512BytesU2CLitMotion_StringOptionsU3E_Evaluate_mE3ED5A53934BC012C266B801697A7FAEA505124E(L_0, L_2, L_4, L_5, (&V_2), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 39));
+		V_0 = L_7;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:326>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_8 = ___0_bindData;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 43));
+		MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_inline(L_8, (&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 42));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:327>
+		return;
+	}
+}
+// Method Definition Index: 67722
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:332>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_2;
+		L_2 = SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:333>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_3 = __this->___sparseIndexLookup;
+		int32_t L_4 = ___0_index;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_5 = V_0;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_5);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:334>
+		int32_t L_6 = ___0_index;
+		__this->___tail = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:335>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:336>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:337>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:338>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:339>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:340>
+		il2cpp_codegen_initobj((&V_1), sizeof(MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375));
+		int32_t L_7;
+		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_0), NULL);
+		(&V_1)->___Index = L_7;
+		int32_t L_8;
+		L_8 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_0), NULL);
+		(&V_1)->___Version = L_8;
+		int32_t L_9;
+		L_9 = MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
+		(&V_1)->___StorageId = L_9;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = V_1;
+		return L_10;
+	}
+}
+// Method Definition Index: 67723
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m1A5CF4B3628A080BDD84FD066E6E1F3A1040F566_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_outputPtr, const RuntimeMethod* method) 
+{
+	uint8_t V_0 = 0x0;
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:346>
+		int32_t L_0 = __this->___customEaseCount;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_1 = __this->___coreArray;
+		int32_t L_2 = ___0_denseIndex;
+		NullCheck(L_1);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_3 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2)))->___Parameters);
+		int32_t L_4 = L_3->___Ease;
+		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)31)))))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:348>
+		int32_t L_5 = __this->___customEaseCount;
+		__this->___customEaseCount = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
+	}
+
+IL_0031:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:350>
+		int32_t L_6 = __this->___tail;
+		__this->___tail = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:353>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
+		int32_t L_8 = ___0_denseIndex;
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_9 = __this->___coreArray;
+		int32_t L_10 = __this->___tail;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399)L_12);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:354>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
+		int32_t L_14 = __this->___tail;
+		NullCheck(L_13);
+		il2cpp_codegen_initobj(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14))), sizeof(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:355>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_15 = __this->___valuesArray;
+		int32_t L_16 = ___0_denseIndex;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_17 = __this->___valuesArray;
+		int32_t L_18 = __this->___tail;
+		NullCheck(L_17);
+		int32_t L_19 = L_18;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5)L_20);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:356>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_21 = __this->___valuesArray;
+		int32_t L_22 = __this->___tail;
+		NullCheck(L_21);
+		il2cpp_codegen_initobj(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), sizeof(MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:357>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_23 = __this->___optionsArray;
+		int32_t L_24 = ___0_denseIndex;
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_25 = __this->___optionsArray;
+		int32_t L_26 = __this->___tail;
+		NullCheck(L_25);
+		int32_t L_27 = L_26;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		NullCheck(L_23);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7)L_28);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:358>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_29 = __this->___optionsArray;
+		int32_t L_30 = __this->___tail;
+		NullCheck(L_29);
+		il2cpp_codegen_initobj(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), sizeof(StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:359>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_31 = __this->___bindingArray;
+		int32_t L_32 = ___0_denseIndex;
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_33 = __this->___bindingArray;
+		int32_t L_34 = __this->___tail;
+		NullCheck(L_33);
+		int32_t L_35 = L_34;
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
+		NullCheck(L_31);
+		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_36);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:360>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
+		int32_t L_38 = __this->___tail;
+		NullCheck(L_37);
+		il2cpp_codegen_initobj(((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38))), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:361>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
+		int32_t L_40 = ___0_denseIndex;
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_41 = __this->___callbackArray;
+		int32_t L_42 = __this->___tail;
+		NullCheck(L_41);
+		int32_t L_43 = L_42;
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
+		NullCheck(L_39);
+		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_44);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:362>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_45 = __this->___callbackArray;
+		int32_t L_46 = __this->___tail;
+		NullCheck(L_45);
+		il2cpp_codegen_initobj(((L_45)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_46))), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:363>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___dispatchFlagsArray;
+		int32_t L_48 = __this->___tail;
+		NullCheck(L_47);
+		int32_t L_49 = L_48;
+		uint8_t L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
+		V_0 = L_50;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:364>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___dispatchFlagsArray;
+		int32_t L_52 = ___0_denseIndex;
+		uint8_t L_53 = V_0;
+		NullCheck(L_51);
+		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(L_52), (uint8_t)L_53);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:365>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = __this->___dispatchFlagsArray;
+		int32_t L_55 = __this->___tail;
+		NullCheck(L_54);
+		(L_54)->SetAt(static_cast<il2cpp_array_size_t>(L_55), (uint8_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:366>
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_56 = ___1_outputPtr;
+		if ((((intptr_t)L_56) == ((intptr_t)((uintptr_t)0))))
+		{
+			goto IL_01a0;
+		}
+	}
+	{
+		int32_t L_57 = ___0_denseIndex;
+		int32_t L_58 = __this->___tail;
+		if ((((int32_t)L_57) == ((int32_t)L_58)))
+		{
+			goto IL_01a0;
+		}
+	}
+	{
+		uint8_t L_59 = V_0;
+		if (!((int32_t)((int32_t)L_59&4)))
+		{
+			goto IL_01a0;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:368>
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_60 = ___1_outputPtr;
+		int32_t L_61 = ___0_denseIndex;
+		uint32_t L_62 = sizeof(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_63 = ___1_outputPtr;
+		int32_t L_64 = __this->___tail;
+		uint32_t L_65 = sizeof(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_66 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)((FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_64), (int32_t)L_65)))));
+		*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)((FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_61), (int32_t)L_62)))) = L_66;
+	}
+
+IL_01a0:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:372>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_67 = __this->___sparseIndexLookup;
+		int32_t L_68 = ___0_denseIndex;
+		NullCheck(L_67);
+		int32_t L_69 = L_68;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
+		V_1 = L_70;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:373>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_71 = __this->___sparseIndexLookup;
+		int32_t L_72 = ___0_denseIndex;
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_73 = __this->___sparseIndexLookup;
+		int32_t L_74 = __this->___tail;
+		NullCheck(L_73);
+		int32_t L_75 = L_74;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_76 = (L_73)->GetAt(static_cast<il2cpp_array_size_t>(L_75));
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_77 = L_76;
+		V_3 = L_77;
+		NullCheck(L_71);
+		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(L_72), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_77);
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_78 = V_3;
+		V_2 = L_78;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:374>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_79 = __this->___sparseIndexLookup;
+		int32_t L_80 = __this->___tail;
+		NullCheck(L_79);
+		il2cpp_codegen_initobj(((L_79)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_80))), sizeof(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:377>
+		int32_t L_81;
+		L_81 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_2), NULL);
+		if (!L_81)
+		{
+			goto IL_0206;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:379>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_82 = __this->___sparseSetCore;
+		int32_t L_83;
+		L_83 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_2), NULL);
+		NullCheck(L_82);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_84;
+		L_84 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_82, L_83, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:380>
+		int32_t L_85 = ___0_denseIndex;
+		L_84->___DenseIndex = L_85;
+	}
+
+IL_0206:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:384>
+		int32_t L_86;
+		L_86 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_1), NULL);
+		if (!L_86)
+		{
+			goto IL_021b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:386>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_87 = __this->___sparseSetCore;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_88 = V_1;
+		NullCheck(L_87);
+		SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline(L_87, L_88, NULL);
+	}
+
+IL_021b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:388>
+		return;
+	}
+}
+// Method Definition Index: 67724
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_mE5A46D005A43053B4ECC395E4504CBC37682BE4F_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	uintptr_t G_B6_0;
+	memset((&G_B6_0), 0, sizeof(G_B6_0));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:392>
+		int32_t L_0 = __this->___layoutVersion;
+		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:393>
+		int32_t L_1 = __this->___dispatchVersion;
+		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:394>
+		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_2;
+		L_2 = NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6((&___0_completedIndices), NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
+		V_2 = 0;
+		goto IL_004c;
+	}
+
+IL_0028:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:398>
+		int32_t L_3 = V_2;
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_4 = __this->___sparseIndexLookup;
+		int32_t L_5 = V_2;
+		int32_t L_6;
+		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_5);
+		NullCheck(L_4);
+		int32_t L_7;
+		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline(((L_4)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), NULL);
+		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_3, (L_7));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
+		int32_t L_8 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+	}
+
+IL_004c:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
+		int32_t L_9 = V_2;
+		int32_t L_10;
+		L_10 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
+		if ((((int32_t)L_9) < ((int32_t)L_10)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:401>
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* L_11 = (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3*)(&__this->___updateOutput);
+		bool L_12;
+		L_12 = NativeArray_1_get_IsCreated_mD1FD81B92F92C8D521883438F8C9173AE07A248E_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
+		if (L_12)
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		G_B6_0 = ((uintptr_t)0);
+		goto IL_0072;
+	}
+
+IL_0067:
+	{
+		NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3 L_13 = __this->___updateOutput;
+		void* L_14;
+		L_14 = NativeArrayUnsafeUtility_GetUnsafePtr_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_m073E3D0CBED24264358C6B2E5B8BA9E754781F3A(L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
+		G_B6_0 = ((uintptr_t)(intptr_t)(L_14));
+	}
+
+IL_0072:
+	{
+		V_1 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)G_B6_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
+		V_3 = 0;
+		goto IL_009a;
+	}
+
+IL_0077:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:404>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_15 = __this->___sparseSetCore;
+		int32_t L_16 = V_3;
+		int32_t L_17;
+		L_17 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_16);
+		NullCheck(L_15);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_18;
+		L_18 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_15, L_17, NULL);
+		int32_t L_19 = L_18->___DenseIndex;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_20 = V_1;
+		MotionStorage_3_RemoveAt_m1A5CF4B3628A080BDD84FD066E6E1F3A1040F566_inline(__this, L_19, L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 68));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
+		int32_t L_21 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_21, 1));
+	}
+
+IL_009a:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
+		int32_t L_22 = V_3;
+		int32_t L_23;
+		L_23 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
+		if ((((int32_t)L_22) < ((int32_t)L_23)))
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:406>
+		return;
+	}
+}
+// Method Definition Index: 67725
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_mDEBEB489F8295C92AB90AB448C5E1D0F413C36F1_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:411>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:412>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		bool L_6;
+		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (!L_6)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:412>
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:413>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
+		int32_t L_8 = L_7->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_10;
+		L_10 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_10)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:413>
+		return (bool)0;
+	}
+
+IL_0032:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:414>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 67726
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m1B9BC1C20F95732A990336876DF08BF1E2EFF1F6_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_1 = NULL;
+	uint8_t V_2 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:420>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:421>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		bool L_6;
+		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (!L_6)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:421>
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:422>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
+		int32_t L_8 = L_7->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_10;
+		L_10 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_10)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:422>
+		return (bool)0;
+	}
+
+IL_0032:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:424>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_11 = __this->___coreArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_12 = V_0;
+		int32_t L_13 = L_12->___DenseIndex;
+		NullCheck(L_11);
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
+		V_1 = L_14;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:425>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:426>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = V_1;
+		uint8_t L_16 = L_15->___Status;
+		V_2 = L_16;
+		uint8_t L_17 = V_2;
+		if ((((int32_t)L_17) == ((int32_t)1)))
+		{
+			goto IL_006e;
+		}
+	}
+	{
+		uint8_t L_18 = V_2;
+		if ((((int32_t)L_18) == ((int32_t)2)))
+		{
+			goto IL_006e;
+		}
+	}
+	{
+		uint8_t L_19 = V_2;
+		if ((((int32_t)L_19) == ((int32_t)3)))
+		{
+			goto IL_006e;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_20 = V_1;
+		uint8_t L_21 = L_20->___Status;
+		if ((!(((uint32_t)L_21) == ((uint32_t)4))))
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_22 = V_1;
+		bool L_23 = L_22->___IsPreserved;
+		return L_23;
+	}
+
+IL_006c:
+	{
+		return (bool)0;
+	}
+
+IL_006e:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 67727
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_mAEC9B8BE4053F30161037A3A86C0C70918D850EB_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	uint8_t V_1 = 0;
+	int32_t G_B8_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:432>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:433>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		bool L_6;
+		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (!L_6)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:433>
+		return (bool)0;
+	}
+
+IL_0022:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:434>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
+		int32_t L_8 = L_7->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_10;
+		L_10 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_10)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:434>
+		return (bool)0;
+	}
+
+IL_0032:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:436>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_11 = __this->___coreArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_12 = V_0;
+		int32_t L_13 = L_12->___DenseIndex;
+		NullCheck(L_11);
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:437>
+		uint8_t L_15 = L_14->___Status;
+		V_1 = L_15;
+		uint8_t L_16 = V_1;
+		if ((((int32_t)L_16) == ((int32_t)1)))
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		uint8_t L_17 = V_1;
+		if ((((int32_t)L_17) == ((int32_t)2)))
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		uint8_t L_18 = V_1;
+		G_B8_0 = ((((int32_t)((((int32_t)L_18) == ((int32_t)3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0060;
+	}
+
+IL_005f:
+	{
+		G_B8_0 = 0;
+	}
+
+IL_0060:
+	{
+		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 67728
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m4001E52618FE2E224A0E3DE150F1EF3BFD3ACEAF_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:442>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		int32_t L_2;
+		L_2 = MotionStorage_3_TryCancelCore_mADBE30247F24F035E002F4D3185FD2580A1B7BCC(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 71));
+		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 67729
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_m5D23B7E02A2B86CCC902048EDD90961BFC45B184_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:447>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		int32_t L_2;
+		L_2 = MotionStorage_3_TryCancelCore_mADBE30247F24F035E002F4D3185FD2580A1B7BCC(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 71));
+		V_0 = L_2;
+		int32_t L_3 = V_0;
+		switch (((int32_t)il2cpp_codegen_subtract(L_3, 1)))
+		{
+			case 0:
+			{
+				goto IL_001e;
+			}
+			case 1:
+			{
+				goto IL_0024;
+			}
+			case 2:
+			{
+				goto IL_002a;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_001e:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:450>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:451>
+		return;
+	}
+
+IL_0024:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:453>
+		Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:454>
+		return;
+	}
+
+IL_002a:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:456>
+		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:457>
+		return;
+	}
+}
+// Method Definition Index: 67730
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mADBE30247F24F035E002F4D3185FD2580A1B7BCC_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	int32_t V_1 = 0;
+	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_2 = NULL;
+	uint8_t V_3 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:463>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:464>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		V_1 = L_5;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:465>
+		int32_t L_6 = V_1;
+		bool L_7;
+		L_7 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (L_7)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
+		int32_t L_9 = L_8->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_11;
+		L_11 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_11)
+		{
+			goto IL_0032;
+		}
+	}
+
+IL_0030:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:467>
+		return 1;
+	}
+
+IL_0032:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:470>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_12 = __this->___coreArray;
+		int32_t L_13 = V_1;
+		NullCheck(L_12);
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_12)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
+		V_2 = L_14;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:472>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:473>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = V_2;
+		uint8_t L_16 = L_15->___Status;
+		V_3 = L_16;
+		uint8_t L_17 = V_3;
+		if ((((int32_t)L_17) == ((int32_t)0)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		uint8_t L_18 = V_3;
+		if ((((int32_t)L_18) == ((int32_t)5)))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = V_2;
+		uint8_t L_20 = L_19->___Status;
+		if ((!(((uint32_t)L_20) == ((uint32_t)4))))
+		{
+			goto IL_0066;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_21 = V_2;
+		bool L_22 = L_21->___IsPreserved;
+		if (L_22)
+		{
+			goto IL_0066;
+		}
+	}
+
+IL_0064:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:475>
+		return 2;
+	}
+
+IL_0066:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:478>
+		bool L_23 = ___1_checkIsInSequence;
+		if (!L_23)
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_24 = V_2;
+		bool L_25 = L_24->___IsInSequence;
+		if (!L_25)
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:480>
+		return 3;
+	}
+
+IL_0073:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:483>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_26 = V_2;
+		L_26->___Status = (uint8_t)5;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:484>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___dispatchFlagsArray;
+		int32_t L_28 = V_1;
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (uint8_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:486>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_29 = __this->___callbackArray;
+		int32_t L_30 = V_1;
+		NullCheck(L_29);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:487>
+		MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:489>
+		return 0;
+	}
+}
+// Method Definition Index: 67731
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_mB77A546518A4D7F0A8BCF8E32CAA8EE01C91551D_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:494>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		int32_t L_2;
+		L_2 = MotionStorage_3_TryCompleteCore_m4EDDA163BE07B43E00F421216561F6B76683481E(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 72));
+		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 67732
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_mE4FC6C4C6B52AED9497A7CF23DAA5102E84F9B3C_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:499>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		int32_t L_2;
+		L_2 = MotionStorage_3_TryCompleteCore_m4EDDA163BE07B43E00F421216561F6B76683481E(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 72));
+		V_0 = L_2;
+		int32_t L_3 = V_0;
+		switch (((int32_t)il2cpp_codegen_subtract(L_3, 1)))
+		{
+			case 0:
+			{
+				goto IL_0022;
+			}
+			case 1:
+			{
+				goto IL_0028;
+			}
+			case 2:
+			{
+				goto IL_002e;
+			}
+			case 3:
+			{
+				goto IL_0034;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0022:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:502>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:503>
+		return;
+	}
+
+IL_0028:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:505>
+		Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:506>
+		return;
+	}
+
+IL_002e:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:508>
+		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:509>
+		return;
+	}
+
+IL_0034:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:511>
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFA447AD4515BB77A01BE9445A16972D652C670F0)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
+	}
+}
+// Method Definition Index: 67733
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_m4EDDA163BE07B43E00F421216561F6B76683481E_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_1 = 0;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_2 = NULL;
+	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_3 = NULL;
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* V_4 = NULL;
+	float V_5 = 0.0f;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	uint16_t V_7 = 0;
+	uint16_t V_8 = 0;
+	int32_t V_9 = 0;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_11 = NULL;
+	uint8_t V_12 = 0;
+	int32_t V_13 = 0;
+	Exception_t* V_14 = NULL;
+	int32_t V_15 = 0;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B17_0 = NULL;
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B16_0 = NULL;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B23_0 = NULL;
+	int32_t G_B29_0 = 0;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B32_0 = NULL;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B31_0 = NULL;
+	uint16_t G_B33_0 = 0;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B33_1 = NULL;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B37_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:517>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_4 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_3);
+		V_0 = L_4;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:518>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_5 = V_0;
+		int32_t L_6 = L_5.___DenseIndex;
+		V_1 = L_6;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:520>
+		int32_t L_7 = V_1;
+		bool L_8;
+		L_8 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (L_8)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_9 = V_0;
+		int32_t L_10 = L_9.___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_12;
+		L_12 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_12)
+		{
+			goto IL_0037;
+		}
+	}
+
+IL_0035:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:522>
+		return 1;
+	}
+
+IL_0037:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:525>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
+		int32_t L_14 = V_1;
+		NullCheck(L_13);
+		V_2 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:526>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_15 = V_2;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_16 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_15->___State);
+		V_3 = L_16;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:527>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_17 = V_2;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_18 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_17->___Parameters);
+		V_4 = L_18;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:529>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = V_3;
+		uint8_t L_20 = L_19->___Status;
+		V_12 = L_20;
+		uint8_t L_21 = V_12;
+		if ((((int32_t)L_21) == ((int32_t)0)))
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		uint8_t L_22 = V_12;
+		if ((((int32_t)L_22) == ((int32_t)5)))
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		uint8_t L_23 = V_12;
+		if ((!(((uint32_t)L_23) == ((uint32_t)4))))
+		{
+			goto IL_006c;
+		}
+	}
+
+IL_006a:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:531>
+		return 2;
+	}
+
+IL_006c:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:534>
+		bool L_24 = ___1_checkIsInSequence;
+		if (!L_24)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_25 = V_3;
+		bool L_26 = L_25->___IsInSequence;
+		if (!L_26)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:536>
+		return 3;
+	}
+
+IL_0079:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:539>
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_27 = V_4;
+		int32_t L_28 = L_27->___Loops;
+		if ((((int32_t)L_28) >= ((int32_t)0)))
+		{
+			goto IL_0085;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:541>
+		return 4;
+	}
+
+IL_0085:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:544>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___dispatchFlagsArray;
+		int32_t L_30 = V_1;
+		NullCheck(L_29);
+		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_30), (uint8_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:545>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_31 = V_2;
+		MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline(L_31, (&V_5), NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:546>
+		int32_t L_32 = V_1;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_33 = V_3;
+		double L_34 = L_33->___Time;
+		float L_35 = V_5;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_36;
+		L_36 = MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_inline(__this, L_32, L_34, L_35, il2cpp_rgctx_method(method->klass->rgctx_data, 73));
+		V_6 = L_36;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:547>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_37 = V_3;
+		uint16_t L_38 = L_37->___CompletedLoops;
+		V_7 = L_38;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:548>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_39 = V_3;
+		uint16_t L_40 = L_39->___PrevCompletedLoops;
+		V_8 = L_40;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:549>
+		int32_t L_41 = __this->___resetVersion;
+		V_9 = L_41;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:551>
+		il2cpp_codegen_initobj((&V_10), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:552>
+		V_11 = (&V_10);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:553>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_42 = __this->___callbackArray;
+		int32_t L_43 = V_1;
+		NullCheck(L_42);
+		V_11 = ((L_42)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_43)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:555>
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_44 = V_4;
+		uint8_t L_45 = L_44->___BindingMeta;
+		if (!((int32_t)((int32_t)L_45&4)))
+		{
+			goto IL_016d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:557>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_46 = V_11;
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_47 = (*(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092*)L_46);
+		V_10 = L_47;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:558>
+		int32_t L_48 = __this->___layoutVersion;
+		V_13 = L_48;
+	}
+	try
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:561>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_49 = __this->___bindingArray;
+		int32_t L_50 = V_1;
+		NullCheck(L_49);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_51 = V_4;
+		uint8_t L_52 = L_51->___BindingMeta;
+		MotionBinding_UpdateUnsafe_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_mF575BEC52EBA258C910ED0C163E039A0C6C71369_inline(((L_49)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_50))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_52&3))), (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 74));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:562>
+		goto IL_012d;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0117;
+		}
+		throw e;
+	}
+
+CATCH_0117:
+	{
+		{
+			Exception_t* L_53 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:563>
+			V_14 = L_53;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:565>
+			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MotionDispatcher_t1390D0649134C8A06154D3B03FD2C726E353ED08_il2cpp_TypeInfo_var)));
+			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_54;
+			L_54 = MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline(NULL);
+			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_55 = L_54;
+			if (L_55)
+			{
+				G_B17_0 = L_55;
+				goto IL_0124;
+			}
+			G_B16_0 = L_55;
+		}
+		{
+			goto IL_012b;
+		}
+
+IL_0124:
+		{
+			Exception_t* L_56 = V_14;
+			NullCheck(G_B17_0);
+			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(G_B17_0, L_56, NULL);
+		}
+
+IL_012b:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:566>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_012d;
+		}
+	}
+
+IL_012d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:568>
+		int32_t L_57 = __this->___layoutVersion;
+		int32_t L_58 = V_13;
+		if ((((int32_t)L_57) == ((int32_t)L_58)))
+		{
+			goto IL_016d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:570>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_59 = ___0_handle;
+		int32_t L_60 = V_9;
+		int32_t L_61;
+		L_61 = MotionStorage_3_GetCurrentDenseIndex_m4F7190947068054D3366CDFA3B02C171E3278180(__this, L_59, L_60, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
+		V_1 = L_61;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:571>
+		int32_t L_62 = V_1;
+		if ((((int32_t)L_62) < ((int32_t)0)))
+		{
+			goto IL_0153;
+		}
+	}
+	{
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_63 = __this->___callbackArray;
+		int32_t L_64 = V_1;
+		NullCheck(L_63);
+		G_B23_0 = ((L_63)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_64)));
+		goto IL_0155;
+	}
+
+IL_0153:
+	{
+		G_B23_0 = (&V_10);
+	}
+
+IL_0155:
+	{
+		V_11 = G_B23_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:572>
+		int32_t L_65 = V_1;
+		if ((((int32_t)L_65) < ((int32_t)0)))
+		{
+			goto IL_016d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:572>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_66 = __this->___coreArray;
+		int32_t L_67 = V_1;
+		NullCheck(L_66);
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_68 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_66)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_67)))->___State);
+		V_3 = L_68;
+	}
+
+IL_016d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:576>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:577>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_69 = V_11;
+		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_70 = L_69->___OnLoopCompleteAction;
+		if (!L_70)
+		{
+			goto IL_01da;
+		}
+	}
+	{
+		int32_t L_71 = V_1;
+		if ((((int32_t)L_71) < ((int32_t)0)))
+		{
+			goto IL_0182;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_72 = V_3;
+		bool L_73;
+		L_73 = MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C(L_72, NULL);
+		G_B29_0 = ((int32_t)(L_73));
+		goto IL_0188;
+	}
+
+IL_0182:
+	{
+		uint16_t L_74 = V_7;
+		uint16_t L_75 = V_8;
+		G_B29_0 = ((((int32_t)L_74) > ((int32_t)L_75))? 1 : 0);
+	}
+
+IL_0188:
+	{
+		if (!G_B29_0)
+		{
+			goto IL_01da;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:579>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_76 = V_11;
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_77 = (*(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092*)L_76);
+		V_10 = L_77;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:580>
+		int32_t L_78 = __this->___layoutVersion;
+		V_15 = L_78;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:581>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_79 = V_11;
+		int32_t L_80 = V_1;
+		if ((((int32_t)L_80) < ((int32_t)0)))
+		{
+			G_B32_0 = L_79;
+			goto IL_01a9;
+		}
+		G_B31_0 = L_79;
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_81 = V_3;
+		uint16_t L_82 = L_81->___CompletedLoops;
+		G_B33_0 = L_82;
+		G_B33_1 = G_B31_0;
+		goto IL_01ab;
+	}
+
+IL_01a9:
+	{
+		uint16_t L_83 = V_7;
+		G_B33_0 = L_83;
+		G_B33_1 = G_B32_0;
+	}
+
+IL_01ab:
+	{
+		MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline(G_B33_1, (int32_t)G_B33_0, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:582>
+		int32_t L_84 = __this->___layoutVersion;
+		int32_t L_85 = V_15;
+		if ((((int32_t)L_84) == ((int32_t)L_85)))
+		{
+			goto IL_01da;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:584>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_86 = ___0_handle;
+		int32_t L_87 = V_9;
+		int32_t L_88;
+		L_88 = MotionStorage_3_GetCurrentDenseIndex_m4F7190947068054D3366CDFA3B02C171E3278180(__this, L_86, L_87, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
+		V_1 = L_88;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:585>
+		int32_t L_89 = V_1;
+		if ((((int32_t)L_89) < ((int32_t)0)))
+		{
+			goto IL_01d6;
+		}
+	}
+	{
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_90 = __this->___callbackArray;
+		int32_t L_91 = V_1;
+		NullCheck(L_90);
+		G_B37_0 = ((L_90)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_91)));
+		goto IL_01d8;
+	}
+
+IL_01d6:
+	{
+		G_B37_0 = (&V_10);
+	}
+
+IL_01d8:
+	{
+		V_11 = G_B37_0;
+	}
+
+IL_01da:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:589>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_92 = V_11;
+		MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline(L_92, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:591>
+		return 0;
+	}
+}
+// Method Definition Index: 67734
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m4F7190947068054D3366CDFA3B02C171E3278180_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:596>
+		int32_t L_0 = ___1_versionBeforeCallbacks;
+		int32_t L_1 = __this->___resetVersion;
+		if ((((int32_t)L_0) == ((int32_t)L_1)))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:596>
+		return (-1);
+	}
+
+IL_000b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:598>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_2 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_3 = ___0_handle;
+		int32_t L_4 = L_3.___Index;
+		NullCheck(L_2);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_5;
+		L_5 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_2, L_4, NULL);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_6 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_5);
+		V_0 = L_6;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:599>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_7 = V_0;
+		int32_t L_8 = L_7.___DenseIndex;
+		bool L_9;
+		L_9 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (L_9)
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_10 = V_0;
+		int32_t L_11 = L_10.___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_13;
+		L_13 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_13)
+		{
+			goto IL_0040;
+		}
+	}
+
+IL_003e:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:599>
+		return (-1);
+	}
+
+IL_0040:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:601>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_14 = V_0;
+		int32_t L_15 = L_14.___DenseIndex;
+		return L_15;
+	}
+}
+// Method Definition Index: 67735
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mE21DA5A48B7F570ED1A4ED5D7A63753CC0B50987_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	int32_t V_1 = 0;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_2 = NULL;
+	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_3 = NULL;
+	double V_4 = 0.0;
+	float V_5 = 0.0f;
+	uint8_t V_6 = 0;
+	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_7 = NULL;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_8 = NULL;
+	double V_9 = 0.0;
+	bool V_10 = false;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	uint8_t V_12 = 0;
+	double V_13 = 0.0;
+	float V_14 = 0.0f;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E V_15;
+	memset((&V_15), 0, sizeof(V_15));
+	int32_t V_16 = 0;
+	uint8_t V_17 = 0x0;
+	Exception_t* V_18 = NULL;
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_19;
+	memset((&V_19), 0, sizeof(V_19));
+	int32_t V_20 = 0;
+	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_21 = NULL;
+	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_22 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	int32_t G_B18_0 = 0;
+	int32_t G_B28_0 = 0;
+	int32_t G_B30_0 = 0;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E G_B37_0;
+	memset((&G_B37_0), 0, sizeof(G_B37_0));
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B42_0 = NULL;
+	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B41_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:606>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:608>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		V_1 = L_5;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:609>
+		int32_t L_6 = V_1;
+		bool L_7;
+		L_7 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (L_7)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
+		int32_t L_9 = L_8->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_11;
+		L_11 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (!L_11)
+		{
+			goto IL_0039;
+		}
+	}
+
+IL_0030:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:611>
+		bool L_12 = ___2_checkIsInSequence;
+		if (!L_12)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:611>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+	}
+
+IL_0038:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:612>
+		return;
+	}
+
+IL_0039:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:615>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
+		int32_t L_14 = V_1;
+		NullCheck(L_13);
+		V_2 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:616>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_15 = V_2;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_16 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_15->___State);
+		V_3 = L_16;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:618>
+		bool L_17 = ___2_checkIsInSequence;
+		if (!L_17)
+		{
+			goto IL_005d;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_18 = V_3;
+		bool L_19 = L_18->___IsInSequence;
+		if (!L_19)
+		{
+			goto IL_005d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:618>
+		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
+	}
+
+IL_005d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:619>
+		bool L_20 = ___2_checkIsInSequence;
+		if (L_20)
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_21 = V_3;
+		uint8_t L_22 = L_21->___Status;
+		V_12 = L_22;
+		uint8_t L_23 = V_12;
+		if ((((int32_t)L_23) == ((int32_t)5)))
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		uint8_t L_24 = V_12;
+		if ((!(((uint32_t)L_24) == ((uint32_t)6))))
+		{
+			goto IL_0073;
+		}
+	}
+
+IL_0072:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:619>
+		return;
+	}
+
+IL_0073:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:621>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___dispatchFlagsArray;
+		int32_t L_26 = V_1;
+		NullCheck(L_25);
+		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(L_26), (uint8_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:622>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_27 = V_3;
+		double L_28 = L_27->___Time;
+		V_4 = L_28;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:624>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_29 = V_3;
+		bool L_30 = L_29->___IsInSequence;
+		if (!L_30)
+		{
+			goto IL_0097;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:624>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_31 = V_2;
+		double L_32 = ___1_time;
+		MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline(L_31, L_32, (&V_5), NULL);
+		goto IL_00a0;
+	}
+
+IL_0097:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:625>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_33 = V_2;
+		double L_34 = ___1_time;
+		MotionData_Update_m5B3BC2C8E45492DB4682325ACCFBC36BE289538F(L_33, L_34, (&V_5), NULL);
+	}
+
+IL_00a0:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:627>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_35 = V_3;
+		uint8_t L_36 = L_35->___Status;
+		V_6 = L_36;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:628>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
+		int32_t L_38 = V_1;
+		NullCheck(L_37);
+		V_7 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:629>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
+		int32_t L_40 = V_1;
+		NullCheck(L_39);
+		V_8 = ((L_39)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_40)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:631>
+		double L_41 = ___1_time;
+		V_9 = L_41;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:632>
+		uint8_t L_42 = V_6;
+		if ((((int32_t)L_42) == ((int32_t)3)))
+		{
+			goto IL_00d3;
+		}
+	}
+	{
+		uint8_t L_43 = V_6;
+		G_B18_0 = ((((int32_t)L_43) == ((int32_t)4))? 1 : 0);
+		goto IL_00d4;
+	}
+
+IL_00d3:
+	{
+		G_B18_0 = 1;
+	}
+
+IL_00d4:
+	{
+		V_10 = (bool)G_B18_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:633>
+		uint8_t L_44 = V_6;
+		if ((!(((uint32_t)L_44) == ((uint32_t)2))))
+		{
+			goto IL_0160;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:635>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_45 = V_8;
+		bool L_46 = L_45->___SkipValuesDuringDelay;
+		V_10 = (bool)((((int32_t)L_46) == ((int32_t)0))? 1 : 0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:636>
+		bool L_47 = V_10;
+		if (L_47)
+		{
+			goto IL_0160;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_48 = V_3;
+		bool L_49 = L_48->___IsInSequence;
+		if (L_49)
+		{
+			goto IL_0104;
+		}
+	}
+	{
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_50 = V_7;
+		RuntimeObject* L_51 = L_50->___State0;
+		if (!((MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5*)IsInstSealed((RuntimeObject*)L_51, MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0160;
+		}
+	}
+
+IL_0104:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:638>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:639>
+		double L_52 = ___1_time;
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_53 = V_2;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_54 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_53->___Parameters);
+		float L_55 = L_54->___Delay;
+		if ((!(((double)L_52) < ((double)((double)L_55)))))
+		{
+			goto IL_0145;
+		}
+	}
+	{
+		double L_56 = V_4;
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_57 = V_2;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_58 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_57->___Parameters);
+		float L_59 = L_58->___Delay;
+		if ((!(((double)L_56) >= ((double)((double)L_59)))))
+		{
+			goto IL_0145;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_60 = V_3;
+		uint8_t L_61 = L_60->___PrevStatus;
+		V_12 = L_61;
+		uint8_t L_62 = V_12;
+		if ((((int32_t)L_62) == ((int32_t)3)))
+		{
+			goto IL_013f;
+		}
+	}
+	{
+		uint8_t L_63 = V_12;
+		if ((((int32_t)L_63) == ((int32_t)4)))
+		{
+			goto IL_013f;
+		}
+	}
+	{
+		uint8_t L_64 = V_12;
+		G_B28_0 = ((((int32_t)((((int32_t)L_64) == ((int32_t)2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0140;
+	}
+
+IL_013f:
+	{
+		G_B28_0 = 0;
+	}
+
+IL_0140:
+	{
+		G_B30_0 = ((((int32_t)G_B28_0) == ((int32_t)0))? 1 : 0);
+		goto IL_0146;
+	}
+
+IL_0145:
+	{
+		G_B30_0 = 0;
+	}
+
+IL_0146:
+	{
+		V_10 = (bool)G_B30_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:640>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_65 = V_2;
+		double L_66 = ___1_time;
+		bool L_67;
+		L_67 = MotionData_TryGetPreviousLoopEnd_m42F5A9893ED5A1493B996BBAC40705A3F25F77A3(L_65, L_66, (&V_13), (&V_14), NULL);
+		if (!L_67)
+		{
+			goto IL_0160;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:642>
+		double L_68 = V_13;
+		V_9 = L_68;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:643>
+		float L_69 = V_14;
+		V_5 = L_69;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:644>
+		V_10 = (bool)1;
+	}
+
+IL_0160:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:649>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:650>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:651>
+		bool L_70 = V_10;
+		if (L_70)
+		{
+			goto IL_017f;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_71 = V_3;
+		bool L_72 = L_71->___IsInSequence;
+		if (!L_72)
+		{
+			goto IL_017f;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_73 = ((MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->klass->rgctx_data, 43)))->___CanSkipEvaluationDuringSequenceDelay;
+		if (!L_73)
+		{
+			goto IL_017f;
+		}
+	}
+	{
+		il2cpp_codegen_initobj((&V_15), sizeof(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E));
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_74 = V_15;
+		G_B37_0 = L_74;
+		goto IL_018a;
+	}
+
+IL_017f:
+	{
+		int32_t L_75 = V_1;
+		double L_76 = V_9;
+		float L_77 = V_5;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_78;
+		L_78 = MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_inline(__this, L_75, L_76, L_77, il2cpp_rgctx_method(method->klass->rgctx_data, 73));
+		G_B37_0 = L_78;
+	}
+
+IL_018a:
+	{
+		V_11 = G_B37_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:652>
+		bool L_79 = V_10;
+		if (!L_79)
+		{
+			goto IL_02e1;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:654>
+		int32_t L_80 = __this->___resetVersion;
+		V_16 = L_80;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:655>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_81 = V_2;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_82 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_81->___Parameters);
+		uint8_t L_83 = L_82->___BindingMeta;
+		V_17 = L_83;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:656>
+		uint8_t L_84 = V_17;
+		if (!((int32_t)((int32_t)L_84&4)))
+		{
+			goto IL_0287;
+		}
+	}
+	try
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:660>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_85 = V_7;
+		uint8_t L_86 = V_17;
+		MotionBinding_UpdateUnsafe_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_mF575BEC52EBA258C910ED0C163E039A0C6C71369_inline(L_85, (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_86&3))), (&V_11), il2cpp_rgctx_method(method->klass->rgctx_data, 74));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:661>
+		goto IL_0287;
+	}
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_01c4;
+		}
+		throw e;
+	}
+
+CATCH_01c4:
+	{
+		{
+			Exception_t* L_87 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:662>
+			V_18 = L_87;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:664>
+			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MotionDispatcher_t1390D0649134C8A06154D3B03FD2C726E353ED08_il2cpp_TypeInfo_var)));
+			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_88;
+			L_88 = MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline(NULL);
+			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_89 = L_88;
+			if (L_89)
+			{
+				G_B42_0 = L_89;
+				goto IL_01d1;
+			}
+			G_B41_0 = L_89;
+		}
+		{
+			goto IL_01d8;
+		}
+
+IL_01d1:
+		{
+			Exception_t* L_90 = V_18;
+			NullCheck(G_B42_0);
+			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(G_B42_0, L_90, NULL);
+		}
+
+IL_01d8:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:666>
+			int32_t L_91 = V_16;
+			int32_t L_92 = __this->___resetVersion;
+			if ((((int32_t)L_91) == ((int32_t)L_92)))
+			{
+				goto IL_01e7;
+			}
+		}
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:666>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_02e1;
+		}
+
+IL_01e7:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:667>
+			SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_93 = __this->___sparseSetCore;
+			MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_94 = ___0_handle;
+			int32_t L_95 = L_94.___Index;
+			NullCheck(L_93);
+			Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_96;
+			L_96 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_93, L_95, NULL);
+			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_97 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_96);
+			V_19 = L_97;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:668>
+			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_98 = V_19;
+			int32_t L_99 = L_98.___DenseIndex;
+			V_20 = L_99;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:669>
+			int32_t L_100 = V_20;
+			bool L_101;
+			L_101 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_100, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+			if (L_101)
+			{
+				goto IL_0221;
+			}
+		}
+		{
+			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_102 = V_19;
+			int32_t L_103 = L_102.___Version;
+			MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_104 = ___0_handle;
+			il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+			bool L_105;
+			L_105 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_103, L_104, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+			if (!L_105)
+			{
+				goto IL_0226;
+			}
+		}
+
+IL_0221:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:669>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_02e1;
+		}
+
+IL_0226:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:671>
+			MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_106 = __this->___coreArray;
+			int32_t L_107 = V_20;
+			NullCheck(L_106);
+			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_108 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_106)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_107)))->___State);
+			V_21 = L_108;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:672>
+			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_109 = V_21;
+			uint8_t L_110 = L_109->___Status;
+			V_12 = L_110;
+			uint8_t L_111 = V_12;
+			if ((((int32_t)L_111) == ((int32_t)5)))
+			{
+				goto IL_024d;
+			}
+		}
+		{
+			uint8_t L_112 = V_12;
+			if ((!(((uint32_t)L_112) == ((uint32_t)6))))
+			{
+				goto IL_0252;
+			}
+		}
+
+IL_024d:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:672>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_02e1;
+		}
+
+IL_0252:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:674>
+			MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_113 = __this->___callbackArray;
+			int32_t L_114 = V_20;
+			NullCheck(L_113);
+			V_22 = ((L_113)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_114)));
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:675>
+			MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_115 = V_22;
+			bool L_116 = L_115->___CancelOnError;
+			if (!L_116)
+			{
+				goto IL_0285;
+			}
+		}
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:677>
+			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_117 = V_21;
+			L_117->___Status = (uint8_t)5;
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:678>
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_118 = __this->___dispatchFlagsArray;
+			int32_t L_119 = V_20;
+			NullCheck(L_118);
+			(L_118)->SetAt(static_cast<il2cpp_array_size_t>(L_119), (uint8_t)0);
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:679>
+			MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_120 = V_22;
+			MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline(L_120, NULL);
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:680>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_02e1;
+		}
+
+IL_0285:
+		{
+			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:682>
+			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
+			goto IL_0287;
+		}
+	}
+
+IL_0287:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:685>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_121 = V_3;
+		uint8_t L_122 = L_121->___Status;
+		uint8_t L_123 = V_6;
+		if ((!(((uint32_t)L_122) == ((uint32_t)L_123))))
+		{
+			goto IL_029f;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_124 = V_3;
+		double* L_125 = (double*)(&L_124->___Time);
+		double L_126 = ___1_time;
+		bool L_127;
+		L_127 = Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138(L_125, L_126, NULL);
+		if (L_127)
+		{
+			goto IL_02a0;
+		}
+	}
+
+IL_029f:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:685>
+		return;
+	}
+
+IL_02a0:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:687>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_128 = V_3;
+		bool L_129;
+		L_129 = MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C(L_128, NULL);
+		if (!L_129)
+		{
+			goto IL_02b5;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:689>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_130 = V_8;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_131 = V_3;
+		uint16_t L_132 = L_131->___CompletedLoops;
+		MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline(L_130, (int32_t)L_132, NULL);
+	}
+
+IL_02b5:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:692>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:693>
+		uint8_t L_133 = V_6;
+		if ((!(((uint32_t)L_133) == ((uint32_t)4))))
+		{
+			goto IL_02e1;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_134 = V_3;
+		uint8_t L_135 = L_134->___Status;
+		uint8_t L_136 = V_6;
+		if ((!(((uint32_t)L_135) == ((uint32_t)L_136))))
+		{
+			goto IL_02e1;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_137 = V_3;
+		double* L_138 = (double*)(&L_137->___Time);
+		double L_139 = ___1_time;
+		bool L_140;
+		L_140 = Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138(L_138, L_139, NULL);
+		if (!L_140)
+		{
+			goto IL_02e1;
+		}
+	}
+	{
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_141 = V_3;
+		bool L_142;
+		L_142 = MotionState_get_WasStatusChanged_m9618DFD6BA628253A183FE3C50464674CDCEA95A(L_141, NULL);
+		if (!L_142)
+		{
+			goto IL_02e1;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:695>
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_143 = V_8;
+		MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline(L_143, NULL);
+	}
+
+IL_02e1:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:698>
+		return;
+	}
+}
+// Method Definition Index: 67736
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
+{
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* V_0 = NULL;
+	FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:703>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_0 = __this->___valuesArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		V_0 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:704>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:705>
+		FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C* L_2 = (&V_1);
+		il2cpp_codegen_initobj(L_2, sizeof(FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C));
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_3 = V_0;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_4 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&L_3->___Start);
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_5 = V_0;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_6 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&L_5->___End);
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_7 = __this->___optionsArray;
+		int32_t L_8 = ___0_index;
+		NullCheck(L_7);
+		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
+		double L_9 = ___1_time;
+		(&V_2)->___Time = L_9;
+		float L_10 = ___2_progress;
+		(&V_2)->___Progress = L_10;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_11;
+		L_11 = FixedString512BytesMotionAdapter_LitMotion_IMotionAdapterU3CUnity_Collections_FixedString512BytesU2CLitMotion_StringOptionsU3E_Evaluate_mE3ED5A53934BC012C266B801697A7FAEA505124E(L_2, L_4, L_6, ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8))), (&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 39));
+		return L_11;
+	}
+}
+// Method Definition Index: 67737
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_m38AEFDD56D9EBDFF14CF3DDC2C5FC2475AED8502_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* V_1 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B2_0 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B1_0 = NULL;
+	float* G_B4_0 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B4_1 = NULL;
+	float* G_B3_0 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B3_1 = NULL;
+	float G_B5_0 = 0.0f;
+	float* G_B5_1 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B5_2 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B7_0 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B6_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:710>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_1;
+		L_1 = MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_inline(__this, L_0, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
+		V_0 = L_1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:711>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_2 = __this->___coreArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3 = V_0;
+		int32_t L_4 = L_3->___DenseIndex;
+		NullCheck(L_2);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:713>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_5 = ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4)));
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_6 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_5->___State);
+		uint8_t L_7 = L_6->___Status;
+		if ((((int32_t)L_7) == ((int32_t)1)))
+		{
+			G_B2_0 = L_5;
+			goto IL_0033;
+		}
+		G_B1_0 = L_5;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:715>
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4FF70D99DF4B08DDBA7925FBB6293A3B5A6F92B9)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, method);
+	}
+
+IL_0033:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:718>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_9 = G_B2_0;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_10 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_9->___Parameters);
+		V_1 = L_10;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:719>
+		double* L_11 = ___1_motionDuration;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_12 = V_1;
+		double L_13;
+		L_13 = MotionParameters_get_TotalDuration_mB7A505F6BCE808D3071AF959E08FC6B1ECCD9047(L_12, NULL);
+		*((double*)L_11) = (double)L_13;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:720>
+		float* L_14 = ___2_initialDelay;
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_15 = __this->___callbackArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_16 = V_0;
+		int32_t L_17 = L_16->___DenseIndex;
+		NullCheck(L_15);
+		bool L_18 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_17)))->___SkipValuesDuringDelay;
+		if (L_18)
+		{
+			G_B4_0 = L_14;
+			G_B4_1 = L_9;
+			goto IL_0062;
+		}
+		G_B3_0 = L_14;
+		G_B3_1 = L_9;
+	}
+	{
+		G_B5_0 = (0.0f);
+		G_B5_1 = G_B3_0;
+		G_B5_2 = G_B3_1;
+		goto IL_0072;
+	}
+
+IL_0062:
+	{
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_19 = V_1;
+		float L_20 = L_19->___Delay;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		float L_21;
+		L_21 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), L_20, NULL);
+		G_B5_0 = L_21;
+		G_B5_1 = G_B4_0;
+		G_B5_2 = G_B4_1;
+	}
+
+IL_0072:
+	{
+		*((float*)G_B5_1) = (float)G_B5_0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:721>
+		double* L_22 = ___1_motionDuration;
+		double L_23 = *((double*)L_22);
+		bool L_24;
+		L_24 = Double_IsInfinity_mF1F2BB1A8094AF95520E754AE9888993EA948B34_inline(L_23, NULL);
+		if (!L_24)
+		{
+			G_B7_0 = G_B5_2;
+			goto IL_0087;
+		}
+		G_B6_0 = G_B5_2;
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:723>
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_25 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_25, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral73BD537365A1E2A7B6C8786081D412B6FEEFBCA8)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_25, method);
+	}
+
+IL_0087:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:726>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_26 = G_B7_0;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_27 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_26->___State);
+		L_27->___IsPreserved = (bool)1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:727>
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_28 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_26->___State);
+		L_28->___IsInSequence = (bool)1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:728>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___dispatchFlagsArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_30 = V_0;
+		int32_t L_31 = L_30->___DenseIndex;
+		NullCheck(L_29);
+		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_31), (uint8_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:729>
+		return;
+	}
+}
+// Method Definition Index: 67738
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_m633608D0665537EB8D26033E293D77128F164BF4_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:733>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
+		L_2 = MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:734>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_3 = __this->___bindingArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		NullCheck(L_3);
+		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
+	}
+}
+// Method Definition Index: 67739
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_mC7BCE7258AC7C05666B27C1573CAE8EB684A7848_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:739>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
+		L_2 = MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:740>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_3 = __this->___callbackArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		NullCheck(L_3);
+		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
+	}
+}
+// Method Definition Index: 67740
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_mC640FA1AA48B2F696BFD21313405DBDEE2FAADE9_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:745>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		bool L_1 = ___1_checkIsInSequence;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
+		L_2 = MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:746>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_3 = __this->___coreArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		NullCheck(L_3);
+		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
+	}
+}
+// Method Definition Index: 67741
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_mF963A3F7F12D644986CEB6331B813F4D5B42B985_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:751>
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_1;
+		L_1 = MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_inline(__this, L_0, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:752>
+		int32_t L_2 = L_1->___DenseIndex;
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:753>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:754>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:755>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:756>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:757>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:758>
+		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_3 = (MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C*)il2cpp_codegen_object_new(MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C_il2cpp_TypeInfo_var);
+		MotionDebugInfo__ctor_mD0436D1CCB3B2E357110455A51A6F80EAE89A23B(L_3, NULL);
+		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_4 = L_3;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_5 = __this->___valuesArray;
+		int32_t L_6 = V_0;
+		NullCheck(L_5);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_7 = ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)))->___Start;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_8 = L_7;
+		RuntimeObject* L_9 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37), &L_8);
+		NullCheck(L_4);
+		L_4->___StartValue = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&L_4->___StartValue), (void*)L_9);
+		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_10 = L_4;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_11 = __this->___valuesArray;
+		int32_t L_12 = V_0;
+		NullCheck(L_11);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_13 = ((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_12)))->___End;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_14 = L_13;
+		RuntimeObject* L_15 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37), &L_14);
+		NullCheck(L_10);
+		L_10->___EndValue = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&L_10->___EndValue), (void*)L_15);
+		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_16 = L_10;
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_17 = __this->___optionsArray;
+		int32_t L_18 = V_0;
+		NullCheck(L_17);
+		int32_t L_19 = L_18;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_21 = L_20;
+		RuntimeObject* L_22 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 34), &L_21);
+		NullCheck(L_16);
+		L_16->___Options = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&L_16->___Options), (void*)L_22);
+		return L_16;
+	}
+}
+// Method Definition Index: 67742
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_1 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:764>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		bool L_6;
+		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (!L_6)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+	}
+
+IL_0025:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:767>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
+		int32_t L_9 = L_8->___DenseIndex;
+		NullCheck(L_7);
+		V_1 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:769>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_10 = V_0;
+		int32_t L_11 = L_10->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_13;
+		L_13 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (L_13)
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_14 = V_1;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_14->___State);
+		uint8_t L_16 = L_15->___Status;
+		if (L_16)
+		{
+			goto IL_0057;
+		}
+	}
+
+IL_0052:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:771>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+	}
+
+IL_0057:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:774>
+		bool L_17 = ___1_checkIsInSequence;
+		if (!L_17)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_18 = V_1;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_18->___State);
+		bool L_20 = L_19->___IsInSequence;
+		if (!L_20)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:776>
+		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
+	}
+
+IL_006c:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:779>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_21 = V_0;
+		return L_21;
+	}
+}
+// Method Definition Index: 67743
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_m153C68E0FCBBF75AB915B2F6F7D52FDD1CFC8691_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:784>
+		int32_t L_0 = __this->___resetVersion;
+		__this->___resetVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:785>
+		int32_t L_1 = __this->___layoutVersion;
+		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:786>
+		int32_t L_2 = __this->___dispatchVersion;
+		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_2, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:787>
+		MotionStorage_3_ReleaseUpdateBuffers_mC48AE6EA64B5922BA2C4B664B85BC705A5C4B335(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:788>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_3 = __this->___sparseSetCore;
+		NullCheck(L_3);
+		SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline(L_3, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:789>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_4 = __this->___sparseIndexLookup;
+		Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B L_5;
+		L_5 = MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_inline(L_4, MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_RuntimeMethod_var);
+		V_0 = L_5;
+		Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_inline((&V_0), Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:790>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_6 = __this->___coreArray;
+		Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 L_7;
+		L_7 = MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_inline(L_6, MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
+		V_1 = L_7;
+		Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_inline((&V_1), Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:791>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_8 = __this->___valuesArray;
+		Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D L_9;
+		L_9 = MemoryExtensions_AsSpan_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m4DB24EF13F815816599C7E01A747F008218876F1_inline(L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		V_2 = L_9;
+		Span_1_Clear_m696B395F487A52FB9696CFAAC0444295CCE98C1C_inline((&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 77));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:792>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_10 = __this->___optionsArray;
+		Span_1_tACEA1FD9ABC555BB00CE524D706896FE775EA5C4 L_11;
+		L_11 = MemoryExtensions_AsSpan_TisStringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7_m268262AE462E6B309E4858F291ED3BE42B5F51A5_inline(L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
+		V_3 = L_11;
+		Span_1_Clear_m5750298437EB4C26EE14D20351CE739C393497ED_inline((&V_3), il2cpp_rgctx_method(method->klass->rgctx_data, 79));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:793>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_12 = __this->___bindingArray;
+		Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 L_13;
+		L_13 = MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_inline(L_12, MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_RuntimeMethod_var);
+		V_4 = L_13;
+		Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_inline((&V_4), Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:794>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_14 = __this->___callbackArray;
+		Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 L_15;
+		L_15 = MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_inline(L_14, MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_RuntimeMethod_var);
+		V_5 = L_15;
+		Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_inline((&V_5), Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:795>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___dispatchFlagsArray;
+		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_17;
+		L_17 = MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline(L_16, MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
+		V_6 = L_17;
+		Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_inline((&V_6), Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_RuntimeMethod_var);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:796>
+		__this->___tail = 0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:797>
+		__this->___customEaseCount = 0;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:798>
+		bool L_18;
+		L_18 = MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
+		if (!L_18)
+		{
+			goto IL_00e9;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:798>
+		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* L_19 = (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*)(&__this->___allocator);
+		RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* L_20;
+		L_20 = AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73(L_19, AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
+		RewindableAllocator_Rewind_m8EB623F05C707C3AF52FF082A7C095FE3A1CE595(L_20, NULL);
+	}
+
+IL_00e9:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:799>
+		return;
+	}
+}
+// Method Definition Index: 67744
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_gshared (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:804>
+		int32_t L_0 = ___0_denseIndex;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		int32_t L_1 = ___0_denseIndex;
+		int32_t L_2 = __this->___tail;
+		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0011:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 67745
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:810>
+		int32_t L_0 = ___0_version;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		int32_t L_1 = ___0_version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_2 = ___1_handle;
+		int32_t L_3 = L_2.___Version;
+		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0011:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 67746
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_m53509BA628C67B2A3C460CEB85F6C2983E2D5F24_gshared (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DoubleMotionAdapter_t26AD1BF4730C3908B41614B68C3B38E0B310FB5D_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_0_0_0_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t G_B3_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:60>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:61>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(InitializedTypeInfo(method->klass)->rgctx_data, 81)) };
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
+		Type_t* L_1;
+		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_2 = { reinterpret_cast<intptr_t> (FloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_0_0_0_var) };
+		Type_t* L_3;
+		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
+		bool L_4;
+		L_4 = Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC(L_1, L_3, NULL);
+		if (L_4)
+		{
+			goto IL_0036;
+		}
+	}
+	{
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_5 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(InitializedTypeInfo(method->klass)->rgctx_data, 81)) };
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
+		Type_t* L_6;
+		L_6 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_5, NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_7 = { reinterpret_cast<intptr_t> (DoubleMotionAdapter_t26AD1BF4730C3908B41614B68C3B38E0B310FB5D_0_0_0_var) };
+		Type_t* L_8;
+		L_8 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_7, NULL);
+		bool L_9;
+		L_9 = Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC(L_6, L_8, NULL);
+		G_B3_0 = ((int32_t)(L_9));
+		goto IL_0037;
+	}
+
+IL_0036:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0037:
+	{
+		((MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 43)))->___CanSkipEvaluationDuringSequenceDelay = (bool)G_B3_0;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 53496
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) 
 {
 	{
@@ -27923,7 +28481,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91
 		return L_0;
 	}
 }
-// Method Definition Index: 42973
+// Method Definition Index: 42934
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline (int32_t ___0_x, const RuntimeMethod* method) 
 {
 	{
@@ -27955,7 +28513,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_ceilpow2_mA005054099
 		return ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 }
-// Method Definition Index: 42404
+// Method Definition Index: 42365
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -27978,7 +28536,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 67925
+// Method Definition Index: 67859
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -28045,7 +28603,7 @@ IL_0056:
 		return L_16;
 	}
 }
-// Method Definition Index: 67916
+// Method Definition Index: 67850
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28054,7 +28612,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7B
 		return L_0;
 	}
 }
-// Method Definition Index: 67917
+// Method Definition Index: 67851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28063,7 +28621,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67927
+// Method Definition Index: 67861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -28074,7 +28632,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67926
+// Method Definition Index: 67860
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC ___0_sparseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -28100,7 +28658,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946
 		return;
 	}
 }
-// Method Definition Index: 67694
+// Method Definition Index: 67628
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -28191,7 +28749,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67701
+// Method Definition Index: 67635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float* ___0_progress, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -28306,7 +28864,7 @@ IL_0098:
 		return;
 	}
 }
-// Method Definition Index: 68144
+// Method Definition Index: 68078
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28322,7 +28880,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015
 		return L_0;
 	}
 }
-// Method Definition Index: 67696
+// Method Definition Index: 67630
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, int32_t ___0_completedLoops, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -28414,7 +28972,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 67695
+// Method Definition Index: 67629
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -28505,7 +29063,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67698
+// Method Definition Index: 67632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, float* ___1_progress, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -28695,7 +29253,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsInfinity_mF1F2BB1A8
 		return (bool)((((int64_t)((int64_t)(L_1&((int64_t)(std::numeric_limits<int64_t>::max)())))) == ((int64_t)((int64_t)9218868437227405312LL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67928
+// Method Definition Index: 67862
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -28790,8 +29348,8 @@ IL_0047:
 		return;
 	}
 }
-// Method Definition Index: 67759
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m073CC2AD15D9C29FA58D811771DF35AB525EF6BC_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
+// Method Definition Index: 67693
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
 		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
@@ -28799,8 +29357,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurve
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5DAF26A61A66871F2BFC78D888F51939BED4E227_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, bool ___0_value, const RuntimeMethod* method) 
+// Method Definition Index: 67694
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
 		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
@@ -28809,7 +29367,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurve
 		return;
 	}
 }
-// Method Definition Index: 52935
+// Method Definition Index: 52896
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_gshared_inline (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) 
 {
 	{
@@ -28819,7 +29377,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeList_1_get_IsCreated_m
 	}
 }
 // Method Definition Index: 33107
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m60E0066AC25C7F4A75F4B60C02E89BF5094BE852_gshared_inline (NativeArray_1_t6AE72D578EEA854475A487A2795F8C90FD258D8D* __this, const RuntimeMethod* method) 
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_gshared_inline (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method) 
 {
 	{
 		void* L_0 = __this->___m_Buffer;
@@ -28839,14 +29397,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AA
 	}
 }
 // Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 MemoryExtensions_AsSpan_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mE49951F848A3FF97D178F1478DFD0E076AAF25C3_gshared_inline (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___0_array, const RuntimeMethod* method) 
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_0 = ___0_array;
-		Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76 L_1;
+		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_0 = ___0_array;
+		Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 L_1;
 		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_m4D353D031745F3903A116227659D7654EB5487FC_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
+		Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
 		return L_1;
 	}
 }
@@ -28874,7 +29432,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C4581091
 		return L_1;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -28944,7 +29502,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_gshared_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -29014,1694 +29572,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_mF775D862F9BC01384BDD59AE8647865B621FFF8A_gshared_inline (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** L_0 = ___0_array;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_1 = *((MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_4 = (MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366*)(MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** L_5 = ___0_array;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_6 = *((MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisMotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107_m8A5F08DC2ADB42A9185FE1393F44ED05D0D9BBDC(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_0 = ___0_array;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_1 = *((NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_4 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)(NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_5 = ___0_array;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_6 = *((NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_0 = ___0_array;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_1 = *((MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_4 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_5 = ___0_array;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_6 = *((MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_m45618D7E1F43B18775E30C583A982C48E8C953C7(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_0 = ___0_array;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_1 = *((MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_4 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_5 = ___0_array;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_6 = *((MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mD6664877EDE9488D7BBF94503EA713FB7F501605(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_0 = ___0_array;
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = *((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_5 = ___0_array;
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = *((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 68071
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mBF1C17E65F318ED94EBCC3EB26D8DCB3A79CFF2E_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:138>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 67783
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mE801DB398B990B02ED151339061FF758C0B21107_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
-{
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	float V_1 = 0.0f;
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	int32_t V_3 = 0;
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_4 = NULL;
-	int32_t V_5 = 0;
-	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:194>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___1_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		if (L_1)
-		{
-			goto IL_003c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:196>
-		int32_t L_2 = __this->___tail;
-		V_5 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:197>
-		int32_t L_3 = V_5;
-		MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_inline(__this, ((int32_t)il2cpp_codegen_add(L_3, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:198>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_4 = ___0_builder;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_5 = __this->___valuesArray;
-		int32_t L_6 = V_5;
-		NullCheck(L_5);
-		MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_inline(L_4, ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:199>
-		int32_t L_7 = V_5;
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_8 = ___0_builder;
-		float L_9 = L_8->___Duration;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10;
-		L_10 = MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_inline(__this, L_7, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_10;
-	}
-
-IL_003c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:202>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_11 = ___0_builder;
-		MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_inline(L_11, (&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:203>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_12 = ___0_builder;
-		float L_13 = L_12->___Duration;
-		V_1 = L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:204>
-		il2cpp_codegen_initobj((&V_2), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:205>
-		MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* L_14 = ___0_builder;
-		bool L_15;
-		L_15 = MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_inline(L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
-		if (!L_15)
-		{
-			goto IL_0092;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:207>
-		ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* L_16 = (&V_7);
-		il2cpp_codegen_initobj(L_16, sizeof(ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC));
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_17 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&(&V_0)->___Start);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_18 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&(&V_0)->___End);
-		MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* L_19 = (&V_8);
-		il2cpp_codegen_initobj(L_19, sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
-		L_20 = ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0(L_16, L_17, L_18, (&V_2), L_19, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		V_6 = L_20;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:208>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_inline(L_21, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-	}
-
-IL_0092:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:211>
-		int32_t L_22 = __this->___tail;
-		V_3 = L_22;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:212>
-		int32_t L_23 = V_3;
-		MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_inline(__this, ((int32_t)il2cpp_codegen_add(L_23, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:213>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_24 = __this->___valuesArray;
-		int32_t L_25 = V_3;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 L_26 = V_0;
-		NullCheck(L_24);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107)L_26);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:214>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_27 = __this->___optionsArray;
-		int32_t L_28 = V_3;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_29 = V_2;
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_29);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:215>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_30 = __this->___bindingArray;
-		int32_t L_31 = V_3;
-		NullCheck(L_30);
-		V_4 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:216>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_32 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_33 = ___1_bindData;
-		RuntimeObject* L_34 = L_33->___UpdateAction;
-		L_32->___UpdateAction = L_34;
-		Il2CppCodeGenWriteBarrier((void**)(&L_32->___UpdateAction), (void*)L_34);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_35 = ___1_bindData;
-		RuntimeObject* L_36 = L_35->___State0;
-		if (!L_36)
-		{
-			goto IL_00ec;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_37 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_38 = ___1_bindData;
-		RuntimeObject* L_39 = L_38->___State0;
-		L_37->___State0 = L_39;
-		Il2CppCodeGenWriteBarrier((void**)(&L_37->___State0), (void*)L_39);
-	}
-
-IL_00ec:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_40 = ___1_bindData;
-		RuntimeObject* L_41 = L_40->___State1;
-		if (!L_41)
-		{
-			goto IL_0101;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_42 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_43 = ___1_bindData;
-		RuntimeObject* L_44 = L_43->___State1;
-		L_42->___State1 = L_44;
-		Il2CppCodeGenWriteBarrier((void**)(&L_42->___State1), (void*)L_44);
-	}
-
-IL_0101:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_45 = ___1_bindData;
-		RuntimeObject* L_46 = L_45->___State2;
-		if (!L_46)
-		{
-			goto IL_0116;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_47 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
-		RuntimeObject* L_49 = L_48->___State2;
-		L_47->___State2 = L_49;
-		Il2CppCodeGenWriteBarrier((void**)(&L_47->___State2), (void*)L_49);
-	}
-
-IL_0116:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:220>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_50 = __this->___coreArray;
-		int32_t L_51 = V_3;
-		NullCheck(L_50);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_52 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_50)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_51)))->___Parameters);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_53 = ___1_bindData;
-		uint8_t L_54 = L_53->___StateCount;
-		L_52->___BindingMeta = (uint8_t)((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_54)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:222>
-		int32_t L_55 = V_3;
-		float L_56 = V_1;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_57;
-		L_57 = MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_inline(__this, L_55, L_56, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_57;
-	}
-}
-// Method Definition Index: 67780
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m36C9B0E920F0A2DDEAC6EAE49337280275CEF9F8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:163>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
-		NullCheck(L_0);
-		int32_t L_1 = ___0_minimumCapacity;
-		if ((((int32_t)((int32_t)(((RuntimeArray*)L_0)->max_length))) >= ((int32_t)L_1)))
-		{
-			goto IL_0012;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:164>
-		int32_t L_2 = ___0_minimumCapacity;
-		MotionStorage_3_GrowStorage_mDFC34FEC1C37E55190F30FD58BFFFFF715BB1B6E(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-	}
-
-IL_0012:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:165>
-		return;
-	}
-}
-// Method Definition Index: 68083
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_mF32744DFDA37F561A9E6E0F46BF75FFEFEFD0AED_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* ___0_values, const RuntimeMethod* method) 
-{
-	InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* V_0 = NULL;
-	InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* V_1 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:213>
-		bool L_0;
-		L_0 = MotionBuilder_3_get_UsesPooledValues_m2F46D64B6948A1B35D8378DC7CBF709D0D957388_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
-		if (!L_0)
-		{
-			goto IL_001a;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:215>
-		PooledValues_t3920BDDF480F628A08AB8141A00DC7C1501C129F* L_1 = __this->___pooledValues;
-		int32_t L_2 = __this->___valuesVersion;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_3 = ___0_values;
-		NullCheck(L_1);
-		PooledValues_Read_m721BE3CC1F5C00E7F249ED93074BD98F34975602(L_1, L_2, L_3, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:216>
-		return;
-	}
-
-IL_001a:
-	{
-		InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* L_4 = (InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18*)(&__this->___inlineValues);
-		V_1 = L_4;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:219>
-		InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* L_5 = V_1;
-		V_0 = (InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18*)((uintptr_t)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:220>
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_6 = ___0_values;
-		InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18* L_7 = V_0;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 L_8 = (*(MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107*)L_7);
-		*(MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107*)L_6 = L_8;
-		V_1 = (InlineValues_tB33E02B4C3A9F8BAA3575E520D124A5F10FF7A18*)((uintptr_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:221>
-		return;
-	}
-}
-// Method Definition Index: 67784
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mD6640535167FA8AF31007C5092B3ABAFCC6C7717_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:229>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:230>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_3 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_2->___State);
-		L_3->___Status = (uint8_t)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:231>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_4 = L_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_5 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_4->___Parameters);
-		L_5->___PlaybackSpeed = (1.0f);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:232>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_6 = L_4;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_7 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		float L_8 = ___1_duration;
-		L_7->___Duration = L_8;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:233>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_9 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		L_9->___Loops = 1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:234>
-		int32_t L_10 = ___0_index;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11;
-		L_11 = MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_inline(__this, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
-		return L_11;
-	}
-}
-// Method Definition Index: 68077
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m1F7B7FCF84098149BDDC475BD3E34E12375FC7E8_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:162>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 67785
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mCA56871F0FB9B20BCBADC7BA68ABB1BAD2788168_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method) 
-{
-	RuntimeObject* V_0 = NULL;
-	uint8_t V_1 = 0x0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:240>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___0_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:241>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_2 = ___0_bindData;
-		uint8_t L_3 = L_2->___StateCount;
-		V_1 = L_3;
-		uint8_t L_4 = V_1;
-		switch (L_4)
-		{
-			case 0:
-			{
-				goto IL_0025;
-			}
-			case 1:
-			{
-				goto IL_0039;
-			}
-			case 2:
-			{
-				goto IL_0053;
-			}
-			case 3:
-			{
-				goto IL_0073;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22** L_5;
-		L_5 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_m295930FB97CF0D41A30F3E8C9F624793D5B27FFB_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 45));
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_6 = *((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22**)L_5);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_7 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_7);
-		NullCheck(L_6);
-		Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_inline(L_6, L_8, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 48));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		return;
-	}
-
-IL_0039:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3** L_9;
-		L_9 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3_mAD191420EDBC8C8FBCA5A1B3D4A0AD0948AF4B90_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 49));
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* L_10 = *((Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3**)L_9);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_11 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_12 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_11);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_13 = ___0_bindData;
-		RuntimeObject* L_14 = L_13->___State0;
-		NullCheck(L_10);
-		Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_inline(L_10, L_12, L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 52));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		return;
-	}
-
-IL_0053:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA** L_15;
-		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA_m460423BDA437B7EF990381DEC752A22431B354D8_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 53));
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* L_16 = *((Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA**)L_15);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_17 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_18 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_17);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___0_bindData;
-		RuntimeObject* L_20 = L_19->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___0_bindData;
-		RuntimeObject* L_22 = L_21->___State1;
-		NullCheck(L_16);
-		Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_inline(L_16, L_18, L_20, L_22, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 56));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		return;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:246>
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4** L_23;
-		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4_mC6B512170AB2DD6EAE2B8BAF3665D5B63B5A1D95_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 57));
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* L_24 = *((Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4**)L_23);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_25 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_26 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_25);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_27 = ___0_bindData;
-		RuntimeObject* L_28 = L_27->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_29 = ___0_bindData;
-		RuntimeObject* L_30 = L_29->___State1;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_31 = ___0_bindData;
-		RuntimeObject* L_32 = L_31->___State2;
-		NullCheck(L_24);
-		Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_inline(L_24, L_26, L_28, L_30, L_32, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 60));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:248>
-		return;
-	}
-}
-// Method Definition Index: 67788
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0FD16C5ABA45E723E61DC173D0B6F378B19045A8_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:332>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_2;
-		L_2 = SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline(L_0, L_1, NULL);
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:333>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_3 = __this->___sparseIndexLookup;
-		int32_t L_4 = ___0_index;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_5 = V_0;
-		NullCheck(L_3);
-		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:334>
-		int32_t L_6 = ___0_index;
-		__this->___tail = ((int32_t)il2cpp_codegen_add(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:335>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:336>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:337>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:338>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:339>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:340>
-		il2cpp_codegen_initobj((&V_1), sizeof(MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375));
-		int32_t L_7;
-		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_0), NULL);
-		(&V_1)->___Index = L_7;
-		int32_t L_8;
-		L_8 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_0), NULL);
-		(&V_1)->___Version = L_8;
-		int32_t L_9;
-		L_9 = MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
-		(&V_1)->___StorageId = L_9;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = V_1;
-		return L_10;
-	}
-}
-// Method Definition Index: 33264
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject** L_0 = ___0_from;
-		return (RuntimeObject**)(L_0);
-	}
-}
-// Method Definition Index: 12415
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_gshared_inline (Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_obj, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 12417
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_gshared_inline (Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 12419
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_gshared_inline (Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 12421
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_gshared_inline (Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 68073
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m54559EBE07E0675CBFB45A1374334B68F3CD9716_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:146>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 68075
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_m81F4FA2F9BD1778EECD2C38D7A02F68AC97A0321_gshared_inline (MotionBuilder_3_t59D60474B1C6E668F0B26E98C7A25E717134EC2E* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:154>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 67756
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m7CC99E66B0C014407617FCEE464D922DE0B99746_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:63>
-		int32_t L_0 = __this->___U3CIdU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67789
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m5B836DA3F962DAEFF1F911A9F65A921A5D44739F_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_outputPtr, const RuntimeMethod* method) 
-{
-	uint8_t V_0 = 0x0;
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:346>
-		int32_t L_0 = __this->___customEaseCount;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_1 = __this->___coreArray;
-		int32_t L_2 = ___0_denseIndex;
-		NullCheck(L_1);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_3 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2)))->___Parameters);
-		int32_t L_4 = L_3->___Ease;
-		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)31)))))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:348>
-		int32_t L_5 = __this->___customEaseCount;
-		__this->___customEaseCount = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
-	}
-
-IL_0031:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:350>
-		int32_t L_6 = __this->___tail;
-		__this->___tail = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:353>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		int32_t L_8 = ___0_denseIndex;
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_9 = __this->___coreArray;
-		int32_t L_10 = __this->___tail;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		NullCheck(L_7);
-		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399)L_12);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:354>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = __this->___tail;
-		NullCheck(L_13);
-		il2cpp_codegen_initobj(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14))), sizeof(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:355>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_15 = __this->___valuesArray;
-		int32_t L_16 = ___0_denseIndex;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_17 = __this->___valuesArray;
-		int32_t L_18 = __this->___tail;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		NullCheck(L_15);
-		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107)L_20);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:356>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_21 = __this->___valuesArray;
-		int32_t L_22 = __this->___tail;
-		NullCheck(L_21);
-		il2cpp_codegen_initobj(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), sizeof(MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:357>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_23 = __this->___optionsArray;
-		int32_t L_24 = ___0_denseIndex;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_25 = __this->___optionsArray;
-		int32_t L_26 = __this->___tail;
-		NullCheck(L_25);
-		int32_t L_27 = L_26;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
-		NullCheck(L_23);
-		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_28);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:358>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_29 = __this->___optionsArray;
-		int32_t L_30 = __this->___tail;
-		NullCheck(L_29);
-		il2cpp_codegen_initobj(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:359>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_31 = __this->___bindingArray;
-		int32_t L_32 = ___0_denseIndex;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_33 = __this->___bindingArray;
-		int32_t L_34 = __this->___tail;
-		NullCheck(L_33);
-		int32_t L_35 = L_34;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
-		NullCheck(L_31);
-		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_36);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:360>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
-		int32_t L_38 = __this->___tail;
-		NullCheck(L_37);
-		il2cpp_codegen_initobj(((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38))), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:361>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
-		int32_t L_40 = ___0_denseIndex;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_41 = __this->___callbackArray;
-		int32_t L_42 = __this->___tail;
-		NullCheck(L_41);
-		int32_t L_43 = L_42;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
-		NullCheck(L_39);
-		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_44);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:362>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_45 = __this->___callbackArray;
-		int32_t L_46 = __this->___tail;
-		NullCheck(L_45);
-		il2cpp_codegen_initobj(((L_45)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_46))), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:363>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___dispatchFlagsArray;
-		int32_t L_48 = __this->___tail;
-		NullCheck(L_47);
-		int32_t L_49 = L_48;
-		uint8_t L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
-		V_0 = L_50;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:364>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___dispatchFlagsArray;
-		int32_t L_52 = ___0_denseIndex;
-		uint8_t L_53 = V_0;
-		NullCheck(L_51);
-		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(L_52), (uint8_t)L_53);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:365>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = __this->___dispatchFlagsArray;
-		int32_t L_55 = __this->___tail;
-		NullCheck(L_54);
-		(L_54)->SetAt(static_cast<il2cpp_array_size_t>(L_55), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:366>
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_56 = ___1_outputPtr;
-		if ((((intptr_t)L_56) == ((intptr_t)((uintptr_t)0))))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		int32_t L_57 = ___0_denseIndex;
-		int32_t L_58 = __this->___tail;
-		if ((((int32_t)L_57) == ((int32_t)L_58)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		uint8_t L_59 = V_0;
-		if (!((int32_t)((int32_t)L_59&4)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:368>
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_60 = ___1_outputPtr;
-		int32_t L_61 = ___0_denseIndex;
-		uint32_t L_62 = sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_63 = ___1_outputPtr;
-		int32_t L_64 = __this->___tail;
-		uint32_t L_65 = sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F);
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_66 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)((Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_64), (int32_t)L_65)))));
-		*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)((Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_61), (int32_t)L_62)))) = L_66;
-	}
-
-IL_01a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:372>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_67 = __this->___sparseIndexLookup;
-		int32_t L_68 = ___0_denseIndex;
-		NullCheck(L_67);
-		int32_t L_69 = L_68;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
-		V_1 = L_70;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:373>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_71 = __this->___sparseIndexLookup;
-		int32_t L_72 = ___0_denseIndex;
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_73 = __this->___sparseIndexLookup;
-		int32_t L_74 = __this->___tail;
-		NullCheck(L_73);
-		int32_t L_75 = L_74;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_76 = (L_73)->GetAt(static_cast<il2cpp_array_size_t>(L_75));
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_77 = L_76;
-		V_3 = L_77;
-		NullCheck(L_71);
-		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(L_72), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_77);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_78 = V_3;
-		V_2 = L_78;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:374>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_79 = __this->___sparseIndexLookup;
-		int32_t L_80 = __this->___tail;
-		NullCheck(L_79);
-		il2cpp_codegen_initobj(((L_79)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_80))), sizeof(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:377>
-		int32_t L_81;
-		L_81 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_2), NULL);
-		if (!L_81)
-		{
-			goto IL_0206;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:379>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_82 = __this->___sparseSetCore;
-		int32_t L_83;
-		L_83 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_2), NULL);
-		NullCheck(L_82);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_84;
-		L_84 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_82, L_83, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:380>
-		int32_t L_85 = ___0_denseIndex;
-		L_84->___DenseIndex = L_85;
-	}
-
-IL_0206:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:384>
-		int32_t L_86;
-		L_86 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_1), NULL);
-		if (!L_86)
-		{
-			goto IL_021b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:386>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_87 = __this->___sparseSetCore;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_88 = V_1;
-		NullCheck(L_87);
-		SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline(L_87, L_88, NULL);
-	}
-
-IL_021b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:388>
-		return;
-	}
-}
-// Method Definition Index: 67810
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:804>
-		int32_t L_0 = ___0_denseIndex;
-		if ((((int32_t)L_0) < ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_denseIndex;
-		int32_t L_2 = __this->___tail;
-		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67811
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:810>
-		int32_t L_0 = ___0_version;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_2 = ___1_handle;
-		int32_t L_3 = L_2.___Version;
-		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67802
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F MotionStorage_3_Evaluate_mD51E708251F00E3D9D04D346C69E87756BC64791_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
-{
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* V_0 = NULL;
-	ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:703>
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_0 = __this->___valuesArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		V_0 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:704>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:705>
-		ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* L_2 = (&V_1);
-		il2cpp_codegen_initobj(L_2, sizeof(ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC));
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_3 = V_0;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_4 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&L_3->___Start);
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_5 = V_0;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_6 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&L_5->___End);
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_7 = __this->___optionsArray;
-		int32_t L_8 = ___0_index;
-		NullCheck(L_7);
-		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		double L_9 = ___1_time;
-		(&V_2)->___Time = L_9;
-		float L_10 = ___2_progress;
-		(&V_2)->___Progress = L_10;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_11;
-		L_11 = ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0(L_2, L_4, L_6, ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8))), (&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		return L_11;
-	}
-}
-// Method Definition Index: 67693
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m800CB1663C7CF7B40AD359D14500B6F13B04C9EF_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_value, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* G_B4_0 = NULL;
-	Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* G_B3_0 = NULL;
-	Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* G_B7_0 = NULL;
-	Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* G_B6_0 = NULL;
-	Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* G_B10_0 = NULL;
-	Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* G_B9_0 = NULL;
-	Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* G_B13_0 = NULL;
-	Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* G_B12_0 = NULL;
-	{
-		uint8_t L_0 = ___0_stateCount;
-		switch (L_0)
-		{
-			case 0:
-			{
-				goto IL_0017;
-			}
-			case 1:
-			{
-				goto IL_0034;
-			}
-			case 2:
-			{
-				goto IL_0057;
-			}
-			case 3:
-			{
-				goto IL_0080;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:131>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22** L_2;
-		L_2 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22_m295930FB97CF0D41A30F3E8C9F624793D5B27FFB_inline(L_1, il2cpp_rgctx_method(method->rgctx_data, 0));
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_3 = *((Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22**)L_2);
-		Action_1_t6F23E949C5B7B23A98CD4EE8560AA8A2266BDC22* L_4 = L_3;
-		if (L_4)
-		{
-			G_B4_0 = L_4;
-			goto IL_0028;
-		}
-		G_B3_0 = L_4;
-	}
-	{
-		return;
-	}
-
-IL_0028:
-	{
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_5 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_6 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_5);
-		NullCheck(G_B4_0);
-		Action_1_Invoke_mB242D744D5F7C07844DD56B501228FA7FBA46E52_inline(G_B4_0, L_6, il2cpp_rgctx_method(method->rgctx_data, 5));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:132>
-		return;
-	}
-
-IL_0034:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:134>
-		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3** L_8;
-		L_8 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3_mAD191420EDBC8C8FBCA5A1B3D4A0AD0948AF4B90_inline(L_7, il2cpp_rgctx_method(method->rgctx_data, 6));
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* L_9 = *((Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3**)L_8);
-		Action_2_tA6305A40DF06ED5230D130F9BFFB7DFF81760FF3* L_10 = L_9;
-		if (L_10)
-		{
-			G_B7_0 = L_10;
-			goto IL_0045;
-		}
-		G_B6_0 = L_10;
-	}
-	{
-		return;
-	}
-
-IL_0045:
-	{
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_11 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_12 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_11);
-		RuntimeObject* L_13 = __this->___State0;
-		NullCheck(G_B7_0);
-		Action_2_Invoke_m7F0E35FE552DF7627E75415149F4917DA70B6B44_inline(G_B7_0, L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 9));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:135>
-		return;
-	}
-
-IL_0057:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:137>
-		RuntimeObject** L_14 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA** L_15;
-		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA_m460423BDA437B7EF990381DEC752A22431B354D8_inline(L_14, il2cpp_rgctx_method(method->rgctx_data, 10));
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* L_16 = *((Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA**)L_15);
-		Action_3_tC3DE5F634F36F271504704FB9CB22FFA61C4D0BA* L_17 = L_16;
-		if (L_17)
-		{
-			G_B10_0 = L_17;
-			goto IL_0068;
-		}
-		G_B9_0 = L_17;
-	}
-	{
-		return;
-	}
-
-IL_0068:
-	{
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_18 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_19 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_18);
-		RuntimeObject* L_20 = __this->___State0;
-		RuntimeObject* L_21 = __this->___State1;
-		NullCheck(G_B10_0);
-		Action_3_Invoke_mF68078707AC9B9113F35C8A6AFCB9C85BFC2B125_inline(G_B10_0, L_19, L_20, L_21, il2cpp_rgctx_method(method->rgctx_data, 13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:138>
-		return;
-	}
-
-IL_0080:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:140>
-		RuntimeObject** L_22 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4** L_23;
-		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4_mC6B512170AB2DD6EAE2B8BAF3665D5B63B5A1D95_inline(L_22, il2cpp_rgctx_method(method->rgctx_data, 14));
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* L_24 = *((Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4**)L_23);
-		Action_4_tEB5625E09FE353AE60B4AFB1E21E40B173C047C4* L_25 = L_24;
-		if (L_25)
-		{
-			G_B13_0 = L_25;
-			goto IL_0091;
-		}
-		G_B12_0 = L_25;
-	}
-	{
-		return;
-	}
-
-IL_0091:
-	{
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_26 = ___1_value;
-		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_27 = (*(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)L_26);
-		RuntimeObject* L_28 = __this->___State0;
-		RuntimeObject* L_29 = __this->___State1;
-		RuntimeObject* L_30 = __this->___State2;
-		NullCheck(G_B13_0);
-		Action_4_Invoke_m718B9ADDFAA075722BA7DBA809285812D6179AFF_inline(G_B13_0, L_27, L_28, L_29, L_30, il2cpp_rgctx_method(method->rgctx_data, 17));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:143>
-		return;
-	}
-}
-// Method Definition Index: 12415
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 67808
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6B5222935D4CD316584A5431D5CCA27BA16C5CDE_gshared_inline (MotionStorage_3_t8FF4B549C3C450DA2C2E6D3C30E71C559E4208EC* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_1 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:764>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_mD0E51C48482023ABD0DAB47D43A9924B850D5D65_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0025;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:767>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___DenseIndex;
-		NullCheck(L_7);
-		V_1 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:769>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_10 = V_0;
-		int32_t L_11 = L_10->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_13;
-		L_13 = MotionStorage_3_IsInvalidVersion_m9AFD22FFBC26109E6B2B4531BA6BA2A5CA0B453C_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (L_13)
-		{
-			goto IL_0052;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_14 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_14->___State);
-		uint8_t L_16 = L_15->___Status;
-		if (L_16)
-		{
-			goto IL_0057;
-		}
-	}
-
-IL_0052:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:771>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0057:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:774>
-		bool L_17 = ___1_checkIsInSequence;
-		if (!L_17)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_18 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_18->___State);
-		bool L_20 = L_19->___IsInSequence;
-		if (!L_20)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:776>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-	}
-
-IL_006c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:779>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_21 = V_0;
-		return L_21;
-	}
-}
-// Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	{
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_0 = ___0_array;
-		Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_m9BAC4ED1E302C4ACF321FA2203A7C01FB97B7DFD_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_t29D0E1C5C39DF3CDCE6A0765CEEBB6EC959778A2 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_t29D0E1C5C39DF3CDCE6A0765CEEBB6EC959778A2 L_0 = __this->____pointer;
-		V_0 = L_0;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_tD867A7404578872DBF2409FBD8B5C46DCE7E16D8 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_tD867A7404578872DBF2409FBD8B5C46DCE7E16D8 L_0 = __this->____pointer;
-		V_0 = L_0;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m1141F760D3A80FD05CF080952B7077974A68BFDF_gshared_inline (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_t3CDA7D8671C0675498976E961F2CDF7BFD5A1534 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_t3CDA7D8671C0675498976E961F2CDF7BFD5A1534 L_0 = __this->____pointer;
-		V_0 = L_0;
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 L_0 = __this->____pointer;
-		V_0 = L_0;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	{
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = ___0_array;
-		Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_m3C532E74E0DFE9C2431423895EF8C56A4E5C1459_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_t5DC743E47C50607E6BEBCE9A3616A544F9F57195 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-	}
-	{
-		ByReference_1_t5DC743E47C50607E6BEBCE9A3616A544F9F57195 L_0 = __this->____pointer;
-		V_0 = L_0;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562, (Il2CppByReference*)(&V_0));
-		intptr_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<intptr_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562>();
-		int32_t L_5;
-		L_5 = IntPtr_get_Size_m1FAAA59DA73D7E32BB1AB55DD92A90AFE3251DBE(NULL);
-		SpanHelpers_ClearWithReferences_m9641D8B6DC3AE81B4B0734BBA0E477EF131CD430(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)((int32_t)(L_4/L_5))))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	{
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_0 = ___0_array;
-		Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_m99BE1F21C535A4900E29FD0972E520AC8DC29FFE_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_tE271B1C73D08165229EB3EAFDBE44DC580D89C1A V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-	}
-	{
-		ByReference_1_tE271B1C73D08165229EB3EAFDBE44DC580D89C1A L_0 = __this->____pointer;
-		V_0 = L_0;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092, (Il2CppByReference*)(&V_0));
-		intptr_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<intptr_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092>();
-		int32_t L_5;
-		L_5 = IntPtr_get_Size_m1FAAA59DA73D7E32BB1AB55DD92A90AFE3251DBE(NULL);
-		SpanHelpers_ClearWithReferences_m9641D8B6DC3AE81B4B0734BBA0E477EF131CD430(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)((int32_t)(L_4/L_5))))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_t9C85BCCAAF8C525B6C06B07E922D8D217BE8D6FC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_t9C85BCCAAF8C525B6C06B07E922D8D217BE8D6FC L_0 = __this->____pointer;
-		V_0 = L_0;
-		uint8_t* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(uint8_t, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<uint8_t>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 67759
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mA7BC05ECA787C05477D9CCF22B4BDE337A36A9EC_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = __this->___U3CHasCurveAllocatorU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67760
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m5BD588957BE17D1D457746ABA3E45AD65A879B79_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, bool ___0_value, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = ___0_value;
-		__this->___U3CHasCurveAllocatorU3Ek__BackingField = L_0;
-		return;
-	}
-}
-// Method Definition Index: 33107
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m101CE0564A3E58AAE887013524A02EBE319DDD9C_gshared_inline (NativeArray_1_tFCE42088A0DDF4B7DACB39F75F374DA0692015F5* __this, const RuntimeMethod* method) 
-{
-	{
-		void* L_0 = __this->___m_Buffer;
-		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 MemoryExtensions_AsSpan_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m725EB537E3FDB7767559D5BDD9722BF239B5CF68_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	{
-		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_0 = ___0_array;
-		Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12_m72BDA5F399E99D8545ECCC75278AFA6BD9705B1D_gshared_inline (MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -30771,7 +29642,287 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 68071
+// Method Definition Index: 67478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_0 = ___0_array;
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_1 = *((NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)L_0);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_2 = ___0_array;
+		int32_t L_3 = ___1_minimumCapacity;
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_4 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)(NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
+		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_5 = ___0_array;
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_6 = *((NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)L_5);
+		NullCheck(L_6);
+		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		int32_t L_7 = V_0;
+		int32_t L_8 = ___1_minimumCapacity;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		return;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
+	}
+
+IL_001b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___1_minimumCapacity;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
+		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_12 = ___0_array;
+		int32_t L_13 = V_0;
+		Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 67478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_0 = ___0_array;
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_1 = *((MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)L_0);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_2 = ___0_array;
+		int32_t L_3 = ___1_minimumCapacity;
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_4 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
+		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_5 = ___0_array;
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_6 = *((MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)L_5);
+		NullCheck(L_6);
+		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		int32_t L_7 = V_0;
+		int32_t L_8 = ___1_minimumCapacity;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		return;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
+	}
+
+IL_001b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___1_minimumCapacity;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_12 = ___0_array;
+		int32_t L_13 = V_0;
+		Array_Resize_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_m45618D7E1F43B18775E30C583A982C48E8C953C7(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 67478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_0 = ___0_array;
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_1 = *((MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)L_0);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_2 = ___0_array;
+		int32_t L_3 = ___1_minimumCapacity;
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_4 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
+		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_5 = ___0_array;
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_6 = *((MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)L_5);
+		NullCheck(L_6);
+		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		int32_t L_7 = V_0;
+		int32_t L_8 = ___1_minimumCapacity;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		return;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
+	}
+
+IL_001b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___1_minimumCapacity;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_12 = ___0_array;
+		int32_t L_13 = V_0;
+		Array_Resize_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mD6664877EDE9488D7BBF94503EA713FB7F501605(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 67478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_0 = ___0_array;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = *((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)L_0);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_2 = ___0_array;
+		int32_t L_3 = ___1_minimumCapacity;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
+		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_5 = ___0_array;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = *((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)L_5);
+		NullCheck(L_6);
+		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		int32_t L_7 = V_0;
+		int32_t L_8 = ___1_minimumCapacity;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		return;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
+	}
+
+IL_001b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___1_minimumCapacity;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_12 = ___0_array;
+		int32_t L_13 = V_0;
+		Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 68005
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_m5620E65FF603644F44EC9E3C0F679CAE437C7D29_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method) 
 {
 	{
@@ -30780,7 +29931,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m168EDB8C36038A0DDEA34FD68EAF52250BB21AFE_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 V_0;
@@ -30968,7 +30119,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3B28BCDE023F6DE09F4859E1298097E204EDBF6F_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -30993,7 +30144,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 68083
+// Method Definition Index: 68017
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m550B72D0F29F1D3EF64784E68634E2585EFD53B6_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_tD5A42E8E624375EF3D5235C547F1F928781236B6* V_0 = NULL;
@@ -31035,7 +30186,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m6C2D2F215923251DAE50BEEB647151CD775700EA_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -31066,7 +30217,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 68077
+// Method Definition Index: 68011
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m5F5AF346671F7CD5A7BEE4ABE60B714AD85FDFE3_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31075,7 +30226,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m3E19AA55B1B61198BAAFC7CD75A725B32FA73C85_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, double* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -31182,7 +30333,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_mE72298D5E1B60BA443B5CB15413612F8A55B9CB2_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -31226,6 +30377,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_10;
 	}
 }
+// Method Definition Index: 33264
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject** L_0 = ___0_from;
+		return (RuntimeObject**)(L_0);
+	}
+}
 // Method Definition Index: 12415
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m08431FD4B0BCAF1FBC20007E2A950F0259A0A59A_gshared_inline (Action_1_t981ADB3D546655C41CBF61B0CB6DC0A30B7BB98A* __this, double ___0_obj, const RuntimeMethod* method) 
 {
@@ -31250,7 +30409,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m9DC74AB3885
 	typedef void (*FunctionPointerType) (RuntimeObject*, double, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 68073
+// Method Definition Index: 68007
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m9D922095CE295064A5C7D42636D6EF45229A7C88_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31259,7 +30418,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOn
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 68075
+// Method Definition Index: 68009
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_m2585E7764C255C8BF6D9C0D2E03C76D33F24CB90_gshared_inline (MotionBuilder_3_t51D0E40B2B48550C67BAEF8791FEEBA19B626E49* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31268,7 +30427,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValu
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m159622E58C6E58795C1B7F8EEEDC2CE445D31A06_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31277,7 +30436,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m1
 		return L_0;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m77C4859AB2911C87F7FEDA3642C13F2E6C1D324E_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_denseIndex, double* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -31517,7 +30676,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m31DED43A4DCBD7A2D672E9BFC8D8D5DF5DD580D1_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -31539,7 +30698,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mB3FE26BA1D1E211069E4E4BB6A6C4CC8831101CB_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -31562,7 +30721,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double MotionStorage_3_Evaluate_mD044EF92F993B24EA20FBCC98E3731423D8CCFD2_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* V_0 = NULL;
@@ -31597,7 +30756,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double MotionStorage_3_Evaluate_m
 		return L_11;
 	}
 }
-// Method Definition Index: 67693
+// Method Definition Index: 67627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_m3505D925FBEBD7082CBE6CB85DA306A769092C89_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, double* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -31757,7 +30916,13 @@ IL_0091:
 		return;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 12415
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 67742
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_mF566652521F81A4181A2BF7D38EC67885894ECA9_gshared_inline (MotionStorage_3_t2738EC5AA598CE4D5B50AC4F828A707A5C72ABCD* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -31852,6 +31017,66 @@ IL_006c:
 		return L_21;
 	}
 }
+// Method Definition Index: 13530
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_0 = ___0_array;
+		Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Span_1__ctor_m9BAC4ED1E302C4ACF321FA2203A7C01FB97B7DFD_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
+		return L_1;
+	}
+}
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_t29D0E1C5C39DF3CDCE6A0765CEEBB6EC959778A2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		goto IL_0034;
+	}
+
+IL_0034:
+	{
+		ByReference_1_t29D0E1C5C39DF3CDCE6A0765CEEBB6EC959778A2 L_0 = __this->____pointer;
+		V_0 = L_0;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC, (Il2CppByReference*)(&V_0));
+		uint8_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC>();
+		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_tD867A7404578872DBF2409FBD8B5C46DCE7E16D8 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		goto IL_0034;
+	}
+
+IL_0034:
+	{
+		ByReference_1_tD867A7404578872DBF2409FBD8B5C46DCE7E16D8 L_0 = __this->____pointer;
+		V_0 = L_0;
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399, (Il2CppByReference*)(&V_0));
+		uint8_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399>();
+		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
+		return;
+	}
+}
 // Method Definition Index: 13818
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m05D9D8E3F4E8A5083004799767E9894C850B858D_gshared_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, const RuntimeMethod* method) 
 {
@@ -31876,7 +31101,125 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		goto IL_0034;
+	}
+
+IL_0034:
+	{
+		ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 L_0 = __this->____pointer;
+		V_0 = L_0;
+		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13, (Il2CppByReference*)(&V_0));
+		uint8_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13>();
+		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 13530
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = ___0_array;
+		Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Span_1__ctor_m3C532E74E0DFE9C2431423895EF8C56A4E5C1459_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
+		return L_1;
+	}
+}
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_t5DC743E47C50607E6BEBCE9A3616A544F9F57195 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+	}
+	{
+		ByReference_1_t5DC743E47C50607E6BEBCE9A3616A544F9F57195 L_0 = __this->____pointer;
+		V_0 = L_0;
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562, (Il2CppByReference*)(&V_0));
+		intptr_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<intptr_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562>();
+		int32_t L_5;
+		L_5 = IntPtr_get_Size_m1FAAA59DA73D7E32BB1AB55DD92A90AFE3251DBE(NULL);
+		SpanHelpers_ClearWithReferences_m9641D8B6DC3AE81B4B0734BBA0E477EF131CD430(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)((int32_t)(L_4/L_5))))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 13530
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_0 = ___0_array;
+		Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Span_1__ctor_m99BE1F21C535A4900E29FD0972E520AC8DC29FFE_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
+		return L_1;
+	}
+}
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_tE271B1C73D08165229EB3EAFDBE44DC580D89C1A V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+	}
+	{
+		ByReference_1_tE271B1C73D08165229EB3EAFDBE44DC580D89C1A L_0 = __this->____pointer;
+		V_0 = L_0;
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092, (Il2CppByReference*)(&V_0));
+		intptr_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<intptr_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092>();
+		int32_t L_5;
+		L_5 = IntPtr_get_Size_m1FAAA59DA73D7E32BB1AB55DD92A90AFE3251DBE(NULL);
+		SpanHelpers_ClearWithReferences_m9641D8B6DC3AE81B4B0734BBA0E477EF131CD430(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)((int32_t)(L_4/L_5))))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_t9C85BCCAAF8C525B6C06B07E922D8D217BE8D6FC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		goto IL_0034;
+	}
+
+IL_0034:
+	{
+		ByReference_1_t9C85BCCAAF8C525B6C06B07E922D8D217BE8D6FC L_0 = __this->____pointer;
+		V_0 = L_0;
+		uint8_t* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(uint8_t, (Il2CppByReference*)(&V_0));
+		uint8_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<uint8_t>();
+		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 67693
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m5244E817526A9D7B588DEC797DE43748CC2191F9_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31885,7 +31228,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurve
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_mE033CC5CB079C53A2C190627DF24D104A107D5AF_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -31927,7 +31270,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tACEA1FD9ABC555BB00CE524D7
 		return L_1;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB_m90A038BD1C7159ABA80452958269F8BA1724068F_gshared_inline (MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -31997,7 +31340,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisStringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7_m674FF5DCC6FE9824D23EFBEA61D754313B2BA8EC_gshared_inline (StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32067,7 +31410,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 68071
+// Method Definition Index: 68005
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_m66131398122E54CBCF8B9E7334EAF5F62B5DEF0D_gshared_inline (MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32076,7 +31419,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_mDF18BEC0FACC030999BE0B58D7B980ED12D1ACF1_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB V_0;
@@ -32265,7 +31608,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3AD699F0D3BA2B7CA40181790764CF8A64E50DAC_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -32290,7 +31633,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 68083
+// Method Definition Index: 68017
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m3E7485F964E0E4DA3F97655E5E369B9780E9AF8D_gshared_inline (MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* __this, MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_tC55C98C59E4C1F61E0F9307110A0E759AA393AC5* V_0 = NULL;
@@ -32332,7 +31675,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m4977F8FF3638F4BABA5A4A5466A03E2EDD36B4C7_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -32363,7 +31706,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 68077
+// Method Definition Index: 68011
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_mCC9DD6AB330D03A8A0F65532D8C8F6A7AC86956E_gshared_inline (MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32372,7 +31715,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m9919B0E4DF096573BA71707420C4C94FD3B10766_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -32479,7 +31822,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m8C5462E1787AB11F3DE633489D4F96BD95C005B7_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -32547,7 +31890,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_mADDB7DEFBE3
 	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 68073
+// Method Definition Index: 68007
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_mB60619829D9363A35D3F0422BB85F159438DDD26_gshared_inline (MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32556,7 +31899,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOn
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 68075
+// Method Definition Index: 68009
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mB8BC1E302DB0EB2B7681B66F9F2019E12547B405_gshared_inline (MotionBuilder_3_tB8A26F7095D3093E0B4BA36F9E72BD4FD99F39C7* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32565,7 +31908,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValu
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m16CD0037C594BF3938AFC937CE9EBAA6E2F8DCBD_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32574,7 +31917,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m1
 		return L_0;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m2179FA2C21B524CD5EEBAAABD73FB6F24D032C97_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_denseIndex, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -32814,7 +32157,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m7ADC0AF576FB7CB92F4C5D771E400725652F6DE7_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -32836,7 +32179,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m9229011691189F1E97D341DAA8476F6BC4C6A442_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -32859,7 +32202,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952 MotionStorage_3_Evaluate_mCC769F66B37F665AB96365CC3C18F89BD9B1BD61_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB* V_0 = NULL;
@@ -32894,7 +32237,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString128Bytes_tEBC488E0CC30
 		return L_11;
 	}
 }
-// Method Definition Index: 67693
+// Method Definition Index: 67627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisFixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952_m8523480F287813EB98C8EC9FAD58228E72D123C6_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, FixedString128Bytes_tEBC488E0CC30C6D842951A4E6F09AC58677F1952* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -33054,7 +32397,7 @@ IL_0091:
 		return;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m57ADB672A86C21323A74A8CB6845982751E51FDF_gshared_inline (MotionStorage_3_tBEB8148A5A6DE252D9FD3CBF05746CB7EA56D2F6* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -33197,7 +32540,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mF912F10FD30B9418A236F333CE125E0303FD1838_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33206,7 +32549,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurve
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m3EFA7F05527492BCD279B53417DAA7FCF2FA7A8B_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -33236,7 +32579,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t02EB56AB6F390FF5F88AABEEF
 		return L_1;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18_m245D8CFD3428A3101EEF0BE424EDC1A7131F72D2_gshared_inline (MotionValues_1U5BU5D_tFF6967FFF4C4923A49A7C02A48BC1D819574DCB1** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -33306,7 +32649,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 68071
+// Method Definition Index: 68005
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mE48B433522262910092D649C15E175781860FD2E_gshared_inline (MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33315,7 +32658,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m95B68AE86C324DDCF32BD57C87D115C4A593B140_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18 V_0;
@@ -33504,7 +32847,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m65CB25A884730E181D265808F9AC031AD4FA9533_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -33529,7 +32872,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 68083
+// Method Definition Index: 68017
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_mE4AC6D0A4CBC5A85E646AF9949BB54926000B66B_gshared_inline (MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* __this, MotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_tB448E2E08CE09B6EF26757C85E35C0BFCE0355F5* V_0 = NULL;
@@ -33571,7 +32914,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mE838A66DDF214C2840EB82C7E34A9B587640015E_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -33602,7 +32945,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 68077
+// Method Definition Index: 68011
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_mCD3FD4AFA12F4E101DE07C24982789AD1AE8B9BF_gshared_inline (MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33611,7 +32954,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m4E4D737F4C36D42274978137D8484CA081BA3E9E_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -33718,7 +33061,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0C361ABE17DF3B582A612FC9BD3B1395640C805F_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -33786,7 +33129,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m71AE3584EA4
 	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 68073
+// Method Definition Index: 68007
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m4F22374417BCA13EE1DCAEDFFF14FED13A43EFC2_gshared_inline (MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33795,7 +33138,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOn
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 68075
+// Method Definition Index: 68009
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mE9233078E7DFBBAB714DABF40EF5ADCD3E44894E_gshared_inline (MotionBuilder_3_t3C4522D09B9C63D8A37FB6709467F9C9320C2077* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33804,7 +33147,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValu
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m61120DD8B511BDAC7573082EBAE99090805CAD63_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, const RuntimeMethod* method) 
 {
 	{
@@ -33813,7 +33156,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m6
 		return L_0;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m2D4E4A3532C9309EA6FE0F47E21BD602711520B5_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_denseIndex, FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -34053,7 +33396,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_mCAEAE2E94CD20158635A90FA6694FECD000BA312_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -34075,7 +33418,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mC225EB5FC7F50D663C392579B4EEE29FEF6B1282_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -34098,7 +33441,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824 MotionStorage_3_Evaluate_mED22AF3E66D55E60BE1164B2700919EC1AAFCE94_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_t5D5B1B2112EF87ACA5859F22A1396DD717848E18* V_0 = NULL;
@@ -34133,7 +33476,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString32Bytes_t0FB200DC48282
 		return L_11;
 	}
 }
-// Method Definition Index: 67693
+// Method Definition Index: 67627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisFixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824_mC60B939B3613D325957857A72F7265DDBC6F693B_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, FixedString32Bytes_t0FB200DC482825CC1EF24B4640201CC039631824* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -34293,7 +33636,7 @@ IL_0091:
 		return;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_mC69C1FB2206F3A89F37B92453BF3DD2F66E2F537_gshared_inline (MotionStorage_3_tB364C254655749D5A303ADF34D4137626C5ED470* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -34412,7 +33755,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m39FA5777F053965E543B30DA69FACEE13CD9E512_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -34421,7 +33764,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurve
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m788929A70247171DE40F51EC95FB91D1A6710AFA_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -34451,7 +33794,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t9441258996DBEDBCCE7037315
 		return L_1;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098_mF6D4D484D2167DFF7D7ECCC2F6176816FF55EFBF_gshared_inline (MotionValues_1U5BU5D_tDEC2BD3562A16A012F184EA11EEEC28C3431085F** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -34521,7 +33864,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 68071
+// Method Definition Index: 68005
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mFEB693F9F0D4329749AEB5BA30A06E4A2D9A9086_gshared_inline (MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -34530,7 +33873,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfi
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m5A7EDEFBC12B94CAA69C0A731325045236159FDB_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098 V_0;
@@ -34719,7 +34062,7 @@ IL_0116:
 		return L_57;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m5213DEA0B592862B3103F7406E5D8639A82D4107_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -34744,7 +34087,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 68083
+// Method Definition Index: 68017
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m108B5BDBDDF729268403876AAA81D2C83D7756CC_gshared_inline (MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* __this, MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098* ___0_values, const RuntimeMethod* method) 
 {
 	InlineValues_tB72F1E05152BA611C5027E90EB736C33421A55DF* V_0 = NULL;
@@ -34786,7 +34129,7 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m7D6576D0E805CB805227BF6B50320A1062292685_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -34817,7 +34160,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166
 		return L_11;
 	}
 }
-// Method Definition Index: 68077
+// Method Definition Index: 68011
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_mCFBF9D7665E5397F5432CF320FC844A8C4E8403B_gshared_inline (MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -34826,7 +34169,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_Immediat
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_mDCA8D4A2FCE08DAB0114AC21AA201D19926F7C53_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21* ___1_value, const RuntimeMethod* method) 
 {
 	RuntimeObject* V_0 = NULL;
@@ -34933,7 +34276,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m0D02EE00355429C481DF7252ECF9F7284BEE3021_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -35001,7 +34344,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m8174114424E
 	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 68073
+// Method Definition Index: 68007
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m836A7C5C4D28978547CC1459CE616F9C11B32B85_gshared_inline (MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -35010,7 +34353,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOn
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 68075
+// Method Definition Index: 68009
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mE0D4B59DAA1325140BB5A7FE121320B9F646B8CF_gshared_inline (MotionBuilder_3_tA0484AD97C76B26F11E8E77B4C905578F595938E* __this, const RuntimeMethod* method) 
 {
 	{
@@ -35019,7 +34362,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValu
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mD714F003C52B3D02A59486C5C0AD6EF98F3BCF3E_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, const RuntimeMethod* method) 
 {
 	{
@@ -35028,7 +34371,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mD
 		return L_0;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_mA39E9A40BED1E2F199E13CE79BAF3983759A7F6A_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_denseIndex, FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -35268,7 +34611,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m1CCAA0741383938E116BEC3271A0026BDEE710BC_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -35290,7 +34633,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_m302A2AE68579D0467E68A50AF803E0715662C50E_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -35313,7 +34656,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21 MotionStorage_3_Evaluate_m0AE73AFE277189DDCB512B420514003863BF0934_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
 {
 	MotionValues_1_tE550DEBA8560C03A5B5092C910044ABA037F4098* V_0 = NULL;
@@ -35348,7 +34691,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString4096Bytes_t0F6BC703C74
 		return L_11;
 	}
 }
-// Method Definition Index: 67693
+// Method Definition Index: 67627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisFixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21_m43FA00C9AD78DDF8A6C5801EA48E3F67510E1487_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, FixedString4096Bytes_t0F6BC703C749C343D1A18E09973BEE0AF0CDFC21* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -35508,7 +34851,7 @@ IL_0091:
 		return;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m82D257D8EE21AD3A6316180672C2FE63B5F0EC05_gshared_inline (MotionStorage_3_t0F46D4C08D16021D80D7E637FBF963ADB9694452* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -35627,13 +34970,1228 @@ IL_0034:
 		return;
 	}
 }
+// Method Definition Index: 67693
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mF9F0C7D78155732D9EEBD0FDFB0CBCE285949A6E_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
+		bool L_0 = __this->___U3CHasCurveAllocatorU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 67694
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m4A2A5CF976CE2D8577F72EEF5C1BBDAB5099EABF_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
+		bool L_0 = ___0_value;
+		__this->___U3CHasCurveAllocatorU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 33107
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mD1FD81B92F92C8D521883438F8C9173AE07A248E_gshared_inline (NativeArray_1_t1864D78BA2DD264CF10C4F534C4A53B8D45EDFC3* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 13530
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D MemoryExtensions_AsSpan_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m4DB24EF13F815816599C7E01A747F008218876F1_gshared_inline (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___0_array, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_0 = ___0_array;
+		Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Span_1__ctor_m79CC7FD9EDD5D98EDFC0A2E4B9FED7798D4F89E0_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
+		return L_1;
+	}
+}
+// Method Definition Index: 67478
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m0C5D84AE7B4E852F7399E71968E3DEC628AC3C18_gshared_inline (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	int32_t V_0 = 0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** L_0 = ___0_array;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_1 = *((MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A**)L_0);
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** L_2 = ___0_array;
+		int32_t L_3 = ___1_minimumCapacity;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_4 = (MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A*)(MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
+		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** L_5 = ___0_array;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_6 = *((MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A**)L_5);
+		NullCheck(L_6);
+		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		int32_t L_7 = V_0;
+		int32_t L_8 = ___1_minimumCapacity;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
+		return;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
+	}
+
+IL_001b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___1_minimumCapacity;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A** L_12 = ___0_array;
+		int32_t L_13 = V_0;
+		Array_Resize_TisMotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5_m36A666798A179D657A37C42A6804E2D375439E45(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 68005
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_mD60D3CE2F04C6C39FEB93E577D5685F9F6885975_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:138>
+		uint8_t L_0 = __this->___flags;
+		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
+	}
+}
+// Method Definition Index: 67717
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m1C3B3D33CDE9DB25A8961C316C328C70CBBD6722_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
+{
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	int32_t V_3 = 0;
+	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_4 = NULL;
+	int32_t V_5 = 0;
+	FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:194>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___1_bindData;
+		RuntimeObject* L_1 = L_0->___UpdateAction;
+		if (L_1)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:196>
+		int32_t L_2 = __this->___tail;
+		V_5 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:197>
+		int32_t L_3 = V_5;
+		MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_inline(__this, ((int32_t)il2cpp_codegen_add(L_3, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:198>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_4 = ___0_builder;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_5 = __this->___valuesArray;
+		int32_t L_6 = V_5;
+		NullCheck(L_5);
+		MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_inline(L_4, ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:199>
+		int32_t L_7 = V_5;
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_8 = ___0_builder;
+		float L_9 = L_8->___Duration;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10;
+		L_10 = MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_inline(__this, L_7, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
+		return L_10;
+	}
+
+IL_003c:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:202>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_11 = ___0_builder;
+		MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_inline(L_11, (&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:203>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_12 = ___0_builder;
+		float L_13 = L_12->___Duration;
+		V_1 = L_13;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:204>
+		il2cpp_codegen_initobj((&V_2), sizeof(StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:205>
+		MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* L_14 = ___0_builder;
+		bool L_15;
+		L_15 = MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_inline(L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
+		if (!L_15)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:207>
+		FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C* L_16 = (&V_7);
+		il2cpp_codegen_initobj(L_16, sizeof(FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C));
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_17 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&(&V_0)->___Start);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_18 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&(&V_0)->___End);
+		MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* L_19 = (&V_8);
+		il2cpp_codegen_initobj(L_19, sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_20;
+		L_20 = FixedString512BytesMotionAdapter_LitMotion_IMotionAdapterU3CUnity_Collections_FixedString512BytesU2CLitMotion_StringOptionsU3E_Evaluate_mE3ED5A53934BC012C266B801697A7FAEA505124E(L_16, L_17, L_18, (&V_2), L_19, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
+		V_6 = L_20;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:208>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_inline(L_21, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 42));
+	}
+
+IL_0092:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:211>
+		int32_t L_22 = __this->___tail;
+		V_3 = L_22;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:212>
+		int32_t L_23 = V_3;
+		MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_inline(__this, ((int32_t)il2cpp_codegen_add(L_23, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:213>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_24 = __this->___valuesArray;
+		int32_t L_25 = V_3;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 L_26 = V_0;
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5)L_26);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:214>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_27 = __this->___optionsArray;
+		int32_t L_28 = V_3;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_29 = V_2;
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7)L_29);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:215>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_30 = __this->___bindingArray;
+		int32_t L_31 = V_3;
+		NullCheck(L_30);
+		V_4 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:216>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_32 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_33 = ___1_bindData;
+		RuntimeObject* L_34 = L_33->___UpdateAction;
+		L_32->___UpdateAction = L_34;
+		Il2CppCodeGenWriteBarrier((void**)(&L_32->___UpdateAction), (void*)L_34);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_35 = ___1_bindData;
+		RuntimeObject* L_36 = L_35->___State0;
+		if (!L_36)
+		{
+			goto IL_00ec;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_37 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_38 = ___1_bindData;
+		RuntimeObject* L_39 = L_38->___State0;
+		L_37->___State0 = L_39;
+		Il2CppCodeGenWriteBarrier((void**)(&L_37->___State0), (void*)L_39);
+	}
+
+IL_00ec:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_40 = ___1_bindData;
+		RuntimeObject* L_41 = L_40->___State1;
+		if (!L_41)
+		{
+			goto IL_0101;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_42 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_43 = ___1_bindData;
+		RuntimeObject* L_44 = L_43->___State1;
+		L_42->___State1 = L_44;
+		Il2CppCodeGenWriteBarrier((void**)(&L_42->___State1), (void*)L_44);
+	}
+
+IL_0101:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_45 = ___1_bindData;
+		RuntimeObject* L_46 = L_45->___State2;
+		if (!L_46)
+		{
+			goto IL_0116;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_47 = V_4;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
+		RuntimeObject* L_49 = L_48->___State2;
+		L_47->___State2 = L_49;
+		Il2CppCodeGenWriteBarrier((void**)(&L_47->___State2), (void*)L_49);
+	}
+
+IL_0116:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:220>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_50 = __this->___coreArray;
+		int32_t L_51 = V_3;
+		NullCheck(L_50);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_52 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_50)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_51)))->___Parameters);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_53 = ___1_bindData;
+		uint8_t L_54 = L_53->___StateCount;
+		L_52->___BindingMeta = (uint8_t)((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_54)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:222>
+		int32_t L_55 = V_3;
+		float L_56 = V_1;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_57;
+		L_57 = MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_inline(__this, L_55, L_56, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
+		return L_57;
+	}
+}
+// Method Definition Index: 67714
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m3C7503A31E5D2E9F69AD098DD423676FA4095191_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:163>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
+		NullCheck(L_0);
+		int32_t L_1 = ___0_minimumCapacity;
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_0)->max_length))) >= ((int32_t)L_1)))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:164>
+		int32_t L_2 = ___0_minimumCapacity;
+		MotionStorage_3_GrowStorage_mFBDFA767E1C4E91562A15CECFFA163F6E5CF794A(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
+	}
+
+IL_0012:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:165>
+		return;
+	}
+}
+// Method Definition Index: 68017
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m9843918F6C01F0F29D24F32DEE131323A0C0274A_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* ___0_values, const RuntimeMethod* method) 
+{
+	InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74* V_0 = NULL;
+	InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74* V_1 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:213>
+		bool L_0;
+		L_0 = MotionBuilder_3_get_UsesPooledValues_m9DA1B2DCD35989E35CCEE0D1C7AE39EE013D5C34_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		if (!L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:215>
+		PooledValues_t7556EC082A3F607B52E7073CD605D41334FDBD6E* L_1 = __this->___pooledValues;
+		int32_t L_2 = __this->___valuesVersion;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_3 = ___0_values;
+		NullCheck(L_1);
+		PooledValues_Read_m5ACF33537361AD7A4E3F0B491B2226DD0A8F538B(L_1, L_2, L_3, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:216>
+		return;
+	}
+
+IL_001a:
+	{
+		InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74* L_4 = (InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74*)(&__this->___inlineValues);
+		V_1 = L_4;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:219>
+		InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74* L_5 = V_1;
+		V_0 = (InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74*)((uintptr_t)L_5);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:220>
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_6 = ___0_values;
+		InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74* L_7 = V_0;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 L_8 = (*(MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5*)L_7);
+		*(MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5*)L_6 = L_8;
+		V_1 = (InlineValues_tD1C0E76A8D914D91AF53292808B6A8CEFDDABD74*)((uintptr_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:221>
+		return;
+	}
+}
+// Method Definition Index: 67718
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m0D79332513833FBA7C0E93C49F79FBA59B5B824A_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:229>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:230>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_3 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_2->___State);
+		L_3->___Status = (uint8_t)1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:231>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_4 = L_2;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_5 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_4->___Parameters);
+		L_5->___PlaybackSpeed = (1.0f);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:232>
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_6 = L_4;
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_7 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
+		float L_8 = ___1_duration;
+		L_7->___Duration = L_8;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:233>
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_9 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
+		L_9->___Loops = 1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:234>
+		int32_t L_10 = ___0_index;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11;
+		L_11 = MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_inline(__this, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
+		return L_11;
+	}
+}
+// Method Definition Index: 68011
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_mA06F8C0E74C7005CB8F8D00D9922E9857565F01C_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:162>
+		uint8_t L_0 = __this->___flags;
+		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
+	}
+}
+// Method Definition Index: 67719
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m52AF6B69F67903CF4F529DC4861F0D268696A0D3_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	uint8_t V_1 = 0x0;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:240>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___0_bindData;
+		RuntimeObject* L_1 = L_0->___UpdateAction;
+		V_0 = L_1;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:241>
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_2 = ___0_bindData;
+		uint8_t L_3 = L_2->___StateCount;
+		V_1 = L_3;
+		uint8_t L_4 = V_1;
+		switch (L_4)
+		{
+			case 0:
+			{
+				goto IL_0025;
+			}
+			case 1:
+			{
+				goto IL_0039;
+			}
+			case 2:
+			{
+				goto IL_0053;
+			}
+			case 3:
+			{
+				goto IL_0073;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0025:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F** L_5;
+		L_5 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F_mF63A9F5097071DAB38C9F2365EB9CE1D8562BDC2_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 45));
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* L_6 = *((Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F**)L_5);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_7 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_8 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_7);
+		NullCheck(L_6);
+		Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_inline(L_6, L_8, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 48));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
+		return;
+	}
+
+IL_0039:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45** L_9;
+		L_9 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45_m6A8C2621D517264BBD219CF8779BAF17CBCAFB6B_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 49));
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* L_10 = *((Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45**)L_9);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_11 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_12 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_11);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_13 = ___0_bindData;
+		RuntimeObject* L_14 = L_13->___State0;
+		NullCheck(L_10);
+		Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_inline(L_10, L_12, L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 52));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
+		return;
+	}
+
+IL_0053:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA** L_15;
+		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA_m75E16DA7F8E5175A2788FB318FB15A86AC73F6C2_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 53));
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* L_16 = *((Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA**)L_15);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_17 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_18 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_17);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___0_bindData;
+		RuntimeObject* L_20 = L_19->___State0;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___0_bindData;
+		RuntimeObject* L_22 = L_21->___State1;
+		NullCheck(L_16);
+		Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_inline(L_16, L_18, L_20, L_22, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 56));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
+		return;
+	}
+
+IL_0073:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:246>
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281** L_23;
+		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tE95E568F599E88191708BF57FB8664E83EA55281_mA6A8C8657C501206FDD9845989E2E29176CCE1E0_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 57));
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* L_24 = *((Action_4_tE95E568F599E88191708BF57FB8664E83EA55281**)L_23);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_25 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_26 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_25);
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_27 = ___0_bindData;
+		RuntimeObject* L_28 = L_27->___State0;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_29 = ___0_bindData;
+		RuntimeObject* L_30 = L_29->___State1;
+		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_31 = ___0_bindData;
+		RuntimeObject* L_32 = L_31->___State2;
+		NullCheck(L_24);
+		Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_inline(L_24, L_26, L_28, L_30, L_32, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 60));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:248>
+		return;
+	}
+}
+// Method Definition Index: 67722
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m7ACE193B740E661DE05830E41D76E05EB15A1CFD_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:332>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_2;
+		L_2 = SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline(L_0, L_1, NULL);
+		V_0 = L_2;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:333>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_3 = __this->___sparseIndexLookup;
+		int32_t L_4 = ___0_index;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_5 = V_0;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_5);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:334>
+		int32_t L_6 = ___0_index;
+		__this->___tail = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:335>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:336>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:337>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:338>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:339>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:340>
+		il2cpp_codegen_initobj((&V_1), sizeof(MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375));
+		int32_t L_7;
+		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_0), NULL);
+		(&V_1)->___Index = L_7;
+		int32_t L_8;
+		L_8 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_0), NULL);
+		(&V_1)->___Version = L_8;
+		int32_t L_9;
+		L_9 = MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
+		(&V_1)->___StorageId = L_9;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = V_1;
+		return L_10;
+	}
+}
+// Method Definition Index: 12415
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_gshared_inline (Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 12417
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_gshared_inline (Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 12419
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_gshared_inline (Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 12421
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_gshared_inline (Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* __this, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 68007
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_m3542323A8B4C558F0F329277B0B97D42183E83D9_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:146>
+		uint8_t L_0 = __this->___flags;
+		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
+	}
+}
+// Method Definition Index: 68009
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mC45B453DE80C1895691B84B604C810D0E552BEF5_gshared_inline (MotionBuilder_3_t99F4E0CCAE5DBB73925A375FDD89E2C368786FDA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:154>
+		uint8_t L_0 = __this->___flags;
+		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
+	}
+}
+// Method Definition Index: 67690
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m3F531D4B7831807466195A402D51E080E21DD346_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:63>
+		int32_t L_0 = __this->___U3CIdU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 67723
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m1A5CF4B3628A080BDD84FD066E6E1F3A1040F566_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_outputPtr, const RuntimeMethod* method) 
+{
+	uint8_t V_0 = 0x0;
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:346>
+		int32_t L_0 = __this->___customEaseCount;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_1 = __this->___coreArray;
+		int32_t L_2 = ___0_denseIndex;
+		NullCheck(L_1);
+		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_3 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2)))->___Parameters);
+		int32_t L_4 = L_3->___Ease;
+		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)31)))))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:348>
+		int32_t L_5 = __this->___customEaseCount;
+		__this->___customEaseCount = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
+	}
+
+IL_0031:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:350>
+		int32_t L_6 = __this->___tail;
+		__this->___tail = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:353>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
+		int32_t L_8 = ___0_denseIndex;
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_9 = __this->___coreArray;
+		int32_t L_10 = __this->___tail;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399)L_12);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:354>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
+		int32_t L_14 = __this->___tail;
+		NullCheck(L_13);
+		il2cpp_codegen_initobj(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14))), sizeof(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:355>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_15 = __this->___valuesArray;
+		int32_t L_16 = ___0_denseIndex;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_17 = __this->___valuesArray;
+		int32_t L_18 = __this->___tail;
+		NullCheck(L_17);
+		int32_t L_19 = L_18;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5)L_20);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:356>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_21 = __this->___valuesArray;
+		int32_t L_22 = __this->___tail;
+		NullCheck(L_21);
+		il2cpp_codegen_initobj(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), sizeof(MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:357>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_23 = __this->___optionsArray;
+		int32_t L_24 = ___0_denseIndex;
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_25 = __this->___optionsArray;
+		int32_t L_26 = __this->___tail;
+		NullCheck(L_25);
+		int32_t L_27 = L_26;
+		StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		NullCheck(L_23);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7)L_28);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:358>
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_29 = __this->___optionsArray;
+		int32_t L_30 = __this->___tail;
+		NullCheck(L_29);
+		il2cpp_codegen_initobj(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), sizeof(StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:359>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_31 = __this->___bindingArray;
+		int32_t L_32 = ___0_denseIndex;
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_33 = __this->___bindingArray;
+		int32_t L_34 = __this->___tail;
+		NullCheck(L_33);
+		int32_t L_35 = L_34;
+		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
+		NullCheck(L_31);
+		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_36);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:360>
+		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
+		int32_t L_38 = __this->___tail;
+		NullCheck(L_37);
+		il2cpp_codegen_initobj(((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38))), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:361>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
+		int32_t L_40 = ___0_denseIndex;
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_41 = __this->___callbackArray;
+		int32_t L_42 = __this->___tail;
+		NullCheck(L_41);
+		int32_t L_43 = L_42;
+		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
+		NullCheck(L_39);
+		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_44);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:362>
+		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_45 = __this->___callbackArray;
+		int32_t L_46 = __this->___tail;
+		NullCheck(L_45);
+		il2cpp_codegen_initobj(((L_45)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_46))), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:363>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___dispatchFlagsArray;
+		int32_t L_48 = __this->___tail;
+		NullCheck(L_47);
+		int32_t L_49 = L_48;
+		uint8_t L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
+		V_0 = L_50;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:364>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___dispatchFlagsArray;
+		int32_t L_52 = ___0_denseIndex;
+		uint8_t L_53 = V_0;
+		NullCheck(L_51);
+		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(L_52), (uint8_t)L_53);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:365>
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = __this->___dispatchFlagsArray;
+		int32_t L_55 = __this->___tail;
+		NullCheck(L_54);
+		(L_54)->SetAt(static_cast<il2cpp_array_size_t>(L_55), (uint8_t)0);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:366>
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_56 = ___1_outputPtr;
+		if ((((intptr_t)L_56) == ((intptr_t)((uintptr_t)0))))
+		{
+			goto IL_01a0;
+		}
+	}
+	{
+		int32_t L_57 = ___0_denseIndex;
+		int32_t L_58 = __this->___tail;
+		if ((((int32_t)L_57) == ((int32_t)L_58)))
+		{
+			goto IL_01a0;
+		}
+	}
+	{
+		uint8_t L_59 = V_0;
+		if (!((int32_t)((int32_t)L_59&4)))
+		{
+			goto IL_01a0;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:368>
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_60 = ___1_outputPtr;
+		int32_t L_61 = ___0_denseIndex;
+		uint32_t L_62 = sizeof(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_63 = ___1_outputPtr;
+		int32_t L_64 = __this->___tail;
+		uint32_t L_65 = sizeof(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E);
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_66 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)((FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_64), (int32_t)L_65)))));
+		*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)((FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_61), (int32_t)L_62)))) = L_66;
+	}
+
+IL_01a0:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:372>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_67 = __this->___sparseIndexLookup;
+		int32_t L_68 = ___0_denseIndex;
+		NullCheck(L_67);
+		int32_t L_69 = L_68;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
+		V_1 = L_70;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:373>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_71 = __this->___sparseIndexLookup;
+		int32_t L_72 = ___0_denseIndex;
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_73 = __this->___sparseIndexLookup;
+		int32_t L_74 = __this->___tail;
+		NullCheck(L_73);
+		int32_t L_75 = L_74;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_76 = (L_73)->GetAt(static_cast<il2cpp_array_size_t>(L_75));
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_77 = L_76;
+		V_3 = L_77;
+		NullCheck(L_71);
+		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(L_72), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_77);
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_78 = V_3;
+		V_2 = L_78;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:374>
+		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_79 = __this->___sparseIndexLookup;
+		int32_t L_80 = __this->___tail;
+		NullCheck(L_79);
+		il2cpp_codegen_initobj(((L_79)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_80))), sizeof(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:377>
+		int32_t L_81;
+		L_81 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_2), NULL);
+		if (!L_81)
+		{
+			goto IL_0206;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:379>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_82 = __this->___sparseSetCore;
+		int32_t L_83;
+		L_83 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_2), NULL);
+		NullCheck(L_82);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_84;
+		L_84 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_82, L_83, NULL);
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:380>
+		int32_t L_85 = ___0_denseIndex;
+		L_84->___DenseIndex = L_85;
+	}
+
+IL_0206:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:384>
+		int32_t L_86;
+		L_86 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_1), NULL);
+		if (!L_86)
+		{
+			goto IL_021b;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:386>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_87 = __this->___sparseSetCore;
+		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_88 = V_1;
+		NullCheck(L_87);
+		SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline(L_87, L_88, NULL);
+	}
+
+IL_021b:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:388>
+		return;
+	}
+}
+// Method Definition Index: 67744
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:804>
+		int32_t L_0 = ___0_denseIndex;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		int32_t L_1 = ___0_denseIndex;
+		int32_t L_2 = __this->___tail;
+		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0011:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 67745
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:810>
+		int32_t L_0 = ___0_version;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		int32_t L_1 = ___0_version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_2 = ___1_handle;
+		int32_t L_3 = L_2.___Version;
+		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_0011:
+	{
+		return (bool)1;
+	}
+}
+// Method Definition Index: 67736
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E MotionStorage_3_Evaluate_m6DFE679D9FE1CD095F40B416605181653B5B0FA1_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
+{
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* V_0 = NULL;
+	FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:703>
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_0 = __this->___valuesArray;
+		int32_t L_1 = ___0_index;
+		NullCheck(L_0);
+		V_0 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:704>
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:705>
+		FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C* L_2 = (&V_1);
+		il2cpp_codegen_initobj(L_2, sizeof(FixedString512BytesMotionAdapter_tE0926B0F0FCE1F39802A3A7B8E7F6C7E191C023C));
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_3 = V_0;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_4 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&L_3->___Start);
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_5 = V_0;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_6 = (FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)(&L_5->___End);
+		StringOptionsU5BU5D_t876902BE4A32E0A6BE9884169C014E641E6C779C* L_7 = __this->___optionsArray;
+		int32_t L_8 = ___0_index;
+		NullCheck(L_7);
+		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
+		double L_9 = ___1_time;
+		(&V_2)->___Time = L_9;
+		float L_10 = ___2_progress;
+		(&V_2)->___Progress = L_10;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_11;
+		L_11 = FixedString512BytesMotionAdapter_LitMotion_IMotionAdapterU3CUnity_Collections_FixedString512BytesU2CLitMotion_StringOptionsU3E_Evaluate_mE3ED5A53934BC012C266B801697A7FAEA505124E(L_2, L_4, L_6, ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8))), (&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 39));
+		return L_11;
+	}
+}
+// Method Definition Index: 67627
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisFixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E_mF575BEC52EBA258C910ED0C163E039A0C6C71369_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* ___1_value, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* G_B4_0 = NULL;
+	Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* G_B3_0 = NULL;
+	Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* G_B7_0 = NULL;
+	Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* G_B6_0 = NULL;
+	Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* G_B10_0 = NULL;
+	Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* G_B9_0 = NULL;
+	Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* G_B13_0 = NULL;
+	Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* G_B12_0 = NULL;
+	{
+		uint8_t L_0 = ___0_stateCount;
+		switch (L_0)
+		{
+			case 0:
+			{
+				goto IL_0017;
+			}
+			case 1:
+			{
+				goto IL_0034;
+			}
+			case 2:
+			{
+				goto IL_0057;
+			}
+			case 3:
+			{
+				goto IL_0080;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0017:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:131>
+		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___UpdateAction);
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F** L_2;
+		L_2 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F_mF63A9F5097071DAB38C9F2365EB9CE1D8562BDC2_inline(L_1, il2cpp_rgctx_method(method->rgctx_data, 0));
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* L_3 = *((Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F**)L_2);
+		Action_1_tCE80FE2A8AD659C2A003A07919B383CD855B643F* L_4 = L_3;
+		if (L_4)
+		{
+			G_B4_0 = L_4;
+			goto IL_0028;
+		}
+		G_B3_0 = L_4;
+	}
+	{
+		return;
+	}
+
+IL_0028:
+	{
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_5 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_6 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_5);
+		NullCheck(G_B4_0);
+		Action_1_Invoke_m2060EB15B1208A43C4D2BE4D59AF473395B69699_inline(G_B4_0, L_6, il2cpp_rgctx_method(method->rgctx_data, 5));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:132>
+		return;
+	}
+
+IL_0034:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:134>
+		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___UpdateAction);
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45** L_8;
+		L_8 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45_m6A8C2621D517264BBD219CF8779BAF17CBCAFB6B_inline(L_7, il2cpp_rgctx_method(method->rgctx_data, 6));
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* L_9 = *((Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45**)L_8);
+		Action_2_t61CA71EC63C565FB5A59A8A8E52B6C7336CD7A45* L_10 = L_9;
+		if (L_10)
+		{
+			G_B7_0 = L_10;
+			goto IL_0045;
+		}
+		G_B6_0 = L_10;
+	}
+	{
+		return;
+	}
+
+IL_0045:
+	{
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_11 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_12 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_11);
+		RuntimeObject* L_13 = __this->___State0;
+		NullCheck(G_B7_0);
+		Action_2_Invoke_mB62E25D4F8C46C2FBDAF57B31685212265C738AC_inline(G_B7_0, L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 9));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:135>
+		return;
+	}
+
+IL_0057:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:137>
+		RuntimeObject** L_14 = (RuntimeObject**)(&__this->___UpdateAction);
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA** L_15;
+		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA_m75E16DA7F8E5175A2788FB318FB15A86AC73F6C2_inline(L_14, il2cpp_rgctx_method(method->rgctx_data, 10));
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* L_16 = *((Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA**)L_15);
+		Action_3_t40CDF324DF3C2C7E86D872F3E7EC2B746DF449AA* L_17 = L_16;
+		if (L_17)
+		{
+			G_B10_0 = L_17;
+			goto IL_0068;
+		}
+		G_B9_0 = L_17;
+	}
+	{
+		return;
+	}
+
+IL_0068:
+	{
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_18 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_19 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_18);
+		RuntimeObject* L_20 = __this->___State0;
+		RuntimeObject* L_21 = __this->___State1;
+		NullCheck(G_B10_0);
+		Action_3_Invoke_mB8AAC417F7EA787D34A7073D2152929242A172E6_inline(G_B10_0, L_19, L_20, L_21, il2cpp_rgctx_method(method->rgctx_data, 13));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:138>
+		return;
+	}
+
+IL_0080:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:140>
+		RuntimeObject** L_22 = (RuntimeObject**)(&__this->___UpdateAction);
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281** L_23;
+		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tE95E568F599E88191708BF57FB8664E83EA55281_mA6A8C8657C501206FDD9845989E2E29176CCE1E0_inline(L_22, il2cpp_rgctx_method(method->rgctx_data, 14));
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* L_24 = *((Action_4_tE95E568F599E88191708BF57FB8664E83EA55281**)L_23);
+		Action_4_tE95E568F599E88191708BF57FB8664E83EA55281* L_25 = L_24;
+		if (L_25)
+		{
+			G_B13_0 = L_25;
+			goto IL_0091;
+		}
+		G_B12_0 = L_25;
+	}
+	{
+		return;
+	}
+
+IL_0091:
+	{
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E* L_26 = ___1_value;
+		FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E L_27 = (*(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E*)L_26);
+		RuntimeObject* L_28 = __this->___State0;
+		RuntimeObject* L_29 = __this->___State1;
+		RuntimeObject* L_30 = __this->___State2;
+		NullCheck(G_B13_0);
+		Action_4_Invoke_m3906AF427E48ED51F21F94D3862534F6B9A0C246_inline(G_B13_0, L_27, L_28, L_29, L_30, il2cpp_rgctx_method(method->rgctx_data, 17));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:143>
+		return;
+	}
+}
+// Method Definition Index: 67742
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m9EBFAAAD9DA396C2DA811553791B4C54883360C9_gshared_inline (MotionStorage_3_t4DB246BDC18FEC4062FBB41C1CC8052B08BA7D3C* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
+{
+	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
+	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_1 = NULL;
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:764>
+		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
+		int32_t L_2 = L_1.___Index;
+		NullCheck(L_0);
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
+		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
+		int32_t L_5 = L_4->___DenseIndex;
+		bool L_6;
+		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m6A35576392FFFBE6455C92A01697AB67A8E611B3_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
+		if (!L_6)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+	}
+
+IL_0025:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:767>
+		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
+		int32_t L_9 = L_8->___DenseIndex;
+		NullCheck(L_7);
+		V_1 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)));
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:769>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_10 = V_0;
+		int32_t L_11 = L_10->___Version;
+		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
+		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
+		bool L_13;
+		L_13 = MotionStorage_3_IsInvalidVersion_mFF8DB5443306C620943B1B5F1E0E6A7FB6285842_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
+		if (L_13)
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_14 = V_1;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_14->___State);
+		uint8_t L_16 = L_15->___Status;
+		if (L_16)
+		{
+			goto IL_0057;
+		}
+	}
+
+IL_0052:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:771>
+		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
+	}
+
+IL_0057:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:774>
+		bool L_17 = ___1_checkIsInSequence;
+		if (!L_17)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_18 = V_1;
+		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_18->___State);
+		bool L_20 = L_19->___IsInSequence;
+		if (!L_20)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:776>
+		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
+	}
+
+IL_006c:
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:779>
+		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_21 = V_0;
+		return L_21;
+	}
+}
+// Method Definition Index: 13818
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m696B395F487A52FB9696CFAAC0444295CCE98C1C_gshared_inline (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D* __this, const RuntimeMethod* method) 
+{
+	ByReference_1_t511FCCBD7FB6B00257E5DE246FBAD385B7C38099 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		goto IL_0034;
+	}
+
+IL_0034:
+	{
+		ByReference_1_t511FCCBD7FB6B00257E5DE246FBAD385B7C38099 L_0 = __this->____pointer;
+		V_0 = L_0;
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_1;
+		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5, (Il2CppByReference*)(&V_0));
+		uint8_t* L_2;
+		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
+		int32_t L_3 = __this->____length;
+		int32_t L_4;
+		L_4 = il2cpp_unsafe_sizeof<MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5>();
+		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
+		return;
+	}
+}
 // Method Definition Index: 12413
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 67703
+// Method Definition Index: 67637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MotionData_GetEasedValue_mDE2CC8C13F67B1B2D52651726F564695895E9360_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -35681,7 +36239,7 @@ IL_0038:
 		return L_10;
 	}
 }
-// Method Definition Index: 42484
+// Method Definition Index: 42445
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_clamp_m39FE4EA2420B8DF536A1344B16D9E39EF5B7155F_inline (double ___0_valueToClamp, double ___1_lowerBound, double ___2_upperBound, const RuntimeMethod* method) 
 {
 	{
@@ -35752,41 +36310,41 @@ IL_0037:
 	}
 }
 // Method Definition Index: 13812
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m4D353D031745F3903A116227659D7654EB5487FC_gshared_inline (Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76* __this, MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* ___0_array, const RuntimeMethod* method) 
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_gshared_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) 
 {
-	MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107 V_0;
+	MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_0 = ___0_array;
+		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_0 = ___0_array;
 		if (L_0)
 		{
 			goto IL_000b;
 		}
 	}
 	{
-		il2cpp_codegen_initobj(__this, sizeof(Span_1_tFDF976384112CF03D13E3C78CA1F7025D3E6DA76));
+		il2cpp_codegen_initobj(__this, sizeof(Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36));
 		return;
 	}
 
 IL_000b:
 	{
-		il2cpp_codegen_initobj((&V_0), sizeof(MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107));
+		il2cpp_codegen_initobj((&V_0), sizeof(MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12));
 		goto IL_0037;
 	}
 
 IL_0037:
 	{
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_2 = ___0_array;
+		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_2 = ___0_array;
 		NullCheck((RuntimeArray*)L_2);
 		uint8_t* L_3;
 		L_3 = Array_GetRawSzArrayData_m2F8F5B2A381AEF971F12866D9C0A6C4FBA59F6BB_inline((RuntimeArray*)L_2, NULL);
-		MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107* L_4;
-		L_4 = il2cpp_unsafe_as_ref<MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107>(L_3);
-		ByReference_1_t3CDA7D8671C0675498976E961F2CDF7BFD5A1534 L_5;
+		MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* L_4;
+		L_4 = il2cpp_unsafe_as_ref<MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12>(L_3);
+		ByReference_1_t7294539BDDDDFE990670FA96FFC117E39F806157 L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_5), L_4);
 		__this->____pointer = L_5;
-		MotionValues_1U5BU5D_t7DBC34D0FD43BD3DBA416A85F05211682DCCE366* L_6 = ___0_array;
+		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_6 = ___0_array;
 		NullCheck(L_6);
 		__this->____length = ((int32_t)(((RuntimeArray*)L_6)->max_length));
 		return;
@@ -35873,12 +36431,12 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 68080
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m2F46D64B6948A1B35D8378DC7CBF709D0D957388_gshared_inline (const RuntimeMethod* method) 
+// Method Definition Index: 68014
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_gshared_inline (const RuntimeMethod* method) 
 {
 	{
 		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:176>
-		uint32_t L_0 = sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F);
+		uint32_t L_0 = sizeof(double);
 		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
@@ -36006,56 +36564,6 @@ IL_0037:
 	}
 }
 // Method Definition Index: 13812
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mDE6A504698273F1A1484E323CD55B8F985532CE6_gshared_inline (Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36* __this, MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* ___0_array, const RuntimeMethod* method) 
-{
-	MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_0 = ___0_array;
-		if (L_0)
-		{
-			goto IL_000b;
-		}
-	}
-	{
-		il2cpp_codegen_initobj(__this, sizeof(Span_1_t5716413F398C3D475B4A5E5F31D2703FE311DB36));
-		return;
-	}
-
-IL_000b:
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12));
-		goto IL_0037;
-	}
-
-IL_0037:
-	{
-		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_2 = ___0_array;
-		NullCheck((RuntimeArray*)L_2);
-		uint8_t* L_3;
-		L_3 = Array_GetRawSzArrayData_m2F8F5B2A381AEF971F12866D9C0A6C4FBA59F6BB_inline((RuntimeArray*)L_2, NULL);
-		MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12* L_4;
-		L_4 = il2cpp_unsafe_as_ref<MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12>(L_3);
-		ByReference_1_t7294539BDDDDFE990670FA96FFC117E39F806157 L_5;
-		memset((&L_5), 0, sizeof(L_5));
-		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_5), L_4);
-		__this->____pointer = L_5;
-		MotionValues_1U5BU5D_tA5E20B9954B05EB631C28C708352F5590091FDE4* L_6 = ___0_array;
-		NullCheck(L_6);
-		__this->____length = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		return;
-	}
-}
-// Method Definition Index: 68080
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m3A73DED1B15766DAD2D483BD9D68227AFB8C2B60_gshared_inline (const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:176>
-		uint32_t L_0 = sizeof(double);
-		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
-	}
-}
-// Method Definition Index: 13812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mE6717E211C2A9350C887E05954BC51CF7CD58D7C_gshared_inline (Span_1_t1BAA44B4FD341D311EE6A9BADCA618068E4238A9* __this, MotionValues_1U5BU5D_tE33C5D96ADE4727474C1A889BC027FFEF6849643* ___0_array, const RuntimeMethod* method) 
 {
 	MotionValues_1_t475D432B46909DE56F8EF4019AC7BF264F245FFB V_0;
@@ -36137,7 +36645,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 68080
+// Method Definition Index: 68014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_mD510BCE30AD8581AB4EE839B09D0F3ABE8667B35_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -36187,7 +36695,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 68080
+// Method Definition Index: 68014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m542B37EAEF94CBEFF530243DE427D20DD5980A5F_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -36237,7 +36745,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 68080
+// Method Definition Index: 68014
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m5C13C486C4972B2E2B6B1971FB4A8A598E65879C_gshared_inline (const RuntimeMethod* method) 
 {
 	{
@@ -36246,7 +36754,57 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPool
 		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
-// Method Definition Index: 42400
+// Method Definition Index: 13812
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m79CC7FD9EDD5D98EDFC0A2E4B9FED7798D4F89E0_gshared_inline (Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D* __this, MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* ___0_array, const RuntimeMethod* method) 
+{
+	MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_0 = ___0_array;
+		if (L_0)
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		il2cpp_codegen_initobj(__this, sizeof(Span_1_t46B37C5A31E931BCFCB70306672F2A922890962D));
+		return;
+	}
+
+IL_000b:
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5));
+		goto IL_0037;
+	}
+
+IL_0037:
+	{
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_2 = ___0_array;
+		NullCheck((RuntimeArray*)L_2);
+		uint8_t* L_3;
+		L_3 = Array_GetRawSzArrayData_m2F8F5B2A381AEF971F12866D9C0A6C4FBA59F6BB_inline((RuntimeArray*)L_2, NULL);
+		MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5* L_4;
+		L_4 = il2cpp_unsafe_as_ref<MotionValues_1_tA25451259A2C18F2B8C6E86CF4930961A02F98E5>(L_3);
+		ByReference_1_t511FCCBD7FB6B00257E5DE246FBAD385B7C38099 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_5), L_4);
+		__this->____pointer = L_5;
+		MotionValues_1U5BU5D_t8D5AB7E4464CDFD3634D23F8D2227AF9A57CD16A* L_6 = ___0_array;
+		NullCheck(L_6);
+		__this->____length = ((int32_t)(((RuntimeArray*)L_6)->max_length));
+		return;
+	}
+}
+// Method Definition Index: 68014
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_m9DA1B2DCD35989E35CCEE0D1C7AE39EE013D5C34_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:176>
+		uint32_t L_0 = sizeof(FixedString512Bytes_t0C425B0F2C07FEA1642C32BF8559116DF2BFF50E);
+		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
+	}
+}
+// Method Definition Index: 42361
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_min_m29A6A5FB36524D911D13DDB4866FF005C7BF00D5_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -36278,7 +36836,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 42418
+// Method Definition Index: 42379
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_max_m8830F8721EFC73BCF991CD497115A103B86BF3BE_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
 	{

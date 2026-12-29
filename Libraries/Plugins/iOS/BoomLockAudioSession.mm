@@ -12,8 +12,10 @@ static id sDidBecomeActiveObserver = nil;
 static id sAudioInterruptionObserver = nil;
 static id sMediaServicesResetObserver = nil;
 
-// Ses oturumunu sessiz anahtar açıkken bile çalacak ve diğer uygulamaların müziğiyle karışacak şekilde ayarlar.
-static void BoomLock_ApplyAudioSession(void)
+// Ses oturumunu diğer uygulamaların (Spotify, Apple Music, YouTube Music) müziğiyle karışacak
+// ve iPhone donanım sessiz anahtarına saygı gösterecek (Ambient) şekilde yapılandırır.
+// Gereksiz setActive:YES çağrısı yapılmaz; etkinleştirme Unity ses motoruna bırakılır.
+static void BoomLock_ApplyAudioSessionOnMainThread(void)
 {
     @autoreleasepool
     {
@@ -23,31 +25,34 @@ static void BoomLock_ApplyAudioSession(void)
             return;
         }
 
-        AVAudioSessionCategory desiredCategory = AVAudioSessionCategoryPlayback;
-        AVAudioSessionCategoryOptions desiredOptions = AVAudioSessionCategoryOptionMixWithOthers;
+        // Ambient kategorisi MixWithOthers davranışını doğal olarak içerir ve harici müziği kesmez.
+        if ([session.category isEqualToString:AVAudioSessionCategoryAmbient])
+        {
+            return;
+        }
 
         NSError *error = nil;
-        BOOL categoryMatches = [session.category isEqualToString:desiredCategory];
-        BOOL optionsMatch = (session.categoryOptions == desiredOptions);
-
-        // Gereksiz oturum yeniden başlatmalarını önlemek için yalnızca kategori veya seçenek farklıysa güncelle.
-        if (!categoryMatches || !optionsMatch)
+        BOOL categoryOk = [session setCategory:AVAudioSessionCategoryAmbient
+                                   withOptions:AVAudioSessionCategoryOptionMixWithOthers
+                                         error:&error];
+        if (!categoryOk)
         {
-            BOOL categoryOk = [session setCategory:desiredCategory
-                                       withOptions:desiredOptions
-                                             error:&error];
-            if (!categoryOk)
-            {
-                NSLog(@"[BoomLockAudioSession] setCategory hatası: %@", error);
-                error = nil;
-            }
+            NSLog(@"[BoomLockAudioSession] setCategory(Ambient) hatası: %@", error);
         }
+    }
+}
 
-        BOOL activeOk = [session setActive:YES error:&error];
-        if (!activeOk)
-        {
-            NSLog(@"[BoomLockAudioSession] setActive hatası: %@", error);
-        }
+static void BoomLock_ApplyAudioSession(void)
+{
+    if ([NSThread isMainThread])
+    {
+        BoomLock_ApplyAudioSessionOnMainThread();
+    }
+    else
+    {
+        dispatch_async(dispatch_get_main_queue(), ^{
+            BoomLock_ApplyAudioSessionOnMainThread();
+        });
     }
 }
 

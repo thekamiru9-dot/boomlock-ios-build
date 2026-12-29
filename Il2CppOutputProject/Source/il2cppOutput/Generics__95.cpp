@@ -106,10 +106,6 @@ struct Action_1_tE55F8AC1EEC45D0C976E56B2950D65EC814C06E6;
 struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404;
 struct Action_1_t3DC3411926243F1DB9C330F8E105B904E38C1A0B;
 struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
-struct Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF;
-struct Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A;
-struct Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471;
-struct Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2;
 struct Dictionary_2_tBCCCFBCAC02A3C03E3C84D75696D4860D7444A35;
 struct Dictionary_2_t645C7B1DAE2D839B52A5E387C165CE13D5465B00;
 struct Dictionary_2_t4055F6540F36F21F9FEDAFB92D8E0089B38EBBC8;
@@ -117,13 +113,16 @@ struct EventBase_1_t2B9B970022841F58172C0C783B7E1040BEF85AC1;
 struct Func_1_tA8142C82F6807E3ECF316299D5B91FFE4FEA7343;
 struct IEnumerator_1_t00468BB56E3C4D47D466B636D248524373C05EB3;
 struct IEnumerator_1_t00C5A248981DBEBFB0AC3A53B509FA3DA96F9D19;
+struct IEnumerator_1_t7373A5814790B7ABFC41FCC361CB7AEF2B91EF64;
+struct IEnumerator_1_tC20141D0929EDEA202CF328154C0967E7441DA8A;
+struct IEnumerator_1_t511E512C2C254A2F0CA10FE5899B825F20667AD6;
+struct IEnumerator_1_tFC666CA83A087EC950C3A719138FC72108A1CB8A;
 struct Lazy_1_t564A33A7F423595D3F62B04F731E53A42FB37575;
 struct List_1_t592DF2E59D6E244DA0041698383484A07C7E0480;
 struct List_1_t96E9133B70FB6765E6B138E810D33E18901715DA;
 struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD;
 struct List_1_tEA16F82F7871418E28EB6F551D77A8AD9F2E337F;
 struct List_1_t6115BBE78FE9310B180A2027321DF46F2A06AC95;
-struct MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3;
 struct MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3;
 struct MotionValues_1_t95D18939AA5DD1FF7348AAB67D8C12437A8AC107;
 struct MotionValues_1_tB5E756A609B3A0B2126832488E3018DA14F60A12;
@@ -145,7 +144,6 @@ struct MouseCaptureEventBase_1_t2269B9348BF179ADBDBBCE25ADF5E431A05DD5A8;
 struct MouseEventBase_1_t5B5081D29C8BECF72DF89EF50BB137E251C48228;
 struct ObjectPool_1_tC06B45D8A0C7CBBDAE418090727D1DF1F2FCB9F6;
 struct PointerCaptureEventBase_1_t265201C952224C804DDA3B4C56A4CA46B8A665CC;
-struct PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5;
 struct PooledValues_t74C2509D8B29040F648507C10432F359CA27C887;
 struct RefCounted_t6B975CD3D06E8D955346FC0D66E8F6E449D49A44;
 struct RefCounted_t0E133AD36715877AE1CE72539A0199B4D3AA8CD1;
@@ -155,10 +153,13 @@ struct RefCounted_tA9FB4D63A1064BD322AFDFCD70319CB384C057D9;
 struct RefCounted_t812D790A2C787F18230F9234F6C9B84D4AC1A85A;
 struct UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718;
 struct UnsafeList_1_t5460E69E2F6E287ACD0577422AF7887E387EE42F;
-struct MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5;
 struct MotionValues_1U5BU5D_t6A480EC830480ED4C98BCE5C6CE67CDA0397E4B8;
 struct ValueTuple_4U5BU5D_t8CBA38C529FAD8254AEFED53722FAA22D50F99A3;
 struct AABBU5BU5D_tFDBB6C3994463A4945D6AEC40557F4F7FB39BA61;
+struct AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1;
+struct BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80;
+struct BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963;
+struct BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4;
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
 struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
 struct ComputedTransitionPropertyU5BU5D_t25B9E78F5276CDA297C8215C316452CAB8219E82;
@@ -170,7 +171,6 @@ struct MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61;
 struct MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE;
 struct MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E;
 struct MotionSequenceItemU5BU5D_tB0FC9F32891DFA4FB21AF0637CF178A81B1AA92B;
-struct NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA;
 struct PlayerLoopTimingU5BU5D_t22BDF8B306A611D063B1CC67DFDECDA71FC5FB27;
 struct PropertyPathPartU5BU5D_t7994D542F14DDDDEABB1792C335C20149399AEBB;
 struct SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB;
@@ -182,12 +182,18 @@ struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
 struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
 struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
 struct BaseVisualElementPanel_tE3811F3D1474B72CB6CD5BCEECFF5B5CBEC1E303;
+struct BatchDrawCommand_t9DAB9B739DA9EBC6B1BB0D2DD51AF65B12F66BF0;
+struct BatchDrawCommandIndirect_t06F3B5DC4AF7D4B115CEECDB0A1E4E92065BC705;
+struct BatchDrawCommandProcedural_t5780BD7745B5772AA54BA6E6021292F6A6553B86;
+struct BatchDrawCommandProceduralIndirect_t8417CDF3495237CD8C9204B3DADC6BA4A1488B50;
+struct BatchDrawRange_t736D745E918A629658B80A0F7D2D17DAFBA6172F;
 struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
 struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3;
 struct ContextualMenuManager_tEE3B1F33FFFD180705467CA625AEBA0F5D63154B;
 struct DataBindingManager_tE7B33E64EBBDCAB0A89B6A8421529F9BA0D066E1;
 struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
 struct ElementUnderPointer_tB43AD64F79C6F06829D8B90318AF1A6BBE9C1904;
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8;
 struct Event_tEBC6F24B56CE22B9C9AD1AC6C24A6B83BC3860CB;
 struct EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C;
 struct EventCallbackRegistry_tE18297C3F7E535BD82EDA83EC6D6DAA386226B85;
@@ -222,6 +228,7 @@ struct ResolvedStyleAccess_t226CC840EBACEE31CE1139ED5F717532AFFAEB45;
 struct RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254;
 struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
 struct ShakeOptions_tE1DF7C7357D72A73B74742CC372E65A8AE2F79D8;
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C;
 struct SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F;
 struct String_t;
 struct StringOptions_tDDA84E855CD29F2BCD9BA102EA173B219CFCADA7;
@@ -304,15 +311,17 @@ struct Exception_t_marshaled_pinvoke;
 struct PropertyPathPart_tFB308743948D2298957DC1898D90AF2ACFED9DFF_marshaled_com;
 struct PropertyPathPart_tFB308743948D2298957DC1898D90AF2ACFED9DFF_marshaled_pinvoke;
 
-struct MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5;
 struct MotionValues_1U5BU5D_t6A480EC830480ED4C98BCE5C6CE67CDA0397E4B8;
 struct ValueTuple_4U5BU5D_t8CBA38C529FAD8254AEFED53722FAA22D50F99A3;
 struct AABBU5BU5D_tFDBB6C3994463A4945D6AEC40557F4F7FB39BA61;
+struct AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1;
+struct BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80;
+struct BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963;
+struct BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4;
 struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
 struct MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61;
 struct MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE;
 struct MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E;
-struct NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA;
 struct SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB;
 struct __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1;
 struct SlotU5BU5D_t588E66077C752818BD0A4ACFD1D567CDD515AD64;
@@ -375,17 +384,6 @@ struct FastListCore_1_t1D321C3CE8161A5382C45DDBD948F37B4111CC25
 	IUpdateRunnerU5BU5D_t4F9AAD66A35C1E4A2BBC59B6671F7C46F341169D* ___array;
 	int32_t ___tailIndex;
 };
-struct InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292 
-{
-	union
-	{
-		struct
-		{
-			uint64_t ___alignment;
-		};
-		uint8_t InlineValues_t79D62024A7A341D8848A2B76A8EB9D465BCAF832__padding[32];
-	};
-};
 struct InlineValues_t55F7A5252BEB2743658ED7D635062BA03551141B 
 {
 	union
@@ -396,12 +394,6 @@ struct InlineValues_t55F7A5252BEB2743658ED7D635062BA03551141B
 		};
 		uint8_t InlineValues_t79D62024A7A341D8848A2B76A8EB9D465BCAF832__padding[32];
 	};
-};
-struct LinkedPool_1_t3BD369EE8A6054088F7C85C42ABCA1B947B91483 
-{
-	int32_t ___gate;
-	int32_t ___size;
-	PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5* ___root;
 };
 struct LinkedPool_1_t80158EE775ABC5503259FF2C56B21399E8C68900 
 {
@@ -462,6 +454,26 @@ struct ReadOnly_tEDE38A52FAB74BA6088AF99AAFC32C7649A289AA
 	void* ___m_Buffer;
 	int32_t ___m_Length;
 };
+struct ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+};
+struct ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+};
+struct ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+};
+struct ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+};
 struct SharedStatic_1_t91D24BF9DAB0EDD81AA3013F2C4CBD0A98040667 
 {
 	void* ____buffer;
@@ -496,6 +508,32 @@ struct ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA
 	uint8_t ___Item2;
 	uint8_t ___Item3;
 	uint8_t ___Item4;
+};
+struct BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D 
+{
+	BatchDrawCommand_t9DAB9B739DA9EBC6B1BB0D2DD51AF65B12F66BF0* ___drawCommands;
+	BatchDrawCommandIndirect_t06F3B5DC4AF7D4B115CEECDB0A1E4E92065BC705* ___indirectDrawCommands;
+	BatchDrawCommandProcedural_t5780BD7745B5772AA54BA6E6021292F6A6553B86* ___proceduralDrawCommands;
+	BatchDrawCommandProceduralIndirect_t8417CDF3495237CD8C9204B3DADC6BA4A1488B50* ___proceduralIndirectDrawCommands;
+	int32_t* ___visibleInstances;
+	BatchDrawRange_t736D745E918A629658B80A0F7D2D17DAFBA6172F* ___drawRanges;
+	float* ___instanceSortingPositions;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* ___drawCommandPickingEntityIds;
+	int32_t ___drawCommandCount;
+	int32_t ___indirectDrawCommandCount;
+	int32_t ___proceduralDrawCommandCount;
+	int32_t ___proceduralIndirectDrawCommandCount;
+	int32_t ___visibleInstanceCount;
+	int32_t ___drawRangeCount;
+	int32_t ___instanceSortingPositionFloatCount;
+};
+struct BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 
+{
+	uint32_t ___value;
+};
+struct BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C 
+{
+	uint32_t ___value;
 };
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
 {
@@ -1161,17 +1199,9 @@ struct AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0
 	RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* ___m_allocator;
 	AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___m_backingAllocator;
 };
-struct BuilderFlags_t872BD25FA23DB98762EB6FAC3DB5F20AB74D2416 
-{
-	uint8_t ___value__;
-};
 struct BuilderFlags_tE43B91B235D920F914598902E09B63777B8C1D3F 
 {
 	uint8_t ___value__;
-};
-struct ByReference_1_tFF1840DBC1B9CB14BB34E90D824F324E4E83CF68 
-{
-	intptr_t ____value;
 };
 struct ByReference_1_t4840DAB44CAFD4A60BC3685BAB556CF8AEFBFEF3 
 {
@@ -1182,6 +1212,22 @@ struct ByReference_1_t8AA8E61496F18EDB03ECA37B79E2CD41FAB5958E
 	intptr_t ____value;
 };
 struct ByReference_1_tE5A12DC59D6D0638AF2CC848596190D109C95D58 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_t26243582FF89D42B585A7CF3EC7ACAE740843415 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_t6B219462DA620514530122E206E21B814BB5AE56 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_tEF24E456D72D33C809936E2CB2A6D54892C8004E 
+{
+	intptr_t ____value;
+};
+struct ByReference_1_t8259D993E2FEA587D7C8768B6C2E9B5F2BC6BAD7 
 {
 	intptr_t ____value;
 };
@@ -1198,10 +1244,6 @@ struct ByReference_1_tE271B1C73D08165229EB3EAFDBE44DC580D89C1A
 	intptr_t ____value;
 };
 struct ByReference_1_tD867A7404578872DBF2409FBD8B5C46DCE7E16D8 
-{
-	intptr_t ____value;
-};
-struct ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 
 {
 	intptr_t ____value;
 };
@@ -1281,6 +1323,10 @@ struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
 	intptr_t ___m_Ptr;
 	int32_t ___m_RequiresNativeCleanup;
 };
+struct BuiltinRenderTextureType_t3D56813CAC7C6E4AC3B438039BD1CE7E62FE7C4E 
+{
+	int32_t ___value__;
+};
 struct ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C 
 {
 	StyleDataRef_1_tBB9987581539847AE5CCA2EA2349E05CDC9127FA ___inheritedData;
@@ -1321,6 +1367,10 @@ struct ComputedStyle_t8B08CCCEE20525528B3FFDAC6D3F58F101AAF54C_marshaled_com
 	ComputedTransitionProperty_tD8E4D8EB5DD69E063944F27A48D9263F4F1354E1_marshaled_com* ___computedTransitions;
 };
 struct ContextType_t50FAC10DB1D4E29B37E532DED9CAA804FC4E59A0 
+{
+	int32_t ___value__;
+};
+struct CubemapFace_t300D6E2CD7DF60D44AA28338748B607677ED1D1B 
 {
 	int32_t ___value__;
 };
@@ -5934,6 +5984,10 @@ struct GCHandleType_t4CD45A3495E593D093AB0CE36EF9EC1A1572F82A
 {
 	int32_t ___value__;
 };
+struct GraphicsFormat_tC3D1898F3F3F1F57256C7F3FFD6BA9A37AE7E713 
+{
+	int32_t ___value__;
+};
 struct LanguageDirection_t30A3B6BBCEE6A6F57641E4E008E0DCC40603558C 
 {
 	int32_t ___value__;
@@ -6005,6 +6059,14 @@ struct PseudoStates_tF4AB056E8743741BCE464A0983A060A53AAB7E4D
 {
 	int32_t ___value__;
 };
+struct RenderBufferLoadAction_t3333B2CABABAC39DA0CDC25602E5E4FD93C2CB0E 
+{
+	int32_t ___value__;
+};
+struct RenderBufferStoreAction_t87683F22C09634E24A574F21F42037C953A2C8B7 
+{
+	int32_t ___value__;
+};
 struct RenderHints_t4032FC4AB3FD946FD2A484865B8861730D9035E7 
 {
 	int32_t ___value__;
@@ -6059,26 +6121,6 @@ struct LifeCycleStatus_tEE500629F5431B574B8047EB70864747D348D38C
 {
 	int32_t ___value__;
 };
-struct MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157 
-{
-	int32_t ___valuesVersion;
-	InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292 ___inlineValues;
-	PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5* ___pooledValues;
-	MotionBindData_tEC26E82716468225475648374331AC1843C49231 ___callbackData;
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 ___Options;
-	float ___Duration;
-	int32_t ___Ease;
-	float ___Delay;
-	int32_t ___Loops;
-	uint8_t ___DelayType;
-	uint8_t ___LoopType;
-	uint8_t ___flags;
-	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___OnLoopCompleteAction;
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCompleteAction;
-	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnCancelAction;
-	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___AnimationCurve;
-	RuntimeObject* ___Scheduler;
-};
 typedef Il2CppFullySharedGenericStruct MotionBuilder_3_t969CF8DECD60499B800CFB0F09128902F56368E1;
 struct NativeArray_1_t2C4AD2E83609A978E7153BB6B247ADA94E077417 
 {
@@ -6087,6 +6129,30 @@ struct NativeArray_1_t2C4AD2E83609A978E7153BB6B247ADA94E077417
 	int32_t ___m_AllocatorLabel;
 };
 struct NativeArray_1_tEA1CDFF3990541CCE5DB2228D58782D33425EB0A 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 
 {
 	void* ___m_Buffer;
 	int32_t ___m_Length;
@@ -6212,12 +6278,6 @@ struct NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57
 	int32_t ___m_Length;
 	int32_t ___m_AllocatorLabel;
 };
-struct PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5  : public RuntimeObject
-{
-	PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5* ___nextNode;
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 ___values;
-	int32_t ___version;
-};
 struct ReadOnlySpan_1_t4757BCCBBFA890A355792A3EB923FE9C101A9C76 
 {
 	ByReference_1_t8AA8E61496F18EDB03ECA37B79E2CD41FAB5958E ____pointer;
@@ -6228,9 +6288,24 @@ struct ReadOnlySpan_1_t32C8835D73D5F2ADCC5ED93FA71F63C5E9763632
 	ByReference_1_tE5A12DC59D6D0638AF2CC848596190D109C95D58 ____pointer;
 	int32_t ____length;
 };
-struct Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 
+struct ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A 
 {
-	ByReference_1_tFF1840DBC1B9CB14BB34E90D824F324E4E83CF68 ____pointer;
+	ByReference_1_t26243582FF89D42B585A7CF3EC7ACAE740843415 ____pointer;
+	int32_t ____length;
+};
+struct ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 
+{
+	ByReference_1_t6B219462DA620514530122E206E21B814BB5AE56 ____pointer;
+	int32_t ____length;
+};
+struct ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 
+{
+	ByReference_1_tEF24E456D72D33C809936E2CB2A6D54892C8004E ____pointer;
+	int32_t ____length;
+};
+struct ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 
+{
+	ByReference_1_t8259D993E2FEA587D7C8768B6C2E9B5F2BC6BAD7 ____pointer;
 	int32_t ____length;
 };
 struct Span_1_t39CA7B232A4AF30F12F339D3C38A596F4EE1C5BD 
@@ -6246,6 +6321,26 @@ struct Span_1_t97B298B1E5CB6041301BFF852C66E6DBAD30D019
 struct Span_1_tC171222F7F64AA43426D73BA85B1BCFCBCFA6352 
 {
 	ByReference_1_tE5A12DC59D6D0638AF2CC848596190D109C95D58 ____pointer;
+	int32_t ____length;
+};
+struct Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F 
+{
+	ByReference_1_t26243582FF89D42B585A7CF3EC7ACAE740843415 ____pointer;
+	int32_t ____length;
+};
+struct Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 
+{
+	ByReference_1_t6B219462DA620514530122E206E21B814BB5AE56 ____pointer;
+	int32_t ____length;
+};
+struct Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 
+{
+	ByReference_1_tEF24E456D72D33C809936E2CB2A6D54892C8004E ____pointer;
+	int32_t ____length;
+};
+struct Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF 
+{
+	ByReference_1_t8259D993E2FEA587D7C8768B6C2E9B5F2BC6BAD7 ____pointer;
 	int32_t ____length;
 };
 struct Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 
@@ -6266,11 +6361,6 @@ struct Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7
 struct Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 
 {
 	ByReference_1_tD867A7404578872DBF2409FBD8B5C46DCE7E16D8 ____pointer;
-	int32_t ____length;
-};
-struct Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 
-{
-	ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 ____pointer;
 	int32_t ____length;
 };
 struct Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B 
@@ -6417,6 +6507,16 @@ struct PropertyPathPart_tFB308743948D2298957DC1898D90AF2ACFED9DFF_marshaled_com
 	int32_t ___m_Index;
 	Il2CppIUnknown* ___m_Key;
 };
+struct RenderTargetIdentifier_tA528663AC6EB3911D8E91AA40F7070FA5455442B 
+{
+	int32_t ___m_Type;
+	int32_t ___m_NameID;
+	int32_t ___m_InstanceID;
+	intptr_t ___m_BufferPointer;
+	int32_t ___m_MipLevel;
+	int32_t ___m_CubeFace;
+	int32_t ___m_DepthSlice;
+};
 struct RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254 
 {
 	Spinner_t9606E334089E448EA313C31DC5EFC9345A58BCEB ___m_spinner;
@@ -6480,25 +6580,13 @@ struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404  : public MulticastDel
 struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87  : public MulticastDelegate_t
 {
 };
-struct Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF  : public MulticastDelegate_t
-{
-};
 struct Action_1_tC8822DDEF41267DA3844DAD787ACE63C0C385E89  : public MulticastDelegate_t
-{
-};
-struct Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A  : public MulticastDelegate_t
 {
 };
 struct Action_2_t980A1D186241F7A076F0AF2C283D273E6D79375F  : public MulticastDelegate_t
 {
 };
-struct Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471  : public MulticastDelegate_t
-{
-};
 struct Action_3_tC3D99386A82A8A09E53B3816D9BA6D164D0C5EB4  : public MulticastDelegate_t
-{
-};
-struct Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2  : public MulticastDelegate_t
 {
 };
 struct Action_4_t667E51394DC6596EA87DC0C4DB93712050B26D17  : public MulticastDelegate_t
@@ -6516,30 +6604,27 @@ struct Enumerator_tF9898B8BB951BA22ADB08C029A763105461D59DF
 	int32_t ___m_Index;
 	AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ___value;
 };
+struct Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___m_Array;
+	int32_t ___m_Index;
+	BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___value;
+};
+struct Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D 
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___m_Array;
+	int32_t ___m_Index;
+	BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___value;
+};
+struct Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE 
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___m_Array;
+	int32_t ___m_Index;
+	BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___value;
+};
 struct EventBase_1_t2B9B970022841F58172C0C783B7E1040BEF85AC1  : public EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C
 {
 	int32_t ___m_RefCount;
-};
-struct MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3  : public RuntimeObject
-{
-	int32_t ___U3CIdU3Ek__BackingField;
-	bool ___U3CHasCurveAllocatorU3Ek__BackingField;
-	SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* ___sparseSetCore;
-	SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___sparseIndexLookup;
-	MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___coreArray;
-	MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___valuesArray;
-	NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___optionsArray;
-	MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___bindingArray;
-	MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___callbackArray;
-	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___dispatchFlagsArray;
-	AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 ___allocator;
-	NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 ___updateOutput;
-	NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___updateCompletedIndices;
-	int32_t ___tail;
-	int32_t ___customEaseCount;
-	int32_t ___resetVersion;
-	int32_t ___layoutVersion;
-	int32_t ___dispatchVersion;
 };
 struct MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3  : public RuntimeObject
 {
@@ -6883,6 +6968,17 @@ struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public Sys
 {
 	String_t* ____paramName;
 };
+struct AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E 
+{
+	int32_t ___m_LoadAction;
+	int32_t ___m_StoreAction;
+	int32_t ___m_Format;
+	RenderTargetIdentifier_tA528663AC6EB3911D8E91AA40F7070FA5455442B ___m_LoadStoreTarget;
+	RenderTargetIdentifier_tA528663AC6EB3911D8E91AA40F7070FA5455442B ___m_ResolveTarget;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_ClearColor;
+	float ___m_ClearDepth;
+	uint32_t ___m_ClearStencil;
+};
 struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
 {
 };
@@ -6955,6 +7051,12 @@ struct MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC
 	uint8_t ___DelayType;
 	uint8_t ___LoopType;
 	uint8_t ___BindingMeta;
+};
+struct Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A 
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___m_Array;
+	int32_t ___m_Index;
+	AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___value;
 };
 struct MouseEventBase_1_t5B5081D29C8BECF72DF89EF50BB137E251C48228  : public EventBase_1_t2B9B970022841F58172C0C783B7E1040BEF85AC1
 {
@@ -7146,6 +7248,14 @@ struct NativeArrayStaticId_1_t50C709E712A83F94158359DA374799781680B83C_StaticFie
 {
 	SharedStatic_1_t91D24BF9DAB0EDD81AA3013F2C4CBD0A98040667 ___s_staticSafetyId;
 };
+struct BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_StaticFields
+{
+	BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___Null;
+};
+struct BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_StaticFields
+{
+	BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___Null;
+};
 struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
 {
 	String_t* ___TrueString;
@@ -7220,10 +7330,6 @@ struct MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_StaticFiel
 {
 	LinkedPool_1_t80158EE775ABC5503259FF2C56B21399E8C68900 ___pool;
 };
-struct PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5_StaticFields
-{
-	LinkedPool_1_t3BD369EE8A6054088F7C85C42ABCA1B947B91483 ___pool;
-};
 struct EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C_StaticFields
 {
 	int64_t ___s_LastTypeId;
@@ -7244,10 +7350,6 @@ struct EventBase_1_t2B9B970022841F58172C0C783B7E1040BEF85AC1_StaticFields
 	int64_t ___s_TypeId;
 	ObjectPool_1_tC06B45D8A0C7CBBDAE418090727D1DF1F2FCB9F6* ___s_Pool;
 	int32_t ___EventCategory;
-};
-struct MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3_StaticFields
-{
-	bool ___CanSkipEvaluationDuringSequenceDelay;
 };
 struct MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3_StaticFields
 {
@@ -7329,68 +7431,32 @@ struct MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E  : public Runt
 		m_Items[index] = value;
 	}
 };
-struct MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5  : public RuntimeArray
+struct MotionValues_1U5BU5D_t6A480EC830480ED4C98BCE5C6CE67CDA0397E4B8  : public RuntimeArray
 {
-	ALIGN_FIELD (8) MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 m_Items[1];
+	ALIGN_FIELD (8) uint8_t m_Items[1];
 
-	inline MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 GetAt(il2cpp_array_size_t index) const
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
 	{
 		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items[index];
+		return m_Items + il2cpp_array_calc_byte_offset(this, index);
 	}
-	inline MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* GetAddressAt(il2cpp_array_size_t index)
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
 	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items + index;
-	}
-	inline void SetAt(il2cpp_array_size_t index, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 value)
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		m_Items[index] = value;
-	}
-	inline MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 GetAtUnchecked(il2cpp_array_size_t index) const
-	{
-		return m_Items[index];
-	}
-	inline MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* GetAddressAtUnchecked(il2cpp_array_size_t index)
-	{
-		return m_Items + index;
-	}
-	inline void SetAtUnchecked(il2cpp_array_size_t index, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 value)
-	{
-		m_Items[index] = value;
+		return m_Items + il2cpp_array_calc_byte_offset(this, index);
 	}
 };
-struct NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA  : public RuntimeArray
+struct __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1  : public RuntimeArray
 {
-	ALIGN_FIELD (8) NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 m_Items[1];
+	ALIGN_FIELD (8) uint8_t m_Items[1];
 
-	inline NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 GetAt(il2cpp_array_size_t index) const
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
 	{
 		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items[index];
+		return m_Items + il2cpp_array_calc_byte_offset(this, index);
 	}
-	inline NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* GetAddressAt(il2cpp_array_size_t index)
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
 	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items + index;
-	}
-	inline void SetAt(il2cpp_array_size_t index, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 value)
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		m_Items[index] = value;
-	}
-	inline NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 GetAtUnchecked(il2cpp_array_size_t index) const
-	{
-		return m_Items[index];
-	}
-	inline NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* GetAddressAtUnchecked(il2cpp_array_size_t index)
-	{
-		return m_Items + index;
-	}
-	inline void SetAtUnchecked(il2cpp_array_size_t index, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 value)
-	{
-		m_Items[index] = value;
+		return m_Items + il2cpp_array_calc_byte_offset(this, index);
 	}
 };
 struct MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61  : public RuntimeArray
@@ -7555,34 +7621,6 @@ struct MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE  : pub
 		#endif
 	}
 };
-struct MotionValues_1U5BU5D_t6A480EC830480ED4C98BCE5C6CE67CDA0397E4B8  : public RuntimeArray
-{
-	ALIGN_FIELD (8) uint8_t m_Items[1];
-
-	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items + il2cpp_array_calc_byte_offset(this, index);
-	}
-	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
-	{
-		return m_Items + il2cpp_array_calc_byte_offset(this, index);
-	}
-};
-struct __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1  : public RuntimeArray
-{
-	ALIGN_FIELD (8) uint8_t m_Items[1];
-
-	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
-	{
-		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
-		return m_Items + il2cpp_array_calc_byte_offset(this, index);
-	}
-	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
-	{
-		return m_Items + il2cpp_array_calc_byte_offset(this, index);
-	}
-};
 struct ValueTuple_4U5BU5D_t8CBA38C529FAD8254AEFED53722FAA22D50F99A3  : public RuntimeArray
 {
 	ALIGN_FIELD (8) ValueTuple_4_t1F73182D6C35AB70117495F0B2EDFBB466034CFA m_Items[1];
@@ -7647,6 +7685,134 @@ struct AABBU5BU5D_tFDBB6C3994463A4945D6AEC40557F4F7FB39BA61  : public RuntimeArr
 		m_Items[index] = value;
 	}
 };
+struct AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1  : public RuntimeArray
+{
+	ALIGN_FIELD (8) AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E m_Items[1];
+
+	inline AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80  : public RuntimeArray
+{
+	ALIGN_FIELD (8) BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D m_Items[1];
+
+	inline BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963  : public RuntimeArray
+{
+	ALIGN_FIELD (8) BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 m_Items[1];
+
+	inline BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4  : public RuntimeArray
+{
+	ALIGN_FIELD (8) BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C m_Items[1];
+
+	inline BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C value)
+	{
+		m_Items[index] = value;
+	}
+};
 struct SlotU5BU5D_t588E66077C752818BD0A4ACFD1D567CDD515AD64  : public RuntimeArray
 {
 	ALIGN_FIELD (8) Slot_tB6002893C782FCD2D9792AF666F295B90700F710 m_Items[1];
@@ -7681,71 +7847,29 @@ struct SlotU5BU5D_t588E66077C752818BD0A4ACFD1D567CDD515AD64  : public RuntimeArr
 };
 
 
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m4C09862C814FFA1B859C7B161AAD07F84CCE7E26_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, bool ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_gshared (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m6D640B691B76BC2A926001F88B7B1CD252CEA2DC_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m583C7489D7AAC57700B48C9035CC3BE3379872E4_gshared (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1_gshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_gshared_inline (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, int32_t ___0_initialCapacity, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___1_allocator, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mED9E373415C2DF369294129F0C57FDC676521786_gshared_inline (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m7CA9BD7607780DE85C8AC7B6A68E586F0B9843B6_gshared (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_gshared_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 MemoryExtensions_AsSpan_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_m91A204DC7C63D0BECE8F34306CAB95AB8D24AB79_gshared_inline (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m890D6ADEE194C9381B7096BC1A182C2E91E2FBEA_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_gshared_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mA1642FCD6159111064A3CD70F82FAE7544BCD31E_gshared_inline (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_m2E86F5BCB905B07E8B0C4CD63E410FEC3A6D805F_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m4AEC9C3852D20B3EB2A2289FE202EBE11D551291_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mDB987A8BC8B17E4271D000A7990F42026B005C8A_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___0_values, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_gshared_inline (Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_obj, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_gshared_inline (Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_gshared_inline (Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_gshared_inline (Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_mAC5C42CB7A41252D3BCA38764128F727BECF95E3_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mDA1E237A86BE1B322C349FB3805C900FACFB9ACE_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m053C13BD9BE42075CF330BC906F77219647DA1E9_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m3A3089994AC4E73D788628DE99D1374F1D1968B8_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_gshared (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m2B2259BC16CDEF5D68D4B374C295CEB57703BE69_gshared (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 ___0_nativeArray, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m7BB5E1BC59F9FDCA77B2509DB56FDFD19D28F6B1_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_outputPtr, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_m2CF7EE8B4EAB43F5B2697C384F58849CF7C2F69A_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_mACBDAEFB092EB9AE8321B63364ABD8822F22EE5F_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m621BF75C1DBFC5B3C5F18084FB710AC73B593FC3_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m358022A4C3978A274F5D5A40043E0158E197FF67_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m25EF34F9DFF69365E36A41C3A861AB2A05CAF178_gshared_inline (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4* __this, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1_gshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelWriter_AddNoResize_m24250239237FC184FB89C97DC4DC35B7327B6B6D_gshared (ParallelWriter_t80A8984CE4AF82D8AD8D75CA7F04FDB95E5A6587* __this, int32_t ___0_value, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m177565E07CEBBBD8B3D314DE89513BCE1F7B485F_gshared (MotionUpdateJob_3_t48094FC77C867694CEA4FBA766657233F86A3B7D* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mC75E93C0B4E9863AA64EB3267432AC8F24F2D6A7_gshared (MotionUpdateJob_3_t0C1C7390E95A55E7215217F64A928221C33477CF* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) ;
@@ -7887,20 +8011,170 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m4BB31BA344A603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tC171222F7F64AA43426D73BA85B1BCFCBCFA6352 NativeArray_1_AsSpan_m1EF301B4D6CCD193BD8771AAC836DAC029800827_gshared (NativeArray_1_tEA1CDFF3990541CCE5DB2228D58782D33425EB0A* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_m7ECE1DF2BA22487EE47E0185E5A38BE4E536392A_gshared_inline (ReadOnlySpan_1_t32C8835D73D5F2ADCC5ED93FA71F63C5E9763632* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t32C8835D73D5F2ADCC5ED93FA71F63C5E9763632 NativeArray_1_AsReadOnlySpan_mEB51D2FA9019204933ADC8C10F7E9AD80531BF30_gshared (NativeArray_1_tEA1CDFF3990541CCE5DB2228D58782D33425EB0A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___3_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m94DB1A0F1293F5BAA65533ED74C41E31D71CA979_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m706770F04D53972002A0270E6A36E1F62424F12C_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m167C399ACE743AD4E5EAA638832514D3AE20EB24_gshared (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m5454326832911BB54852CF56CF31FC92CDD6F7C2_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m788277D24BE46571C950D7916354337F7B816FF5_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m2DF56A9DC07EFC286802B31E6C758635058E1ED8_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeUtility_AlignOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m059BE52CE0384849D9EA7FD74C99AF7F0DC41DD7_gshared (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E UnsafeUtility_ReadArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m54AC3B39A919A4CFAA2AC92FF86573A45CEFB222_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mF4F143B147157301EC77F0781222DCC7FB3A8AF9_gshared_inline (void* ___0_destination, int32_t ___1_index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_gshared_inline (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_mDE23364D98F461C925DB28A6A9D5C8580A56FD39_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m7ED6FF8C0641D506B813222D5A112A64F7F229BC_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mE2F419B5E3C8A28259955075F3E31EE25E122076_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m70098108D5A8BDDD15A1889C3A31EDC713A41FCE_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mBEB3D8F19F0489FBD222333C0F38C7855102EECD_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m4A6E5CCECDBD2C3CFF57CAC97331D33711A28F16_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_mC8F11822B8C744CCA214E7739ACB4785508BAD64_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mD6450AAB95823920F19413C5B339F4C61DC3D6EC_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* NativeArray_1_ToArray_m003D564A026C0285840D5EC870749E52621BB842_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m1FAB0C4EE8F2F59F9FF7C80C2ACB1C5D5C7BD14B_gshared (Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m6DC8CF2B66C4BD7EB5EC28D5B336EA6D691A1F94_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mBEC054758DEF5567CA903F0A2B686F66D18DC3E0_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m07F0E2CB92B752CACE3C2E40E1EA98A4B9E84D8E_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_m603AF54D97A9C5D7CB291FCC18D9EA9A6DD40B1D_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m809E533703ACB11E61D016626CB820EDCA0623DD_gshared (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mCCC659A0584F7EE8CA5829A8B2B312E741DDB36D_gshared (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 NativeArray_1_GetSubArray_m31AEBD866D0D8756CF8ED1AA5FC705B6707F79B6_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnly__ctor_mA120EAA050251B020CBB42C82A4BDACD03991D1D_gshared (ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 NativeArray_1_AsReadOnly_m75252780E317B76858F4BA1B360CEC237A5509AC_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m01AAD111BB5AB6F2C7D299CF56F2F99AA0139BF6_gshared_inline (Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mBDE80793F64E70DF80D96CAA5A8A1A8C3D03D44D_gshared_inline (ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___3_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m765579A2B2BE7DC973D2BE94D684B8275D81092D_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m9B8EF7EB79C0E9A650F4F92282234CD3C65F68AD_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m26B34A79A6C1F72AA850436576663597F6D9DB05_gshared (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m2D576EBC42257FA7E4D22C39CA3DB208FFA3FD0D_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m31855B3434FFC3822596C0CDA95B5F358A45A779_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m8E88CD0FD56B47F74F7D7B0C50C67336DBE6523F_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeUtility_AlignOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m55CBD42505397C2C585C193FA2DB9264910F8D99_gshared (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D UnsafeUtility_ReadArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_mAD2E8BB847754DAFE09F5868548BEDDA822A2617_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m91B4BE7F47C68D100E0A963FE8AEDB5C491546FA_gshared_inline (void* ___0_destination, int32_t ___1_index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_gshared_inline (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m14480A36FA3BBB065BA382F4AA490543F873A64A_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mC66B74CC1F05AD5C12A11A61F4FCBB946E81E236_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mB17891FD358A726783849F2EFDFBB17AC3C0EFD0_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m882016F0E10197ACB8A672FD18D028D1480D0510_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_m2C08FC3588A9136FBEACDF485AF022282F9BA3AE_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m678FCD1F4D6A175A454BF55A58DF5C144EEB3B21_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_m560754DE24C1E89156AE74BED172CFB60A4B8C5C_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m4A3B3A61725CDEBA7B955B26E7E56AD03335854B_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* NativeArray_1_ToArray_m763350BE2E2D05DEC97365FA17366025F0399C4E_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m16F459C6AE63AAE9BFECDA074ECD7009DBA0F027_gshared (Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3872E3655912B8F3D6D56F6E37BF0391FB56C1C5_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m62A8908E27B5AC3E208ED48AD7339CA47C6B7D7B_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_mCBA113AA6A6AFE1978E463A20557CCCBBF1BCC17_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_m2B9D0E0CDAB1C250E2078E0E6174738D15CADA68_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mEEA500A9030643B44B62ABE9D3859EDFBF47D2E0_gshared (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m80E640F909CF44B11BAA14373E8DA1D738DE6976_gshared (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A NativeArray_1_GetSubArray_mEE55F4D8A7D0F2103C1DF595086E1EADEB534006_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnly__ctor_mE72D2621B312E8F0A922A9F8D22CC11A05C07224_gshared (ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 NativeArray_1_AsReadOnly_m5CA11FE71BAE0D988BF60E7AD9C9BCFA48077683_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mF21BAD08783861F66A5DC64B2008B831D4E70ECD_gshared_inline (Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mF08CD0D591791D31E721C8F03DC3632EC611942E_gshared_inline (ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___3_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mAEE080A594D2B54E62742BCBAC067BD86B62EE90_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mC7CCA47774C15E869943C6D056FA8C3F2B53F3EF_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mC67FAED81D64BC31D0A2A8B8BDFAA8A4261D92BD_gshared (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mDF94A03C63782D77B3D5F4F788A424544993BE1F_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m719EDACD33408D6890A51AD6868EF6346148DE28_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m7702F2DE803145AA671C92F9552169E6DE7A783A_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeUtility_AlignOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5B4E32041E8A04E0647429DB897DCBA762A68FD3_gshared (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 UnsafeUtility_ReadArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m80C61348EC8F9D4F73F0AAA4A69A028E6D599DCD_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m60CD2C2DE2B559F255B8BEA36B0554E698FF9651_gshared_inline (void* ___0_destination, int32_t ___1_index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_gshared_inline (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m5A2F540B8A0B4672A13EE680EB6884CF762D406F_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mA25B702D4831A5E474B3F0968F8ED10FCBBC1436_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mA243F322A56D652AE916F01E13D7FDDC6E4B5F51_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mE12A5C5AE6BB1825C92F287C76BE81E7732DC9B9_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_m1F538D41DE097556CBB659298DA245F6DD3ECCFE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m3D83074850B629DEE6462BA944D69A040D92EC55_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_mA2FEEC24E65B2F9EBB41C6924C094AF55403A210_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mBBCA7627EBB2A9AC8F2AB7A2E6C12143A57CB226_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* NativeArray_1_ToArray_mA86F681637D70B5F6A04BB2A900EDB4857D3F7FE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m4074495970E9F759894B188DA27268FA1C2992B8_gshared (Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m85494DC1F9313590545FC2E840312AB90D6CD6EA_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m7D8D02168E25ECD6D9473D02B1AC8E4E264EAC4B_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_mE7B003A9B7B79D1345BD2682ADF6C0C551B9C246_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_m8B7B901F76CC0B394CF66C528B30D2A0D173C0FE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m3C8445765F2437C76F8176DE03BFB5C1DCF9C2B5_gshared (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5CD57FB361E6EBF62A47AA548A0FFE1C0B6506AF_gshared (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 NativeArray_1_GetSubArray_m8997C869A1D3EF6D80F17531A422B4D39923A0D9_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnly__ctor_mB2462277037DD988324F6A0310DB71EA7291BFAF_gshared (ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 NativeArray_1_AsReadOnly_m2AE5AAA2FDC578AE4D9F1F81445D583F64A14A85_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m9FE72D8E9D60D129E0A6FE327E9982DE56C0EB26_gshared_inline (Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_m23A2EF1FEC9801997E5F5C73EAB52A57692E7ED4_gshared_inline (ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___3_array, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_gshared_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m5D9AB1CF4D2E70F87BE8C5DA8BB700B0DBAEC960_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mA8E5992CF1EAF76831BD9DE55A386B15807E3E99_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m24815A04281FB260621EF4920B96C4CEE13CAB84_gshared (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mE40C293BFA24EE41B32F2BFF962F72FAA6012F78_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m1DF6686F643A0470EA0A5075AEF3F0648444B9DF_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mFD309BDAFFD264F33C1712261D516A9F805CD09B_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UnsafeUtility_AlignOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mF3C94D338538921769D4BE4B37F358E2B7CC6DAC_gshared (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C UnsafeUtility_ReadArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mDE41FFE3160D153E47D8D93EF29E4B9C3DB23D20_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m32FE612078445C09645A5FEFCADD35BF1B5497D3_gshared_inline (void* ___0_destination, int32_t ___1_index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_gshared_inline (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_mA3D54D1E44E17257DFC13BBDFE600D925406640A_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m6B313008FBE7D1E8456880F9A2DD0FAF8129BFB7_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mB280BE00676AC7061938256BE15F071EA1FA6BEB_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m972AAB1C884C3E9E75569E28E6C04D2ED34F19F8_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_m9CE7A36D39B4BD7E21871A64A539C886705938DB_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m548042D914E974E7CA957FF7101282FB991C4C61_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___1_dst, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_m7C2CE7192DF7C11808F0E59E3814C642FF638552_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mECD5F888874C3E5DA1D9B72DFD575AD28873DC03_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* NativeArray_1_ToArray_mEC1F0E0F1B19D66C039FE58BEC70693B8CFE33D6_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m057BA2EDF328C403363A959B25DBE16392E4A769_gshared (Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___0_array, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF18F8C59ADB557B2A812CBCCBC7D859857B85996_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mE51C75193DA4FBB2EFD70CF2BF5E0CA55245A768_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_other, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m7EC89C70E2C12383C39A543253DE9DF1DB595B64_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_mFA621939446DAED58E8B2145FFF16877BEB4430D_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mF869FF2FAAF65EC38681298D46710BFC16354BD3_gshared (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mBFB234403D303902894FFB4EB54A5E18967E992C_gshared (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 NativeArray_1_GetSubArray_mAAFCAE95043FA0C2D484830944798CA9663DA2FD_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnly__ctor_mA5963D85C7E9D7EB5E0E9730BD37485A1675D6EE_gshared (ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 NativeArray_1_AsReadOnly_m75BDCB4A006A1524203A98AE5EAB0950E8C429E7_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m5920942D03E19FCD04594BB9B2A9C7A2AE3F7072_gshared_inline (Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_m1C14A30AB208DABA8FE2D42B54BAA260A4191F01_gshared_inline (ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mAC3C34BA1905AB5B79E483CD9BB082B7D667F703_gshared_inline (Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* __this, int32_t ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m894455B23FF1FC83B6A9246F00AC4C8341026212_gshared_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m1611C5A684767CDE7860763CC9FFD14974BE21C4_gshared_inline (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4* __this, MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___0_array, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m513968BDBFF3CFCE89F3F77FE44CAB22CA474EF9_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m89D2FD0DEB57F58478DB9EA077DB689A358C7318_gshared (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5EE60E2CED7F6DFE5877159230CAAA8D6B4B38FF_gshared (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mE48E17DF097FE10F96640B818D000718C8E2E5DC_gshared (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F_gshared (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_m45618D7E1F43B18775E30C583A982C48E8C953C7_gshared (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mD6664877EDE9488D7BBF94503EA713FB7F501605_gshared (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297_gshared (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_mD7BBCDA33592B9612F2E493C08287C90ADC1F766_gshared_inline (const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PooledValues_Read_mBC7A34B869C8D8C6135190CD691B86A4895CAFBF_gshared (PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5* __this, int32_t ___0_expectedVersion, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___1_result, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m9BAC4ED1E302C4ACF321FA2203A7C01FB97B7DFD_gshared_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m3C532E74E0DFE9C2431423895EF8C56A4E5C1459_gshared_inline (Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35* __this, MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m99BE1F21C535A4900E29FD0972E520AC8DC29FFE_gshared_inline (Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7* __this, MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* ___0_array, const RuntimeMethod* method) ;
@@ -7908,29 +8182,17 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m99BE1F21C535A4
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SparseSetCore__ctor_mB5E552E9C3313F0B9E3665B22A58FD367F254AEF (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_initialCapacity, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RewindableAllocatorFactory_Initialize_mD79E43076F88992056BE03CDE7AD3AB5C23E05AA (const RuntimeMethod* method) ;
-inline bool MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, const RuntimeMethod*))MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_gshared_inline)(__this, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 RewindableAllocatorFactory_CreateAllocator_mDC1E8527A976304B6E5E2DBA18C4DBB935650AC7 (const RuntimeMethod* method) ;
-inline void MotionStorage_3_set_HasCurveAllocator_m4C09862C814FFA1B859C7B161AAD07F84CCE7E26_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, bool ___0_value, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, bool, const RuntimeMethod*))MotionStorage_3_set_HasCurveAllocator_m4C09862C814FFA1B859C7B161AAD07F84CCE7E26_gshared_inline)(__this, ___0_value, method);
-}
 inline RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73 (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* __this, const RuntimeMethod* method)
 {
 	return ((  RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* (*) (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*, const RuntimeMethod*))AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_gshared)(__this, method);
 }
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) ;
-inline void MotionStorage_3_ReleaseUpdateBuffers_m6D640B691B76BC2A926001F88B7B1CD252CEA2DC (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, const RuntimeMethod*))MotionStorage_3_ReleaseUpdateBuffers_m6D640B691B76BC2A926001F88B7B1CD252CEA2DC_gshared)(__this, method);
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline (int32_t ___0_x, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) ;
-inline void NativeArray_1__ctor_m583C7489D7AAC57700B48C9035CC3BE3379872E4 (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+inline void NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1 (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
 {
-	((  void (*) (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m583C7489D7AAC57700B48C9035CC3BE3379872E4_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+	((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
 }
 inline bool NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
 {
@@ -7945,14 +8207,6 @@ inline void NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D (Native
 {
 	((  void (*) (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*, const RuntimeMethod*))NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_gshared)(__this, method);
 }
-inline bool NativeArray_1_get_IsCreated_mED9E373415C2DF369294129F0C57FDC676521786_inline (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*, const RuntimeMethod*))NativeArray_1_get_IsCreated_mED9E373415C2DF369294129F0C57FDC676521786_gshared_inline)(__this, method);
-}
-inline void NativeArray_1_Dispose_m7CA9BD7607780DE85C8AC7B6A68E586F0B9843B6 (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, const RuntimeMethod* method)
-{
-	((  void (*) (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*, const RuntimeMethod*))NativeArray_1_Dispose_m7CA9BD7607780DE85C8AC7B6A68E586F0B9843B6_gshared)(__this, method);
-}
 inline void NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
 {
 	((  void (*) (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*, const RuntimeMethod*))NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_gshared)(__this, method);
@@ -7961,21 +8215,9 @@ inline Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MemoryExtensions_AsSpan_
 {
 	return ((  Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 (*) (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_gshared_inline)(___0_array, method);
 }
-inline Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 MemoryExtensions_AsSpan_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_m91A204DC7C63D0BECE8F34306CAB95AB8D24AB79_inline (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___0_array, const RuntimeMethod* method)
-{
-	return ((  Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 (*) (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_m91A204DC7C63D0BECE8F34306CAB95AB8D24AB79_gshared_inline)(___0_array, method);
-}
-inline Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method)
-{
-	return ((  Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 (*) (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_gshared_inline)(___0_array, method);
-}
 inline Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method)
 {
 	return ((  Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 (*) (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*))MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_gshared_inline)(___0_array, method);
-}
-inline void MotionStorage_3_GrowStorage_m890D6ADEE194C9381B7096BC1A182C2E91E2FBEA (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, const RuntimeMethod*))MotionStorage_3_GrowStorage_m890D6ADEE194C9381B7096BC1A182C2E91E2FBEA_gshared)(__this, ___0_minimumCapacity, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SparseSetCore_EnsureCapacity_mA7A43DB29C33527D4F0CA5AD784D3EB7882D9263 (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_capacity, const RuntimeMethod* method) ;
 inline void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
@@ -7985,14 +8227,6 @@ inline void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A87971
 inline void ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
 {
 	((  void (*) (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_gshared_inline)(___0_array, ___1_minimumCapacity, method);
-}
-inline void ArrayHelper_EnsureCapacity_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mA1642FCD6159111064A3CD70F82FAE7544BCD31E_inline (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mA1642FCD6159111064A3CD70F82FAE7544BCD31E_gshared_inline)(___0_array, ___1_minimumCapacity, method);
-}
-inline void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_gshared_inline)(___0_array, ___1_minimumCapacity, method);
 }
 inline void ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method)
 {
@@ -8006,156 +8240,31 @@ inline void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D0
 {
 	((  void (*) (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**, int32_t, const RuntimeMethod*))ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline)(___0_array, ___1_minimumCapacity, method);
 }
-inline bool MotionBuilder_3_get_HasConfiguration_m2E86F5BCB905B07E8B0C4CD63E410FEC3A6D805F_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, const RuntimeMethod*))MotionBuilder_3_get_HasConfiguration_m2E86F5BCB905B07E8B0C4CD63E410FEC3A6D805F_gshared_inline)(__this, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m4AEC9C3852D20B3EB2A2289FE202EBE11D551291_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, MotionBindData_tEC26E82716468225475648374331AC1843C49231*, const RuntimeMethod*))MotionStorage_3_CreateDefault_m4AEC9C3852D20B3EB2A2289FE202EBE11D551291_gshared_inline)(__this, ___0_builder, ___1_bindData, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mDB987A8BC8B17E4271D000A7990F42026B005C8A (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, MotionBindData_tEC26E82716468225475648374331AC1843C49231*, uint8_t, const RuntimeMethod*))MotionStorage_3_CreateConfigured_mDB987A8BC8B17E4271D000A7990F42026B005C8A_gshared)(__this, ___0_builder, ___1_bindData, ___2_timeKind, method);
-}
-inline void MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, const RuntimeMethod*))MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_gshared_inline)(__this, ___0_minimumCapacity, method);
-}
-inline void MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___0_values, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11*, const RuntimeMethod*))MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_gshared_inline)(__this, ___0_values, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, float, const RuntimeMethod*))MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_gshared_inline)(__this, ___0_index, ___1_duration, method);
-}
-inline bool MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, const RuntimeMethod*))MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_gshared_inline)(__this, method);
-}
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933 (Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___0_startValue, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_endValue, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* ___3_context, const RuntimeMethod* method) ;
-inline void MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*, const RuntimeMethod*))MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_gshared_inline)(___0_bindData, ___1_value, method);
-}
-inline MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method)
-{
-	return ((  MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, const RuntimeMethod*))MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_gshared_inline)(__this, ___0_index, method);
-}
-inline Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF** UnsafeUtility_As_TisRuntimeObject_TisAction_1_t84D0CA347FC997E1202ECA3ED828B057841444EF_m4C069123CD119069A3B79ACD3538EFFDD6AA3B99_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_inline (Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_obj, const RuntimeMethod* method)
-{
-	((  void (*) (Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, const RuntimeMethod*))Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_gshared_inline)(__this, ___0_obj, method);
-}
-inline Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A** UnsafeUtility_As_TisRuntimeObject_TisAction_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A_m25642B22A58E0C00A075FB5568690FDBC6AF7184_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_inline (Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method)
-{
-	((  void (*) (Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, RuntimeObject*, const RuntimeMethod*))Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_gshared_inline)(__this, ___0_arg1, ___1_arg2, method);
-}
-inline Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471** UnsafeUtility_As_TisRuntimeObject_TisAction_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471_m3349236EE14149975C0157AB2F0FDD77A0444548_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_inline (Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method)
-{
-	((  void (*) (Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, method);
-}
-inline Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2** UnsafeUtility_As_TisRuntimeObject_TisAction_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2_mEEA68CAB124714DFB7E02AF75AEB4E490BB9B279_inline (RuntimeObject** ___0_from, const RuntimeMethod* method)
-{
-	return ((  Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2** (*) (RuntimeObject**, const RuntimeMethod*))UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline)(___0_from, method);
-}
-inline void Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_inline (Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method)
-{
-	((  void (*) (Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_gshared_inline)(__this, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, method);
-}
-inline bool MotionBuilder_3_get_CancelOnError_mAC5C42CB7A41252D3BCA38764128F727BECF95E3_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, const RuntimeMethod*))MotionBuilder_3_get_CancelOnError_mAC5C42CB7A41252D3BCA38764128F727BECF95E3_gshared_inline)(__this, method);
-}
-inline bool MotionBuilder_3_get_SkipValuesDuringDelay_mDA1E237A86BE1B322C349FB3805C900FACFB9ACE_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157*, const RuntimeMethod*))MotionBuilder_3_get_SkipValuesDuringDelay_mDA1E237A86BE1B322C349FB3805C900FACFB9ACE_gshared_inline)(__this, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___0_animationCurve, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___1_allocator, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve_Dispose_m1C0E5159BB7F29FAD12B387C593A5C3A4E088E3C (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, float ___0_time, const RuntimeMethod* method) ;
-inline void MotionStorage_3_InvokeImmediate_m053C13BD9BE42075CF330BC906F77219647DA1E9 (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBindData_tEC26E82716468225475648374331AC1843C49231*, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11*, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13*, float, const RuntimeMethod*))MotionStorage_3_InvokeImmediate_m053C13BD9BE42075CF330BC906F77219647DA1E9_gshared)(___0_bindData, ___1_values, ___2_options, ___3_progress, method);
-}
-inline AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m3A3089994AC4E73D788628DE99D1374F1D1968B8 (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method)
-{
-	return ((  AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, const RuntimeMethod*))MotionStorage_3_GetCurveAllocator_m3A3089994AC4E73D788628DE99D1374F1D1968B8_gshared)(__this, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve__ctor_m3AD50473C7E68E08F43BDA4D59FF9DCA8EC4ADA4 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 ___0_allocator, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeAnimationCurve_CopyFrom_m7BA8522B4BF457E0D81780864E70DFD81004CE24 (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* __this, NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* ___0_animationCurve, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float EaseUtility_Evaluate_m81A1498D9148087F83081BED41176712D7EC4E50 (float ___0_t, int32_t ___1_ease, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) ;
-inline int32_t MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, const RuntimeMethod*))MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_gshared_inline)(__this, method);
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_index, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC ___0_sparseIndex, const RuntimeMethod* method) ;
 inline NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6 (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method)
 {
 	return ((  NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C (*) (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*, const RuntimeMethod*))NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_gshared)(__this, method);
 }
-inline void* NativeArrayUnsafeUtility_GetUnsafePtr_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m2B2259BC16CDEF5D68D4B374C295CEB57703BE69 (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 ___0_nativeArray, const RuntimeMethod* method)
-{
-	return ((  void* (*) (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8, const RuntimeMethod*))NativeArrayUnsafeUtility_GetUnsafePtr_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m2B2259BC16CDEF5D68D4B374C295CEB57703BE69_gshared)(___0_nativeArray, method);
-}
-inline void MotionStorage_3_RemoveAt_m7BB5E1BC59F9FDCA77B2509DB56FDFD19D28F6B1_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_outputPtr, const RuntimeMethod* method)
-{
-	((  void (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*, const RuntimeMethod*))MotionStorage_3_RemoveAt_m7BB5E1BC59F9FDCA77B2509DB56FDFD19D28F6B1_gshared_inline)(__this, ___0_denseIndex, ___1_outputPtr, method);
-}
-inline bool MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, const RuntimeMethod* method)
-{
-	return ((  bool (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, const RuntimeMethod*))MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_gshared_inline)(__this, ___0_denseIndex, method);
-}
-inline bool MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method)
-{
-	return ((  bool (*) (int32_t, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, const RuntimeMethod*))MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_gshared_inline)(___0_version, ___1_handle, method);
-}
-inline int32_t MotionStorage_3_TryCancelCore_m2CF7EE8B4EAB43F5B2697C384F58849CF7C2F69A (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCancelCore_m2CF7EE8B4EAB43F5B2697C384F58849CF7C2F69A_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) ;
-inline int32_t MotionStorage_3_TryCompleteCore_mACBDAEFB092EB9AE8321B63364ABD8822F22EE5F (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_TryCompleteCore_mACBDAEFB092EB9AE8321B63364ABD8822F22EE5F_gshared)(__this, ___0_handle, ___1_checkIsInSequence, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float* ___0_progress, const RuntimeMethod* method) ;
-inline Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method)
-{
-	return ((  Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, int32_t, double, float, const RuntimeMethod*))MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_gshared_inline)(__this, ___0_index, ___1_time, ___2_progress, method);
-}
-inline void MotionBinding_UpdateUnsafe_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m621BF75C1DBFC5B3C5F18084FB710AC73B593FC3_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method)
-{
-	((  void (*) (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562*, uint8_t, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*, const RuntimeMethod*))MotionBinding_UpdateUnsafe_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m621BF75C1DBFC5B3C5F18084FB710AC73B593FC3_gshared_inline)(__this, ___0_stateCount, ___1_value, method);
-}
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline (const RuntimeMethod* method) ;
 inline void Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* __this, Exception_t* ___0_obj, const RuntimeMethod* method)
 {
 	((  void (*) (Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04*, Exception_t*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
-}
-inline int32_t MotionStorage_3_GetCurrentDenseIndex_m358022A4C3978A274F5D5A40043E0158E197FF67 (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method)
-{
-	return ((  int32_t (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, int32_t, const RuntimeMethod*))MotionStorage_3_GetCurrentDenseIndex_m358022A4C3978A274F5D5A40043E0158E197FF67_gshared)(__this, ___0_handle, ___1_versionBeforeCallbacks, method);
 }
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, int32_t ___0_completedLoops, const RuntimeMethod* method) ;
@@ -8165,10 +8274,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionData_Update_m5B3BC2C8E45492DB46823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionData_TryGetPreviousLoopEnd_m42F5A9893ED5A1493B996BBAC40705A3F25F77A3 (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, double* ___1_endTime, float* ___2_progress, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138 (double* __this, double ___0_obj, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionState_get_WasStatusChanged_m9618DFD6BA628253A183FE3C50464674CDCEA95A (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* __this, const RuntimeMethod* method) ;
-inline Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method)
-{
-	return ((  Slot_tB6002893C782FCD2D9792AF666F295B90700F710* (*) (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3*, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375, bool, const RuntimeMethod*))MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_gshared_inline)(__this, ___0_handle, ___1_checkIsInSequence, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double MotionParameters_get_TotalDuration_mB7A505F6BCE808D3071AF959E08FC6B1ECCD9047 (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA (float ___0_val1, float ___1_val2, const RuntimeMethod* method) ;
@@ -8186,14 +8291,6 @@ inline void Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_inline (Span_
 inline void Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_inline (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219* __this, const RuntimeMethod* method)
 {
 	((  void (*) (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219*, const RuntimeMethod*))Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_gshared_inline)(__this, method);
-}
-inline void Span_1_Clear_m25EF34F9DFF69365E36A41C3A861AB2A05CAF178_inline (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4*, const RuntimeMethod*))Span_1_Clear_m25EF34F9DFF69365E36A41C3A861AB2A05CAF178_gshared_inline)(__this, method);
-}
-inline void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0*, const RuntimeMethod*))Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline)(__this, method);
 }
 inline Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* ___0_array, const RuntimeMethod* method)
 {
@@ -8218,10 +8315,6 @@ inline void Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_inline (Span_
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RewindableAllocator_Rewind_m8EB623F05C707C3AF52FF082A7C095FE3A1CE595 (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC (Type_t* ___0_left, Type_t* ___1_right, const RuntimeMethod* method) ;
-inline void NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1 (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
-{
-	((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
-}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Hint_Likely_m55D631F5AB972E280D08882560FBE559147FAF76 (bool ___0_condition, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Hint_Unlikely_m1EF9F222AAE0D7381F834FEB8150C13EBF7F49F2 (bool ___0_condition, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ColorMotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_ColorU2CLitMotion_NoOptionsU3E_Evaluate_m47C20EA6F76C9CAB31F112E1E397F76F6BFD78F0 (ColorMotionAdapter_tEF87C491C00A04C44F9A3B0F4F9C1A024CE635CC* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___0_startValue, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_endValue, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* ___3_context, const RuntimeMethod* method) ;
@@ -8328,6 +8421,7 @@ inline void MotionUpdateJob_3_Execute_m9679FFF0D9F46772FB72634FC8AF209E8C0CF074 
 {
 	((  void (*) (MotionUpdateJob_3_t8AA26A70E2CD3B19DC20EE68EA1DDF41615A82D6* IL2CPP_PARAMETER_RESTRICT, int32_t, const RuntimeMethod*))MotionUpdateJob_3_Execute_m9679FFF0D9F46772FB72634FC8AF209E8C0CF074_gshared)(__this, ___0_index, method);
 }
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933 (Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___0_startValue, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_endValue, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* ___3_context, const RuntimeMethod* method) ;
 inline void MotionUpdateJob_3_Execute_m060C2AC1B6F09146EBAA3AD71042C1E27080389C (MotionUpdateJob_3_t83809A0057060CE4C033BA96944D0831BFF26BD2* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method)
 {
 	((  void (*) (MotionUpdateJob_3_t83809A0057060CE4C033BA96944D0831BFF26BD2* IL2CPP_PARAMETER_RESTRICT, int32_t, const RuntimeMethod*))MotionUpdateJob_3_Execute_m060C2AC1B6F09146EBAA3AD71042C1E27080389C_gshared)(__this, ___0_index, method);
@@ -8851,6 +8945,630 @@ inline ReadOnlySpan_1_t32C8835D73D5F2ADCC5ED93FA71F63C5E9763632 NativeArray_1_As
 {
 	return ((  ReadOnlySpan_1_t32C8835D73D5F2ADCC5ED93FA71F63C5E9763632 (*) (NativeArray_1_tEA1CDFF3990541CCE5DB2228D58782D33425EB0A*, const RuntimeMethod*))NativeArray_1_AsReadOnlySpan_mEB51D2FA9019204933ADC8C10F7E9AD80531BF30_gshared)(__this, method);
 }
+inline void NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311 (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___3_array, const RuntimeMethod* method)
+{
+	((  void (*) (int32_t, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311_gshared)(___0_length, ___1_allocator, ___2_label, ___3_array, method);
+}
+inline int32_t UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_gshared_inline)(method);
+}
+inline void NativeArray_1__ctor_m94DB1A0F1293F5BAA65533ED74C41E31D71CA979 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m94DB1A0F1293F5BAA65533ED74C41E31D71CA979_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+}
+inline void NativeArray_1__ctor_m706770F04D53972002A0270E6A36E1F62424F12C (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m706770F04D53972002A0270E6A36E1F62424F12C_gshared)(__this, ___0_length, ___1_label, ___2_options, method);
+}
+inline void NativeArray_1_Copy_m167C399ACE743AD4E5EAA638832514D3AE20EB24 (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, const RuntimeMethod*))NativeArray_1_Copy_m167C399ACE743AD4E5EAA638832514D3AE20EB24_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1__ctor_m5454326832911BB54852CF56CF31FC92CDD6F7C2 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m5454326832911BB54852CF56CF31FC92CDD6F7C2_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline void NativeArray_1_Copy_m788277D24BE46571C950D7916354337F7B816FF5 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_Copy_m788277D24BE46571C950D7916354337F7B816FF5_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1__ctor_m2DF56A9DC07EFC286802B31E6C758635058E1ED8 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m2DF56A9DC07EFC286802B31E6C758635058E1ED8_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline int32_t UnsafeUtility_AlignOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m059BE52CE0384849D9EA7FD74C99AF7F0DC41DD7 (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_AlignOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m059BE52CE0384849D9EA7FD74C99AF7F0DC41DD7_gshared)(method);
+}
+inline AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E UnsafeUtility_ReadArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m54AC3B39A919A4CFAA2AC92FF86573A45CEFB222_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method)
+{
+	return ((  AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E (*) (void*, int32_t, const RuntimeMethod*))UnsafeUtility_ReadArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m54AC3B39A919A4CFAA2AC92FF86573A45CEFB222_gshared_inline)(___0_source, ___1_index, method);
+}
+inline void UnsafeUtility_WriteArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mF4F143B147157301EC77F0781222DCC7FB3A8AF9_inline (void* ___0_destination, int32_t ___1_index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___2_value, const RuntimeMethod* method)
+{
+	((  void (*) (void*, int32_t, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E, const RuntimeMethod*))UnsafeUtility_WriteArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mF4F143B147157301EC77F0781222DCC7FB3A8AF9_gshared_inline)(___0_destination, ___1_index, ___2_value, method);
+}
+inline bool NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_inline (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_gshared_inline)(__this, method);
+}
+inline void NativeArray_1_Dispose_mDE23364D98F461C925DB28A6A9D5C8580A56FD39 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_Dispose_mDE23364D98F461C925DB28A6A9D5C8580A56FD39_gshared)(__this, method);
+}
+inline JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m7ED6FF8C0641D506B813222D5A112A64F7F229BC (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	return ((  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, const RuntimeMethod*))NativeArray_1_Dispose_m7ED6FF8C0641D506B813222D5A112A64F7F229BC_gshared)(__this, ___0_inputDeps, method);
+}
+inline void NativeArray_1_CopyFrom_mE2F419B5E3C8A28259955075F3E31EE25E122076 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, const RuntimeMethod*))NativeArray_1_CopyFrom_mE2F419B5E3C8A28259955075F3E31EE25E122076_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m70098108D5A8BDDD15A1889C3A31EDC713A41FCE (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, const RuntimeMethod*))NativeArray_1_Copy_m70098108D5A8BDDD15A1889C3A31EDC713A41FCE_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyFrom_mBEB3D8F19F0489FBD222333C0F38C7855102EECD (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, const RuntimeMethod*))NativeArray_1_CopyFrom_mBEB3D8F19F0489FBD222333C0F38C7855102EECD_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m4A6E5CCECDBD2C3CFF57CAC97331D33711A28F16 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, const RuntimeMethod*))NativeArray_1_Copy_m4A6E5CCECDBD2C3CFF57CAC97331D33711A28F16_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyTo_mC8F11822B8C744CCA214E7739ACB4785508BAD64 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, const RuntimeMethod*))NativeArray_1_CopyTo_mC8F11822B8C744CCA214E7739ACB4785508BAD64_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_mD6450AAB95823920F19413C5B339F4C61DC3D6EC (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___1_dst, int32_t ___2_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, int32_t, const RuntimeMethod*))NativeArray_1_Copy_mD6450AAB95823920F19413C5B339F4C61DC3D6EC_gshared)(___0_src, ___1_dst, ___2_length, method);
+}
+inline AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* NativeArray_1_ToArray_m003D564A026C0285840D5EC870749E52621BB842 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_ToArray_m003D564A026C0285840D5EC870749E52621BB842_gshared)(__this, method);
+}
+inline void Enumerator__ctor_m1FAB0C4EE8F2F59F9FF7C80C2ACB1C5D5C7BD14B (Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A*, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))Enumerator__ctor_m1FAB0C4EE8F2F59F9FF7C80C2ACB1C5D5C7BD14B_gshared)(__this, ___0_array, method);
+}
+inline Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m6DC8CF2B66C4BD7EB5EC28D5B336EA6D691A1F94 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m6DC8CF2B66C4BD7EB5EC28D5B336EA6D691A1F94_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mBEC054758DEF5567CA903F0A2B686F66D18DC3E0 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mBEC054758DEF5567CA903F0A2B686F66D18DC3E0_gshared)(__this, method);
+}
+inline bool NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_other, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, const RuntimeMethod*))NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59_gshared)(__this, ___0_other, method);
+}
+inline bool NativeArray_1_Equals_m07F0E2CB92B752CACE3C2E40E1EA98A4B9E84D8E (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, RuntimeObject*, const RuntimeMethod*))NativeArray_1_Equals_m07F0E2CB92B752CACE3C2E40E1EA98A4B9E84D8E_gshared)(__this, ___0_obj, method);
+}
+inline int32_t NativeArray_1_GetHashCode_m603AF54D97A9C5D7CB291FCC18D9EA9A6DD40B1D (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_GetHashCode_m603AF54D97A9C5D7CB291FCC18D9EA9A6DD40B1D_gshared)(__this, method);
+}
+inline void NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_m809E533703ACB11E61D016626CB820EDCA0623DD (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, int32_t, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m809E533703ACB11E61D016626CB820EDCA0623DD_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8, int32_t, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mCCC659A0584F7EE8CA5829A8B2B312E741DDB36D (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 (*) (void*, int32_t, int32_t, const RuntimeMethod*))NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mCCC659A0584F7EE8CA5829A8B2B312E741DDB36D_gshared)(___0_dataPointer, ___1_length, ___2_allocator, method);
+}
+inline NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 NativeArray_1_GetSubArray_m31AEBD866D0D8756CF8ED1AA5FC705B6707F79B6 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_GetSubArray_m31AEBD866D0D8756CF8ED1AA5FC705B6707F79B6_gshared)(__this, ___0_start, ___1_length, method);
+}
+inline void ReadOnly__ctor_mA120EAA050251B020CBB42C82A4BDACD03991D1D (ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316*, void*, int32_t, const RuntimeMethod*))ReadOnly__ctor_mA120EAA050251B020CBB42C82A4BDACD03991D1D_gshared)(__this, ___0_buffer, ___1_length, method);
+}
+inline ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 NativeArray_1_AsReadOnly_m75252780E317B76858F4BA1B360CEC237A5509AC (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_AsReadOnly_m75252780E317B76858F4BA1B360CEC237A5509AC_gshared)(__this, method);
+}
+inline void Span_1__ctor_m01AAD111BB5AB6F2C7D299CF56F2F99AA0139BF6_inline (Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F*, void*, int32_t, const RuntimeMethod*))Span_1__ctor_m01AAD111BB5AB6F2C7D299CF56F2F99AA0139BF6_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B_gshared)(__this, method);
+}
+inline void ReadOnlySpan_1__ctor_mBDE80793F64E70DF80D96CAA5A8A1A8C3D03D44D_inline (ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A*, void*, int32_t, const RuntimeMethod*))ReadOnlySpan_1__ctor_mBDE80793F64E70DF80D96CAA5A8A1A8C3D03D44D_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060 (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A (*) (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*, const RuntimeMethod*))NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060_gshared)(__this, method);
+}
+inline void NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___3_array, const RuntimeMethod* method)
+{
+	((  void (*) (int32_t, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED_gshared)(___0_length, ___1_allocator, ___2_label, ___3_array, method);
+}
+inline int32_t UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_gshared_inline)(method);
+}
+inline void NativeArray_1__ctor_m765579A2B2BE7DC973D2BE94D684B8275D81092D (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m765579A2B2BE7DC973D2BE94D684B8275D81092D_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+}
+inline void NativeArray_1__ctor_m9B8EF7EB79C0E9A650F4F92282234CD3C65F68AD (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m9B8EF7EB79C0E9A650F4F92282234CD3C65F68AD_gshared)(__this, ___0_length, ___1_label, ___2_options, method);
+}
+inline void NativeArray_1_Copy_m26B34A79A6C1F72AA850436576663597F6D9DB05 (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, const RuntimeMethod*))NativeArray_1_Copy_m26B34A79A6C1F72AA850436576663597F6D9DB05_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1__ctor_m2D576EBC42257FA7E4D22C39CA3DB208FFA3FD0D (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m2D576EBC42257FA7E4D22C39CA3DB208FFA3FD0D_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline void NativeArray_1_Copy_m31855B3434FFC3822596C0CDA95B5F358A45A779 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_Copy_m31855B3434FFC3822596C0CDA95B5F358A45A779_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1__ctor_m8E88CD0FD56B47F74F7D7B0C50C67336DBE6523F (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m8E88CD0FD56B47F74F7D7B0C50C67336DBE6523F_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline int32_t UnsafeUtility_AlignOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m55CBD42505397C2C585C193FA2DB9264910F8D99 (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_AlignOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m55CBD42505397C2C585C193FA2DB9264910F8D99_gshared)(method);
+}
+inline BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D UnsafeUtility_ReadArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_mAD2E8BB847754DAFE09F5868548BEDDA822A2617_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method)
+{
+	return ((  BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D (*) (void*, int32_t, const RuntimeMethod*))UnsafeUtility_ReadArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_mAD2E8BB847754DAFE09F5868548BEDDA822A2617_gshared_inline)(___0_source, ___1_index, method);
+}
+inline void UnsafeUtility_WriteArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m91B4BE7F47C68D100E0A963FE8AEDB5C491546FA_inline (void* ___0_destination, int32_t ___1_index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___2_value, const RuntimeMethod* method)
+{
+	((  void (*) (void*, int32_t, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D, const RuntimeMethod*))UnsafeUtility_WriteArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m91B4BE7F47C68D100E0A963FE8AEDB5C491546FA_gshared_inline)(___0_destination, ___1_index, ___2_value, method);
+}
+inline bool NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_inline (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_gshared_inline)(__this, method);
+}
+inline void NativeArray_1_Dispose_m14480A36FA3BBB065BA382F4AA490543F873A64A (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_Dispose_m14480A36FA3BBB065BA382F4AA490543F873A64A_gshared)(__this, method);
+}
+inline JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mC66B74CC1F05AD5C12A11A61F4FCBB946E81E236 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	return ((  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, const RuntimeMethod*))NativeArray_1_Dispose_mC66B74CC1F05AD5C12A11A61F4FCBB946E81E236_gshared)(__this, ___0_inputDeps, method);
+}
+inline void NativeArray_1_CopyFrom_mB17891FD358A726783849F2EFDFBB17AC3C0EFD0 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, const RuntimeMethod*))NativeArray_1_CopyFrom_mB17891FD358A726783849F2EFDFBB17AC3C0EFD0_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m882016F0E10197ACB8A672FD18D028D1480D0510 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, const RuntimeMethod*))NativeArray_1_Copy_m882016F0E10197ACB8A672FD18D028D1480D0510_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyFrom_m2C08FC3588A9136FBEACDF485AF022282F9BA3AE (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, const RuntimeMethod*))NativeArray_1_CopyFrom_m2C08FC3588A9136FBEACDF485AF022282F9BA3AE_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m678FCD1F4D6A175A454BF55A58DF5C144EEB3B21 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, const RuntimeMethod*))NativeArray_1_Copy_m678FCD1F4D6A175A454BF55A58DF5C144EEB3B21_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyTo_m560754DE24C1E89156AE74BED172CFB60A4B8C5C (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, const RuntimeMethod*))NativeArray_1_CopyTo_m560754DE24C1E89156AE74BED172CFB60A4B8C5C_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m4A3B3A61725CDEBA7B955B26E7E56AD03335854B (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___1_dst, int32_t ___2_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, int32_t, const RuntimeMethod*))NativeArray_1_Copy_m4A3B3A61725CDEBA7B955B26E7E56AD03335854B_gshared)(___0_src, ___1_dst, ___2_length, method);
+}
+inline BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* NativeArray_1_ToArray_m763350BE2E2D05DEC97365FA17366025F0399C4E (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_ToArray_m763350BE2E2D05DEC97365FA17366025F0399C4E_gshared)(__this, method);
+}
+inline void Enumerator__ctor_m16F459C6AE63AAE9BFECDA074ECD7009DBA0F027 (Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1*, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))Enumerator__ctor_m16F459C6AE63AAE9BFECDA074ECD7009DBA0F027_gshared)(__this, ___0_array, method);
+}
+inline Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3872E3655912B8F3D6D56F6E37BF0391FB56C1C5 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3872E3655912B8F3D6D56F6E37BF0391FB56C1C5_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m62A8908E27B5AC3E208ED48AD7339CA47C6B7D7B (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m62A8908E27B5AC3E208ED48AD7339CA47C6B7D7B_gshared)(__this, method);
+}
+inline bool NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_other, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, const RuntimeMethod*))NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD_gshared)(__this, ___0_other, method);
+}
+inline bool NativeArray_1_Equals_mCBA113AA6A6AFE1978E463A20557CCCBBF1BCC17 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, RuntimeObject*, const RuntimeMethod*))NativeArray_1_Equals_mCBA113AA6A6AFE1978E463A20557CCCBBF1BCC17_gshared)(__this, ___0_obj, method);
+}
+inline int32_t NativeArray_1_GetHashCode_m2B9D0E0CDAB1C250E2078E0E6174738D15CADA68 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_GetHashCode_m2B9D0E0CDAB1C250E2078E0E6174738D15CADA68_gshared)(__this, method);
+}
+inline void NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_mEEA500A9030643B44B62ABE9D3859EDFBF47D2E0 (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, int32_t, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_mEEA500A9030643B44B62ABE9D3859EDFBF47D2E0_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A, int32_t, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m80E640F909CF44B11BAA14373E8DA1D738DE6976 (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A (*) (void*, int32_t, int32_t, const RuntimeMethod*))NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m80E640F909CF44B11BAA14373E8DA1D738DE6976_gshared)(___0_dataPointer, ___1_length, ___2_allocator, method);
+}
+inline NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A NativeArray_1_GetSubArray_mEE55F4D8A7D0F2103C1DF595086E1EADEB534006 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_GetSubArray_mEE55F4D8A7D0F2103C1DF595086E1EADEB534006_gshared)(__this, ___0_start, ___1_length, method);
+}
+inline void ReadOnly__ctor_mE72D2621B312E8F0A922A9F8D22CC11A05C07224 (ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285*, void*, int32_t, const RuntimeMethod*))ReadOnly__ctor_mE72D2621B312E8F0A922A9F8D22CC11A05C07224_gshared)(__this, ___0_buffer, ___1_length, method);
+}
+inline ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 NativeArray_1_AsReadOnly_m5CA11FE71BAE0D988BF60E7AD9C9BCFA48077683 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_AsReadOnly_m5CA11FE71BAE0D988BF60E7AD9C9BCFA48077683_gshared)(__this, method);
+}
+inline void Span_1__ctor_mF21BAD08783861F66A5DC64B2008B831D4E70ECD_inline (Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428*, void*, int32_t, const RuntimeMethod*))Span_1__ctor_mF21BAD08783861F66A5DC64B2008B831D4E70ECD_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0_gshared)(__this, method);
+}
+inline void ReadOnlySpan_1__ctor_mF08CD0D591791D31E721C8F03DC3632EC611942E_inline (ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7*, void*, int32_t, const RuntimeMethod*))ReadOnlySpan_1__ctor_mF08CD0D591791D31E721C8F03DC3632EC611942E_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9 (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 (*) (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*, const RuntimeMethod*))NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9_gshared)(__this, method);
+}
+inline void NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6 (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___3_array, const RuntimeMethod* method)
+{
+	((  void (*) (int32_t, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6_gshared)(___0_length, ___1_allocator, ___2_label, ___3_array, method);
+}
+inline int32_t UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_gshared_inline)(method);
+}
+inline void NativeArray_1__ctor_mAEE080A594D2B54E62742BCBAC067BD86B62EE90 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mAEE080A594D2B54E62742BCBAC067BD86B62EE90_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+}
+inline void NativeArray_1__ctor_mC7CCA47774C15E869943C6D056FA8C3F2B53F3EF (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mC7CCA47774C15E869943C6D056FA8C3F2B53F3EF_gshared)(__this, ___0_length, ___1_label, ___2_options, method);
+}
+inline void NativeArray_1_Copy_mC67FAED81D64BC31D0A2A8B8BDFAA8A4261D92BD (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, const RuntimeMethod*))NativeArray_1_Copy_mC67FAED81D64BC31D0A2A8B8BDFAA8A4261D92BD_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1__ctor_mDF94A03C63782D77B3D5F4F788A424544993BE1F (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mDF94A03C63782D77B3D5F4F788A424544993BE1F_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline void NativeArray_1_Copy_m719EDACD33408D6890A51AD6868EF6346148DE28 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_Copy_m719EDACD33408D6890A51AD6868EF6346148DE28_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1__ctor_m7702F2DE803145AA671C92F9552169E6DE7A783A (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m7702F2DE803145AA671C92F9552169E6DE7A783A_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline int32_t UnsafeUtility_AlignOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5B4E32041E8A04E0647429DB897DCBA762A68FD3 (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_AlignOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5B4E32041E8A04E0647429DB897DCBA762A68FD3_gshared)(method);
+}
+inline BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 UnsafeUtility_ReadArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m80C61348EC8F9D4F73F0AAA4A69A028E6D599DCD_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method)
+{
+	return ((  BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 (*) (void*, int32_t, const RuntimeMethod*))UnsafeUtility_ReadArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m80C61348EC8F9D4F73F0AAA4A69A028E6D599DCD_gshared_inline)(___0_source, ___1_index, method);
+}
+inline void UnsafeUtility_WriteArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m60CD2C2DE2B559F255B8BEA36B0554E698FF9651_inline (void* ___0_destination, int32_t ___1_index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___2_value, const RuntimeMethod* method)
+{
+	((  void (*) (void*, int32_t, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770, const RuntimeMethod*))UnsafeUtility_WriteArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m60CD2C2DE2B559F255B8BEA36B0554E698FF9651_gshared_inline)(___0_destination, ___1_index, ___2_value, method);
+}
+inline bool NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_inline (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_gshared_inline)(__this, method);
+}
+inline void NativeArray_1_Dispose_m5A2F540B8A0B4672A13EE680EB6884CF762D406F (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_Dispose_m5A2F540B8A0B4672A13EE680EB6884CF762D406F_gshared)(__this, method);
+}
+inline JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mA25B702D4831A5E474B3F0968F8ED10FCBBC1436 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	return ((  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, const RuntimeMethod*))NativeArray_1_Dispose_mA25B702D4831A5E474B3F0968F8ED10FCBBC1436_gshared)(__this, ___0_inputDeps, method);
+}
+inline void NativeArray_1_CopyFrom_mA243F322A56D652AE916F01E13D7FDDC6E4B5F51 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, const RuntimeMethod*))NativeArray_1_CopyFrom_mA243F322A56D652AE916F01E13D7FDDC6E4B5F51_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_mE12A5C5AE6BB1825C92F287C76BE81E7732DC9B9 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, const RuntimeMethod*))NativeArray_1_Copy_mE12A5C5AE6BB1825C92F287C76BE81E7732DC9B9_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyFrom_m1F538D41DE097556CBB659298DA245F6DD3ECCFE (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, const RuntimeMethod*))NativeArray_1_CopyFrom_m1F538D41DE097556CBB659298DA245F6DD3ECCFE_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m3D83074850B629DEE6462BA944D69A040D92EC55 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, const RuntimeMethod*))NativeArray_1_Copy_m3D83074850B629DEE6462BA944D69A040D92EC55_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyTo_mA2FEEC24E65B2F9EBB41C6924C094AF55403A210 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, const RuntimeMethod*))NativeArray_1_CopyTo_mA2FEEC24E65B2F9EBB41C6924C094AF55403A210_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_mBBCA7627EBB2A9AC8F2AB7A2E6C12143A57CB226 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___1_dst, int32_t ___2_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, int32_t, const RuntimeMethod*))NativeArray_1_Copy_mBBCA7627EBB2A9AC8F2AB7A2E6C12143A57CB226_gshared)(___0_src, ___1_dst, ___2_length, method);
+}
+inline BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* NativeArray_1_ToArray_mA86F681637D70B5F6A04BB2A900EDB4857D3F7FE (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_ToArray_mA86F681637D70B5F6A04BB2A900EDB4857D3F7FE_gshared)(__this, method);
+}
+inline void Enumerator__ctor_m4074495970E9F759894B188DA27268FA1C2992B8 (Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D*, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))Enumerator__ctor_m4074495970E9F759894B188DA27268FA1C2992B8_gshared)(__this, ___0_array, method);
+}
+inline Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m85494DC1F9313590545FC2E840312AB90D6CD6EA (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m85494DC1F9313590545FC2E840312AB90D6CD6EA_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m7D8D02168E25ECD6D9473D02B1AC8E4E264EAC4B (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m7D8D02168E25ECD6D9473D02B1AC8E4E264EAC4B_gshared)(__this, method);
+}
+inline bool NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_other, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, const RuntimeMethod*))NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1_gshared)(__this, ___0_other, method);
+}
+inline bool NativeArray_1_Equals_mE7B003A9B7B79D1345BD2682ADF6C0C551B9C246 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, RuntimeObject*, const RuntimeMethod*))NativeArray_1_Equals_mE7B003A9B7B79D1345BD2682ADF6C0C551B9C246_gshared)(__this, ___0_obj, method);
+}
+inline int32_t NativeArray_1_GetHashCode_m8B7B901F76CC0B394CF66C528B30D2A0D173C0FE (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_GetHashCode_m8B7B901F76CC0B394CF66C528B30D2A0D173C0FE_gshared)(__this, method);
+}
+inline void NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_m3C8445765F2437C76F8176DE03BFB5C1DCF9C2B5 (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, int32_t, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m3C8445765F2437C76F8176DE03BFB5C1DCF9C2B5_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5, int32_t, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5CD57FB361E6EBF62A47AA548A0FFE1C0B6506AF (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 (*) (void*, int32_t, int32_t, const RuntimeMethod*))NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5CD57FB361E6EBF62A47AA548A0FFE1C0B6506AF_gshared)(___0_dataPointer, ___1_length, ___2_allocator, method);
+}
+inline NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 NativeArray_1_GetSubArray_m8997C869A1D3EF6D80F17531A422B4D39923A0D9 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_GetSubArray_m8997C869A1D3EF6D80F17531A422B4D39923A0D9_gshared)(__this, ___0_start, ___1_length, method);
+}
+inline void ReadOnly__ctor_mB2462277037DD988324F6A0310DB71EA7291BFAF (ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06*, void*, int32_t, const RuntimeMethod*))ReadOnly__ctor_mB2462277037DD988324F6A0310DB71EA7291BFAF_gshared)(__this, ___0_buffer, ___1_length, method);
+}
+inline ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 NativeArray_1_AsReadOnly_m2AE5AAA2FDC578AE4D9F1F81445D583F64A14A85 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_AsReadOnly_m2AE5AAA2FDC578AE4D9F1F81445D583F64A14A85_gshared)(__this, method);
+}
+inline void Span_1__ctor_m9FE72D8E9D60D129E0A6FE327E9982DE56C0EB26_inline (Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4*, void*, int32_t, const RuntimeMethod*))Span_1__ctor_m9FE72D8E9D60D129E0A6FE327E9982DE56C0EB26_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E_gshared)(__this, method);
+}
+inline void ReadOnlySpan_1__ctor_m23A2EF1FEC9801997E5F5C73EAB52A57692E7ED4_inline (ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0*, void*, int32_t, const RuntimeMethod*))ReadOnlySpan_1__ctor_m23A2EF1FEC9801997E5F5C73EAB52A57692E7ED4_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90 (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 (*) (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*, const RuntimeMethod*))NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90_gshared)(__this, method);
+}
+inline void NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___3_array, const RuntimeMethod* method)
+{
+	((  void (*) (int32_t, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A_gshared)(___0_length, ___1_allocator, ___2_label, ___3_array, method);
+}
+inline int32_t UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_gshared_inline)(method);
+}
+inline void NativeArray_1__ctor_m5D9AB1CF4D2E70F87BE8C5DA8BB700B0DBAEC960 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, int32_t, int32_t, int32_t, const RuntimeMethod*))NativeArray_1__ctor_m5D9AB1CF4D2E70F87BE8C5DA8BB700B0DBAEC960_gshared)(__this, ___0_length, ___1_allocator, ___2_options, method);
+}
+inline void NativeArray_1__ctor_mA8E5992CF1EAF76831BD9DE55A386B15807E3E99 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, int32_t, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mA8E5992CF1EAF76831BD9DE55A386B15807E3E99_gshared)(__this, ___0_length, ___1_label, ___2_options, method);
+}
+inline void NativeArray_1_Copy_m24815A04281FB260621EF4920B96C4CEE13CAB84 (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, const RuntimeMethod*))NativeArray_1_Copy_m24815A04281FB260621EF4920B96C4CEE13CAB84_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1__ctor_mE40C293BFA24EE41B32F2BFF962F72FAA6012F78 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mE40C293BFA24EE41B32F2BFF962F72FAA6012F78_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline void NativeArray_1_Copy_m1DF6686F643A0470EA0A5075AEF3F0648444B9DF (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_Copy_m1DF6686F643A0470EA0A5075AEF3F0648444B9DF_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1__ctor_mFD309BDAFFD264F33C1712261D516A9F805CD09B (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, const RuntimeMethod*))NativeArray_1__ctor_mFD309BDAFFD264F33C1712261D516A9F805CD09B_gshared)(__this, ___0_array, ___1_allocator, method);
+}
+inline int32_t UnsafeUtility_AlignOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mF3C94D338538921769D4BE4B37F358E2B7CC6DAC (const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (const RuntimeMethod*))UnsafeUtility_AlignOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mF3C94D338538921769D4BE4B37F358E2B7CC6DAC_gshared)(method);
+}
+inline BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C UnsafeUtility_ReadArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mDE41FFE3160D153E47D8D93EF29E4B9C3DB23D20_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method)
+{
+	return ((  BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C (*) (void*, int32_t, const RuntimeMethod*))UnsafeUtility_ReadArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mDE41FFE3160D153E47D8D93EF29E4B9C3DB23D20_gshared_inline)(___0_source, ___1_index, method);
+}
+inline void UnsafeUtility_WriteArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m32FE612078445C09645A5FEFCADD35BF1B5497D3_inline (void* ___0_destination, int32_t ___1_index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___2_value, const RuntimeMethod* method)
+{
+	((  void (*) (void*, int32_t, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C, const RuntimeMethod*))UnsafeUtility_WriteArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m32FE612078445C09645A5FEFCADD35BF1B5497D3_gshared_inline)(___0_destination, ___1_index, ___2_value, method);
+}
+inline bool NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_inline (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_gshared_inline)(__this, method);
+}
+inline void NativeArray_1_Dispose_mA3D54D1E44E17257DFC13BBDFE600D925406640A (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_Dispose_mA3D54D1E44E17257DFC13BBDFE600D925406640A_gshared)(__this, method);
+}
+inline JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m6B313008FBE7D1E8456880F9A2DD0FAF8129BFB7 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	return ((  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, const RuntimeMethod*))NativeArray_1_Dispose_m6B313008FBE7D1E8456880F9A2DD0FAF8129BFB7_gshared)(__this, ___0_inputDeps, method);
+}
+inline void NativeArray_1_CopyFrom_mB280BE00676AC7061938256BE15F071EA1FA6BEB (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, const RuntimeMethod*))NativeArray_1_CopyFrom_mB280BE00676AC7061938256BE15F071EA1FA6BEB_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m972AAB1C884C3E9E75569E28E6C04D2ED34F19F8 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, const RuntimeMethod*))NativeArray_1_Copy_m972AAB1C884C3E9E75569E28E6C04D2ED34F19F8_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyFrom_m9CE7A36D39B4BD7E21871A64A539C886705938DB (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, const RuntimeMethod*))NativeArray_1_CopyFrom_m9CE7A36D39B4BD7E21871A64A539C886705938DB_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_m548042D914E974E7CA957FF7101282FB991C4C61 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___1_dst, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, const RuntimeMethod*))NativeArray_1_Copy_m548042D914E974E7CA957FF7101282FB991C4C61_gshared)(___0_src, ___1_dst, method);
+}
+inline void NativeArray_1_CopyTo_m7C2CE7192DF7C11808F0E59E3814C642FF638552 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, const RuntimeMethod*))NativeArray_1_CopyTo_m7C2CE7192DF7C11808F0E59E3814C642FF638552_gshared)(__this, ___0_array, method);
+}
+inline void NativeArray_1_Copy_mECD5F888874C3E5DA1D9B72DFD575AD28873DC03 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___1_dst, int32_t ___2_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, int32_t, const RuntimeMethod*))NativeArray_1_Copy_mECD5F888874C3E5DA1D9B72DFD575AD28873DC03_gshared)(___0_src, ___1_dst, ___2_length, method);
+}
+inline BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* NativeArray_1_ToArray_mEC1F0E0F1B19D66C039FE58BEC70693B8CFE33D6 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_ToArray_mEC1F0E0F1B19D66C039FE58BEC70693B8CFE33D6_gshared)(__this, method);
+}
+inline void Enumerator__ctor_m057BA2EDF328C403363A959B25DBE16392E4A769 (Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___0_array, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE*, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))Enumerator__ctor_m057BA2EDF328C403363A959B25DBE16392E4A769_gshared)(__this, ___0_array, method);
+}
+inline Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF18F8C59ADB557B2A812CBCCBC7D859857B85996 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF18F8C59ADB557B2A812CBCCBC7D859857B85996_gshared)(__this, method);
+}
+inline RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mE51C75193DA4FBB2EFD70CF2BF5E0CA55245A768 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mE51C75193DA4FBB2EFD70CF2BF5E0CA55245A768_gshared)(__this, method);
+}
+inline bool NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_other, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, const RuntimeMethod*))NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021_gshared)(__this, ___0_other, method);
+}
+inline bool NativeArray_1_Equals_m7EC89C70E2C12383C39A543253DE9DF1DB595B64 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	return ((  bool (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, RuntimeObject*, const RuntimeMethod*))NativeArray_1_Equals_m7EC89C70E2C12383C39A543253DE9DF1DB595B64_gshared)(__this, ___0_obj, method);
+}
+inline int32_t NativeArray_1_GetHashCode_mFA621939446DAED58E8B2145FFF16877BEB4430D (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_GetHashCode_mFA621939446DAED58E8B2145FFF16877BEB4430D_gshared)(__this, method);
+}
+inline void NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_mF869FF2FAAF65EC38681298D46710BFC16354BD3 (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, int32_t, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_mF869FF2FAAF65EC38681298D46710BFC16354BD3_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline void NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method)
+{
+	((  void (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6, int32_t, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992_gshared)(___0_src, ___1_srcIndex, ___2_dst, ___3_dstIndex, ___4_length, method);
+}
+inline NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mBFB234403D303902894FFB4EB54A5E18967E992C (void* ___0_dataPointer, int32_t ___1_length, int32_t ___2_allocator, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 (*) (void*, int32_t, int32_t, const RuntimeMethod*))NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mBFB234403D303902894FFB4EB54A5E18967E992C_gshared)(___0_dataPointer, ___1_length, ___2_allocator, method);
+}
+inline NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 NativeArray_1_GetSubArray_mAAFCAE95043FA0C2D484830944798CA9663DA2FD (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	return ((  NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, int32_t, int32_t, const RuntimeMethod*))NativeArray_1_GetSubArray_mAAFCAE95043FA0C2D484830944798CA9663DA2FD_gshared)(__this, ___0_start, ___1_length, method);
+}
+inline void ReadOnly__ctor_mA5963D85C7E9D7EB5E0E9730BD37485A1675D6EE (ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1* __this, void* ___0_buffer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1*, void*, int32_t, const RuntimeMethod*))ReadOnly__ctor_mA5963D85C7E9D7EB5E0E9730BD37485A1675D6EE_gshared)(__this, ___0_buffer, ___1_length, method);
+}
+inline ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 NativeArray_1_AsReadOnly_m75BDCB4A006A1524203A98AE5EAB0950E8C429E7 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_AsReadOnly_m75BDCB4A006A1524203A98AE5EAB0950E8C429E7_gshared)(__this, method);
+}
+inline void Span_1__ctor_m5920942D03E19FCD04594BB9B2A9C7A2AE3F7072_inline (Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF*, void*, int32_t, const RuntimeMethod*))Span_1__ctor_m5920942D03E19FCD04594BB9B2A9C7A2AE3F7072_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144 (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144_gshared)(__this, method);
+}
+inline void ReadOnlySpan_1__ctor_m1C14A30AB208DABA8FE2D42B54BAA260A4191F01_inline (ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method)
+{
+	((  void (*) (ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130*, void*, int32_t, const RuntimeMethod*))ReadOnlySpan_1__ctor_m1C14A30AB208DABA8FE2D42B54BAA260A4191F01_gshared_inline)(__this, ___0_pointer, ___1_length, method);
+}
+inline ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method)
+{
+	return ((  ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 (*) (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*, const RuntimeMethod*))NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB_gshared)(__this, method);
+}
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SparseIndex__ctor_mE2B01B52B0AAF9C71B3A3348D72571D1F459EBF6 (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, int32_t ___0_index, int32_t ___1_version, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MotionData_GetEasedValue_mDE2CC8C13F67B1B2D52651726F564695895E9360_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float ___0_value, const RuntimeMethod* method) ;
@@ -8864,14 +9582,6 @@ inline void Span_1__ctor_m894455B23FF1FC83B6A9246F00AC4C8341026212_inline (Span_
 {
 	((  void (*) (Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219*, MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*, const RuntimeMethod*))Span_1__ctor_m894455B23FF1FC83B6A9246F00AC4C8341026212_gshared_inline)(__this, ___0_array, method);
 }
-inline void Span_1__ctor_m1611C5A684767CDE7860763CC9FFD14974BE21C4_inline (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4* __this, MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___0_array, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4*, MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5*, const RuntimeMethod*))Span_1__ctor_m1611C5A684767CDE7860763CC9FFD14974BE21C4_gshared_inline)(__this, ___0_array, method);
-}
-inline void Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method)
-{
-	((  void (*) (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0*, NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*, const RuntimeMethod*))Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_gshared_inline)(__this, ___0_array, method);
-}
 inline void Span_1__ctor_m513968BDBFF3CFCE89F3F77FE44CAB22CA474EF9_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method)
 {
 	((  void (*) (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*))Span_1__ctor_m513968BDBFF3CFCE89F3F77FE44CAB22CA474EF9_gshared_inline)(__this, ___0_array, method);
@@ -8884,14 +9594,6 @@ inline void Array_Resize_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399
 {
 	((  void (*) (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5EE60E2CED7F6DFE5877159230CAAA8D6B4B38FF_gshared)(___0_array, ___1_newSize, method);
 }
-inline void Array_Resize_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mE48E17DF097FE10F96640B818D000718C8E2E5DC (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
-{
-	((  void (*) (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mE48E17DF097FE10F96640B818D000718C8E2E5DC_gshared)(___0_array, ___1_newSize, method);
-}
-inline void Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
-{
-	((  void (*) (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**, int32_t, const RuntimeMethod*))Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F_gshared)(___0_array, ___1_newSize, method);
-}
 inline void Array_Resize_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_m45618D7E1F43B18775E30C583A982C48E8C953C7 (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
 {
 	((  void (*) (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**, int32_t, const RuntimeMethod*))Array_Resize_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_m45618D7E1F43B18775E30C583A982C48E8C953C7_gshared)(___0_array, ___1_newSize, method);
@@ -8903,14 +9605,6 @@ inline void Array_Resize_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872
 inline void Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
 {
 	((  void (*) (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**, int32_t, const RuntimeMethod*))Array_Resize_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDEA5A67641D397AE82678232B46E377173ED4297_gshared)(___0_array, ___1_newSize, method);
-}
-inline bool MotionBuilder_3_get_UsesPooledValues_mD7BBCDA33592B9612F2E493C08287C90ADC1F766_inline (const RuntimeMethod* method)
-{
-	return ((  bool (*) (const RuntimeMethod*))MotionBuilder_3_get_UsesPooledValues_mD7BBCDA33592B9612F2E493C08287C90ADC1F766_gshared_inline)(method);
-}
-inline void PooledValues_Read_mBC7A34B869C8D8C6135190CD691B86A4895CAFBF (PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5* __this, int32_t ___0_expectedVersion, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___1_result, const RuntimeMethod* method)
-{
-	((  void (*) (PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5*, int32_t, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11*, const RuntimeMethod*))PooledValues_Read_mBC7A34B869C8D8C6135190CD691B86A4895CAFBF_gshared)(__this, ___0_expectedVersion, ___1_result, method);
 }
 inline void Span_1__ctor_m9BAC4ED1E302C4ACF321FA2203A7C01FB97B7DFD_inline (Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B* __this, SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method)
 {
@@ -8938,4104 +9632,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsNaN_mF2BC6D1FD48131
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 67756
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:63>
-		int32_t L_0 = __this->___U3CIdU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67757
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m8E177A6260E0CCF624D97B9B8A08523E11995763_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:64>
-		int32_t L_0 = __this->___tail;
-		return L_0;
-	}
-}
-// Method Definition Index: 67758
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_mDD4EB1858F28FD0C559D6AD7B39EE2F256E9667C_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:65>
-		int32_t L_0 = __this->___customEaseCount;
-		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67759
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = __this->___U3CHasCurveAllocatorU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67760
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m4C09862C814FFA1B859C7B161AAD07F84CCE7E26_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, bool ___0_value, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = ___0_value;
-		__this->___U3CHasCurveAllocatorU3Ek__BackingField = L_0;
-		return;
-	}
-}
-// Method Definition Index: 67761
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_m8A4184C4BAE92393DBAA122CCECD5133CB36B0C0_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:68>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67762
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* MotionStorage_3_get_ValuesArray_mB4B2088DE42FF5FB31B9D9AC93321228D5D50BFA_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:69>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_0 = __this->___valuesArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67763
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* MotionStorage_3_get_OptionsArray_m884A239724C03A5D4BBE9FE522186C5B5BF8467C_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:70>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_0 = __this->___optionsArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67764
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m4F9921C890F75BF5224540223D8E46EDD1402B6C_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:71>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67765
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_m0632E442E14A93B4AAC88565D2927189C6E9C765_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:72>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
-		return L_0;
-	}
-}
-// Method Definition Index: 67766
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mE5EE12984404801EBC176AD468144FB60498F4FE_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:73>
-		int32_t L_0 = __this->___dispatchVersion;
-		return L_0;
-	}
-}
-// Method Definition Index: 67767
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_m06DAFFE2C752D4CDFF8329AEE894A51C9747AAAA_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:94>
-		int32_t L_0 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		return;
-	}
-}
-// Method Definition Index: 67768
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m24BAB74B228958E4B6AAB0F26558D1067AC91DA9_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_id, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:75>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F*)il2cpp_codegen_object_new(SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F_il2cpp_TypeInfo_var);
-		SparseSetCore__ctor_mB5E552E9C3313F0B9E3665B22A58FD367F254AEF(L_0, ((int32_t)32), NULL);
-		__this->___sparseSetCore = L_0;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___sparseSetCore), (void*)L_0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:76>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_1 = (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*)(SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB*)SZArrayNew(SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___sparseIndexLookup = L_1;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___sparseIndexLookup), (void*)L_1);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:78>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_2 = (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*)(MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E*)SZArrayNew(MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___coreArray = L_2;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___coreArray), (void*)L_2);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:79>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_3 = (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5*)(MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 3), (uint32_t)((int32_t)32));
-		__this->___valuesArray = L_3;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___valuesArray), (void*)L_3);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:80>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_4 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)(NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)SZArrayNew(il2cpp_rgctx_data(method->klass->rgctx_data, 4), (uint32_t)((int32_t)32));
-		__this->___optionsArray = L_4;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___optionsArray), (void*)L_4);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:81>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_5 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61*)SZArrayNew(MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___bindingArray = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___bindingArray), (void*)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:82>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_6 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE*)SZArrayNew(MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___callbackArray = L_6;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___callbackArray), (void*)L_6);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:83>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)32));
-		__this->___dispatchFlagsArray = L_7;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___dispatchFlagsArray), (void*)L_7);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:96>
-		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2((RuntimeObject*)__this, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:98>
-		int32_t L_8 = ___0_id;
-		__this->___U3CIdU3Ek__BackingField = L_8;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:99>
-		il2cpp_codegen_runtime_class_init_inline(RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		RewindableAllocatorFactory_Initialize_mD79E43076F88992056BE03CDE7AD3AB5C23E05AA(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:100>
-		return;
-	}
-}
-// Method Definition Index: 67769
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m3A3089994AC4E73D788628DE99D1374F1D1968B8_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:104>
-		bool L_0;
-		L_0 = MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
-		if (L_0)
-		{
-			goto IL_001a;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:106>
-		il2cpp_codegen_runtime_class_init_inline(RewindableAllocatorFactory_tBF6F7583BAE9CC1D16AE516C6D30CB333E85CBEA_il2cpp_TypeInfo_var);
-		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0 L_1;
-		L_1 = RewindableAllocatorFactory_CreateAllocator_mDC1E8527A976304B6E5E2DBA18C4DBB935650AC7(NULL);
-		__this->___allocator = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:107>
-		MotionStorage_3_set_HasCurveAllocator_m4C09862C814FFA1B859C7B161AAD07F84CCE7E26_inline(__this, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 6));
-	}
-
-IL_001a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:110>
-		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* L_2 = (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*)(&__this->___allocator);
-		RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* L_3;
-		L_3 = AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73(L_2, AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_4;
-		L_4 = RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline(L_3, NULL);
-		return L_4;
-	}
-}
-// Method Definition Index: 67770
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 MotionStorage_3_GetUpdateOutput_mFDF44A553B5F2931CFDE23D959147087D27E6D4D_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_count, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	int32_t V_1 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:115>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* L_0 = (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*)(&__this->___updateOutput);
-		int32_t L_1;
-		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:116>
-		int32_t L_2 = ___0_count;
-		int32_t L_3 = V_0;
-		if ((((int32_t)L_2) > ((int32_t)L_3)))
-		{
-			goto IL_0016;
-		}
-	}
-	{
-		int32_t L_4 = ___0_count;
-		int32_t L_5 = V_0;
-		if ((((int32_t)L_4) > ((int32_t)((int32_t)(L_5/4)))))
-		{
-			goto IL_0037;
-		}
-	}
-
-IL_0016:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:118>
-		MotionStorage_3_ReleaseUpdateBuffers_m6D640B691B76BC2A926001F88B7B1CD252CEA2DC(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:120>
-		int32_t L_6 = ___0_count;
-		int32_t L_7 = ___0_count;
-		int32_t L_8;
-		L_8 = math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline(L_7, NULL);
-		int32_t L_9;
-		L_9 = math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline(L_6, L_8, NULL);
-		V_1 = L_9;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:121>
-		int32_t L_10 = V_1;
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 L_11;
-		memset((&L_11), 0, sizeof(L_11));
-		NativeArray_1__ctor_m583C7489D7AAC57700B48C9035CC3BE3379872E4((&L_11), L_10, (int32_t)4, (int32_t)0, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
-		__this->___updateOutput = L_11;
-	}
-
-IL_0037:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:124>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 L_12 = __this->___updateOutput;
-		return L_12;
-	}
-}
-// Method Definition Index: 67771
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_mF5A42FFCD95C2EF202863227CBC8C585B1CBAAD1_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:129>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_0 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		bool L_1;
-		L_1 = NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline(L_0, NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		if (L_1)
-		{
-			goto IL_002b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:130>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* L_2 = (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*)(&__this->___updateOutput);
-		int32_t L_3;
-		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_2)->___m_Length);
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_4;
-		L_4 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D((int32_t)4, NULL);
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 L_5;
-		memset((&L_5), 0, sizeof(L_5));
-		NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA((&L_5), L_3, L_4, NativeList_1__ctor_m5697273576B6FA770C7C26B21495B790E0D88EFA_RuntimeMethod_var);
-		__this->___updateCompletedIndices = L_5;
-		goto IL_0036;
-	}
-
-IL_002b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:132>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_6 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D(L_6, NativeList_1_Clear_mFF2A9DF92D06E801580682242510539BA186CD9D_RuntimeMethod_var);
-	}
-
-IL_0036:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:134>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 L_7 = __this->___updateCompletedIndices;
-		return L_7;
-	}
-}
-// Method Definition Index: 67772
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_m6D640B691B76BC2A926001F88B7B1CD252CEA2DC_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:139>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* L_0 = (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*)(&__this->___updateOutput);
-		bool L_1;
-		L_1 = NativeArray_1_get_IsCreated_mED9E373415C2DF369294129F0C57FDC676521786_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		if (!L_1)
-		{
-			goto IL_0018;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:139>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* L_2 = (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*)(&__this->___updateOutput);
-		NativeArray_1_Dispose_m7CA9BD7607780DE85C8AC7B6A68E586F0B9843B6(L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 13));
-	}
-
-IL_0018:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:140>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_3 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		bool L_4;
-		L_4 = NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_inline(L_3, NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_RuntimeMethod_var);
-		if (!L_4)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:140>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_5 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E(L_5, NativeList_1_Dispose_m84213D7E2FCB5934C5E1C073C68F55FBD0383E1E_RuntimeMethod_var);
-	}
-
-IL_0030:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:141>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* L_6 = (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*)(&__this->___updateOutput);
-		il2cpp_codegen_initobj(L_6, sizeof(NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:142>
-		NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* L_7 = (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213*)(&__this->___updateCompletedIndices);
-		il2cpp_codegen_initobj(L_7, sizeof(NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:143>
-		return;
-	}
-}
-// Method Definition Index: 67773
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_m0C22CE31178FE108FF3E57AD699EA0A3EECC5A63_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:146>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_inline(L_0, MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		return L_1;
-	}
-}
-// Method Definition Index: 67774
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 MotionStorage_3_GetValuesSpan_mB2D6F4E9B1E95D951901FF08C11E190DD46F5438_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:147>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_0 = __this->___valuesArray;
-		Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_m91A204DC7C63D0BECE8F34306CAB95AB8D24AB79_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
-		return L_1;
-	}
-}
-// Method Definition Index: 67775
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MotionStorage_3_GetOptionsSpan_m5C983F1D23EF501C4FC5289BA0575B6B7541E2DA_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:148>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_0 = __this->___optionsArray;
-		Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
-		return L_1;
-	}
-}
-// Method Definition Index: 67776
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_mA1BC866C5A3CD76AAA57EB67B825214F7E69A44B_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:149>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
-		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_1;
-		L_1 = MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline(L_0, MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		return L_1;
-	}
-}
-// Method Definition Index: 67777
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_m3BA8DE88AD0A445345DBF35F957B0FE3E6A42DB6_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:152>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_2 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)))->___State);
-		return L_2;
-	}
-}
-// Method Definition Index: 67778
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_m71D0CE0413ED504AAC405C5741911C3E623970D6_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:155>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_0 = __this->___callbackArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-	}
-}
-// Method Definition Index: 67779
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_mDA5859BB093579B51327DAD33A7C75DDFAD900C6_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:158>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___dispatchFlagsArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)0);
-		return;
-	}
-}
-// Method Definition Index: 67780
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:163>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
-		NullCheck(L_0);
-		int32_t L_1 = ___0_minimumCapacity;
-		if ((((int32_t)((int32_t)(((RuntimeArray*)L_0)->max_length))) >= ((int32_t)L_1)))
-		{
-			goto IL_0012;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:164>
-		int32_t L_2 = ___0_minimumCapacity;
-		MotionStorage_3_GrowStorage_m890D6ADEE194C9381B7096BC1A182C2E91E2FBEA(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-	}
-
-IL_0012:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:165>
-		return;
-	}
-}
-// Method Definition Index: 67781
-IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_m890D6ADEE194C9381B7096BC1A182C2E91E2FBEA_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:170>
-		int32_t L_0 = __this->___layoutVersion;
-		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:171>
-		int32_t L_1 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:172>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_2 = __this->___sparseSetCore;
-		int32_t L_3 = ___0_minimumCapacity;
-		NullCheck(L_2);
-		SparseSetCore_EnsureCapacity_mA7A43DB29C33527D4F0CA5AD784D3EB7882D9263(L_2, L_3, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:173>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** L_4 = (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB**)(&__this->___sparseIndexLookup);
-		int32_t L_5 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_inline(L_4, L_5, ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:174>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** L_6 = (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E**)(&__this->___coreArray);
-		int32_t L_7 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_inline(L_6, L_7, ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:175>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** L_8 = (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5**)(&__this->___valuesArray);
-		int32_t L_9 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mA1642FCD6159111064A3CD70F82FAE7544BCD31E_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 19));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:176>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_10 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)(&__this->___optionsArray);
-		int32_t L_11 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_inline(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 21));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:177>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** L_12 = (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61**)(&__this->___bindingArray);
-		int32_t L_13 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_inline(L_12, L_13, ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:178>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** L_14 = (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE**)(&__this->___callbackArray);
-		int32_t L_15 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_inline(L_14, L_15, ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:179>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_16 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)(&__this->___dispatchFlagsArray);
-		int32_t L_17 = ___0_minimumCapacity;
-		ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_inline(L_16, L_17, ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:180>
-		return;
-	}
-}
-// Method Definition Index: 67782
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_m650C78F2C64BC690A904DC7854FFDD7724A5F357_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:185>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_0 = ___0_builder;
-		bool L_1;
-		L_1 = MotionBuilder_3_get_HasConfiguration_m2E86F5BCB905B07E8B0C4CD63E410FEC3A6D805F_inline(L_0, il2cpp_rgctx_method(method->klass->rgctx_data, 24));
-		if (L_1)
-		{
-			goto IL_0014;
-		}
-	}
-	{
-		uint8_t L_2 = ___2_timeKind;
-		if (L_2)
-		{
-			goto IL_0014;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:186>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_3 = ___0_builder;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_4 = ___1_bindData;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_5;
-		L_5 = MotionStorage_3_CreateDefault_m4AEC9C3852D20B3EB2A2289FE202EBE11D551291_inline(__this, L_3, L_4, il2cpp_rgctx_method(method->klass->rgctx_data, 26));
-		return L_5;
-	}
-
-IL_0014:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:188>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_6 = ___0_builder;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_7 = ___1_bindData;
-		uint8_t L_8 = ___2_timeKind;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9;
-		L_9 = MotionStorage_3_CreateConfigured_mDB987A8BC8B17E4271D000A7990F42026B005C8A(__this, L_6, L_7, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 27));
-		return L_9;
-	}
-}
-// Method Definition Index: 67783
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m4AEC9C3852D20B3EB2A2289FE202EBE11D551291_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
-{
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	float V_1 = 0.0f;
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	int32_t V_3 = 0;
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_4 = NULL;
-	int32_t V_5 = 0;
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:194>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___1_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		if (L_1)
-		{
-			goto IL_003c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:196>
-		int32_t L_2 = __this->___tail;
-		V_5 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:197>
-		int32_t L_3 = V_5;
-		MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_inline(__this, ((int32_t)il2cpp_codegen_add(L_3, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:198>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_4 = ___0_builder;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_5 = __this->___valuesArray;
-		int32_t L_6 = V_5;
-		NullCheck(L_5);
-		MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_inline(L_4, ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:199>
-		int32_t L_7 = V_5;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_8 = ___0_builder;
-		float L_9 = L_8->___Duration;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10;
-		L_10 = MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_inline(__this, L_7, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_10;
-	}
-
-IL_003c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:202>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_11 = ___0_builder;
-		MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_inline(L_11, (&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:203>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_12 = ___0_builder;
-		float L_13 = L_12->___Duration;
-		V_1 = L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:204>
-		il2cpp_codegen_initobj((&V_2), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:205>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_14 = ___0_builder;
-		bool L_15;
-		L_15 = MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_inline(L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
-		if (!L_15)
-		{
-			goto IL_0092;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:207>
-		Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* L_16 = (&V_7);
-		il2cpp_codegen_initobj(L_16, sizeof(Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177));
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_17 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&(&V_0)->___Start);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_18 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&(&V_0)->___End);
-		MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* L_19 = (&V_8);
-		il2cpp_codegen_initobj(L_19, sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_20;
-		L_20 = Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933(L_16, L_17, L_18, (&V_2), L_19, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		V_6 = L_20;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:208>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_inline(L_21, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-	}
-
-IL_0092:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:211>
-		int32_t L_22 = __this->___tail;
-		V_3 = L_22;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:212>
-		int32_t L_23 = V_3;
-		MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_inline(__this, ((int32_t)il2cpp_codegen_add(L_23, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:213>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_24 = __this->___valuesArray;
-		int32_t L_25 = V_3;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 L_26 = V_0;
-		NullCheck(L_24);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11)L_26);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:214>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_27 = __this->___optionsArray;
-		int32_t L_28 = V_3;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_29 = V_2;
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_29);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:215>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_30 = __this->___bindingArray;
-		int32_t L_31 = V_3;
-		NullCheck(L_30);
-		V_4 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:216>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_32 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_33 = ___1_bindData;
-		RuntimeObject* L_34 = L_33->___UpdateAction;
-		L_32->___UpdateAction = L_34;
-		Il2CppCodeGenWriteBarrier((void**)(&L_32->___UpdateAction), (void*)L_34);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_35 = ___1_bindData;
-		RuntimeObject* L_36 = L_35->___State0;
-		if (!L_36)
-		{
-			goto IL_00ec;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_37 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_38 = ___1_bindData;
-		RuntimeObject* L_39 = L_38->___State0;
-		L_37->___State0 = L_39;
-		Il2CppCodeGenWriteBarrier((void**)(&L_37->___State0), (void*)L_39);
-	}
-
-IL_00ec:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_40 = ___1_bindData;
-		RuntimeObject* L_41 = L_40->___State1;
-		if (!L_41)
-		{
-			goto IL_0101;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_42 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_43 = ___1_bindData;
-		RuntimeObject* L_44 = L_43->___State1;
-		L_42->___State1 = L_44;
-		Il2CppCodeGenWriteBarrier((void**)(&L_42->___State1), (void*)L_44);
-	}
-
-IL_0101:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_45 = ___1_bindData;
-		RuntimeObject* L_46 = L_45->___State2;
-		if (!L_46)
-		{
-			goto IL_0116;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_47 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
-		RuntimeObject* L_49 = L_48->___State2;
-		L_47->___State2 = L_49;
-		Il2CppCodeGenWriteBarrier((void**)(&L_47->___State2), (void*)L_49);
-	}
-
-IL_0116:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:220>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_50 = __this->___coreArray;
-		int32_t L_51 = V_3;
-		NullCheck(L_50);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_52 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_50)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_51)))->___Parameters);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_53 = ___1_bindData;
-		uint8_t L_54 = L_53->___StateCount;
-		L_52->___BindingMeta = (uint8_t)((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_54)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:222>
-		int32_t L_55 = V_3;
-		float L_56 = V_1;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_57;
-		L_57 = MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_inline(__this, L_55, L_56, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_57;
-	}
-}
-// Method Definition Index: 67784
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:229>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:230>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_3 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_2->___State);
-		L_3->___Status = (uint8_t)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:231>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_4 = L_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_5 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_4->___Parameters);
-		L_5->___PlaybackSpeed = (1.0f);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:232>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_6 = L_4;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_7 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		float L_8 = ___1_duration;
-		L_7->___Duration = L_8;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:233>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_9 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		L_9->___Loops = 1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:234>
-		int32_t L_10 = ___0_index;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11;
-		L_11 = MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_inline(__this, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
-		return L_11;
-	}
-}
-// Method Definition Index: 67785
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method) 
-{
-	RuntimeObject* V_0 = NULL;
-	uint8_t V_1 = 0x0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:240>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___0_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:241>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_2 = ___0_bindData;
-		uint8_t L_3 = L_2->___StateCount;
-		V_1 = L_3;
-		uint8_t L_4 = V_1;
-		switch (L_4)
-		{
-			case 0:
-			{
-				goto IL_0025;
-			}
-			case 1:
-			{
-				goto IL_0039;
-			}
-			case 2:
-			{
-				goto IL_0053;
-			}
-			case 3:
-			{
-				goto IL_0073;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF** L_5;
-		L_5 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_t84D0CA347FC997E1202ECA3ED828B057841444EF_m4C069123CD119069A3B79ACD3538EFFDD6AA3B99_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 45));
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* L_6 = *((Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF**)L_5);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_7 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_8 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_7);
-		NullCheck(L_6);
-		Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_inline(L_6, L_8, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 48));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		return;
-	}
-
-IL_0039:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A** L_9;
-		L_9 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A_m25642B22A58E0C00A075FB5568690FDBC6AF7184_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 49));
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* L_10 = *((Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A**)L_9);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_11 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_12 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_11);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_13 = ___0_bindData;
-		RuntimeObject* L_14 = L_13->___State0;
-		NullCheck(L_10);
-		Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_inline(L_10, L_12, L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 52));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		return;
-	}
-
-IL_0053:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471** L_15;
-		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471_m3349236EE14149975C0157AB2F0FDD77A0444548_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 53));
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* L_16 = *((Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471**)L_15);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_17 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_18 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_17);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___0_bindData;
-		RuntimeObject* L_20 = L_19->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___0_bindData;
-		RuntimeObject* L_22 = L_21->___State1;
-		NullCheck(L_16);
-		Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_inline(L_16, L_18, L_20, L_22, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 56));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		return;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:246>
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2** L_23;
-		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2_mEEA68CAB124714DFB7E02AF75AEB4E490BB9B279_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 57));
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* L_24 = *((Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2**)L_23);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_25 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_26 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_25);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_27 = ___0_bindData;
-		RuntimeObject* L_28 = L_27->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_29 = ___0_bindData;
-		RuntimeObject* L_30 = L_29->___State1;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_31 = ___0_bindData;
-		RuntimeObject* L_32 = L_31->___State2;
-		NullCheck(L_24);
-		Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_inline(L_24, L_26, L_28, L_30, L_32, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 60));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:248>
-		return;
-	}
-}
-// Method Definition Index: 67786
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_mDB987A8BC8B17E4271D000A7990F42026B005C8A_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
-{
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	bool V_5 = false;
-	bool V_6 = false;
-	int32_t V_7 = 0;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 V_9;
-	memset((&V_9), 0, sizeof(V_9));
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* V_11 = NULL;
-	NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 V_12;
-	memset((&V_12), 0, sizeof(V_12));
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B2_0 = NULL;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B1_0 = NULL;
-	int32_t G_B3_0 = 0;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* G_B3_1 = NULL;
-	int32_t G_B8_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:252>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:253>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:254>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:255>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:256>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:257>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:258>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:259>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:260>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:261>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:262>
-		il2cpp_codegen_initobj((&V_8), sizeof(MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC));
-		uint8_t L_0 = ___2_timeKind;
-		(&V_8)->___TimeKind = L_0;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_1 = ___0_builder;
-		float L_2 = L_1->___Duration;
-		(&V_8)->___Duration = L_2;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_3 = ___0_builder;
-		float L_4 = L_3->___Delay;
-		(&V_8)->___Delay = L_4;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_5 = ___0_builder;
-		uint8_t L_6 = L_5->___DelayType;
-		(&V_8)->___DelayType = L_6;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_7 = ___0_builder;
-		int32_t L_8 = L_7->___Ease;
-		(&V_8)->___Ease = L_8;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_9 = ___0_builder;
-		int32_t L_10 = L_9->___Loops;
-		(&V_8)->___Loops = L_10;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_11 = ___0_builder;
-		uint8_t L_12 = L_11->___LoopType;
-		(&V_8)->___LoopType = L_12;
-		(&V_8)->___PlaybackSpeed = (1.0f);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_13 = V_8;
-		V_0 = L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:263>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_14 = ___0_builder;
-		MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_inline(L_14, (&V_1), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:264>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_15 = ___0_builder;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_16 = L_15->___Options;
-		V_2 = L_16;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:265>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:266>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:267>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:268>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:269>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:270>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:271>
-		il2cpp_codegen_initobj((&V_9), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_17 = ___1_bindData;
-		RuntimeObject* L_18 = L_17->___UpdateAction;
-		(&V_9)->___UpdateAction = L_18;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___UpdateAction), (void*)L_18);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___1_bindData;
-		RuntimeObject* L_20 = L_19->___State0;
-		(&V_9)->___State0 = L_20;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State0), (void*)L_20);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
-		RuntimeObject* L_22 = L_21->___State1;
-		(&V_9)->___State1 = L_22;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State1), (void*)L_22);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_23 = ___1_bindData;
-		RuntimeObject* L_24 = L_23->___State2;
-		(&V_9)->___State2 = L_24;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_9)->___State2), (void*)L_24);
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_25 = V_9;
-		V_3 = L_25;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:272>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:273>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:274>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:275>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:276>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:277>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:278>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:279>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:280>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:281>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:282>
-		il2cpp_codegen_initobj((&V_10), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_26 = ___0_builder;
-		bool L_27;
-		L_27 = MotionBuilder_3_get_CancelOnError_mAC5C42CB7A41252D3BCA38764128F727BECF95E3_inline(L_26, il2cpp_rgctx_method(method->klass->rgctx_data, 61));
-		(&V_10)->___CancelOnError = L_27;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_28 = ___0_builder;
-		bool L_29;
-		L_29 = MotionBuilder_3_get_SkipValuesDuringDelay_mDA1E237A86BE1B322C349FB3805C900FACFB9ACE_inline(L_28, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		(&V_10)->___SkipValuesDuringDelay = L_29;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_30 = ___0_builder;
-		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_31 = L_30->___OnLoopCompleteAction;
-		(&V_10)->___OnLoopCompleteAction = L_31;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnLoopCompleteAction), (void*)L_31);
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_32 = ___0_builder;
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_33 = L_32->___OnCancelAction;
-		(&V_10)->___OnCancelAction = L_33;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnCancelAction), (void*)L_33);
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_34 = ___0_builder;
-		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_35 = L_34->___OnCompleteAction;
-		(&V_10)->___OnCompleteAction = L_35;
-		Il2CppCodeGenWriteBarrier((void**)(&(&V_10)->___OnCompleteAction), (void*)L_35);
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_36 = V_10;
-		V_4 = L_36;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:283>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:284>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:285>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_37 = ___1_bindData;
-		RuntimeObject* L_38 = L_37->___UpdateAction;
-		if (L_38)
-		{
-			G_B2_0 = (&V_0);
-			goto IL_0115;
-		}
-		G_B1_0 = (&V_0);
-	}
-	{
-		G_B3_0 = 0;
-		G_B3_1 = G_B1_0;
-		goto IL_011e;
-	}
-
-IL_0115:
-	{
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_39 = ___1_bindData;
-		uint8_t L_40 = L_39->___StateCount;
-		G_B3_0 = ((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_40)));
-		G_B3_1 = G_B2_0;
-	}
-
-IL_011e:
-	{
-		G_B3_1->___BindingMeta = (uint8_t)G_B3_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:286>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_41 = ___0_builder;
-		bool L_42;
-		L_42 = MotionBuilder_3_get_SkipValuesDuringDelay_mDA1E237A86BE1B322C349FB3805C900FACFB9ACE_inline(L_41, il2cpp_rgctx_method(method->klass->rgctx_data, 62));
-		if (!L_42)
-		{
-			goto IL_0138;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:286>
-		uint8_t* L_43 = (uint8_t*)(&(&V_0)->___BindingMeta);
-		uint8_t* L_44 = L_43;
-		int32_t L_45 = *((uint8_t*)L_44);
-		*((int8_t*)L_44) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_45|8)));
-	}
-
-IL_0138:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:287>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_46 = ___0_builder;
-		bool L_47;
-		L_47 = MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_inline(L_46, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
-		if (!L_47)
-		{
-			goto IL_014b;
-		}
-	}
-	{
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
-		RuntimeObject* L_49 = L_48->___UpdateAction;
-		G_B8_0 = ((!(((RuntimeObject*)(RuntimeObject*)L_49) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
-		goto IL_014c;
-	}
-
-IL_014b:
-	{
-		G_B8_0 = 0;
-	}
-
-IL_014c:
-	{
-		V_5 = (bool)G_B8_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:288>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_50 = V_0;
-		int32_t L_51 = L_50.___Ease;
-		V_6 = (bool)((((int32_t)L_51) == ((int32_t)((int32_t)31)))? 1 : 0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:289>
-		bool L_52 = V_6;
-		if (!L_52)
-		{
-			goto IL_01d5;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:291>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_53 = ___0_builder;
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_54 = L_53->___AnimationCurve;
-		V_11 = L_54;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:292>
-		bool L_55 = V_5;
-		if (!L_55)
-		{
-			goto IL_01bf;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:295>
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_56 = V_11;
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_57;
-		L_57 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D((int32_t)2, NULL);
-		NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2((&V_12), L_56, L_57, NULL);
-	}
-	{
-		auto __finallyBlock = il2cpp::utils::Finally([&]
-		{
-
-FINALLY_01b1:
-			{
-				NativeAnimationCurve_Dispose_m1C0E5159BB7F29FAD12B387C593A5C3A4E088E3C((&V_12), NULL);
-				return;
-			}
-		});
-		try
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:296>
-			MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_58 = ___1_bindData;
-			AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_59 = V_11;
-			NullCheck(L_59);
-			float L_60;
-			L_60 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_59, (0.0f), NULL);
-			il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-			MotionStorage_3_InvokeImmediate_m053C13BD9BE42075CF330BC906F77219647DA1E9(L_58, (&V_1), (&V_2), L_60, il2cpp_rgctx_method(method->klass->rgctx_data, 63));
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:297>
-			AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_61;
-			L_61 = MotionStorage_3_GetCurveAllocator_m3A3089994AC4E73D788628DE99D1374F1D1968B8(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 64));
-			NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 L_62;
-			memset((&L_62), 0, sizeof(L_62));
-			NativeAnimationCurve__ctor_m3AD50473C7E68E08F43BDA4D59FF9DCA8EC4ADA4((&L_62), L_61, NULL);
-			(&V_0)->___AnimationCurve = L_62;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:298>
-			NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969* L_63 = (NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969*)(&(&V_0)->___AnimationCurve);
-			NativeAnimationCurve_CopyFrom_m7BA8522B4BF457E0D81780864E70DFD81004CE24(L_63, (&V_12), NULL);
-			goto IL_01f3;
-		}
-		catch(Il2CppExceptionWrapper& e)
-		{
-			__finallyBlock.StoreException(e.ex);
-		}
-	}
-
-IL_01bf:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:302>
-		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_64 = V_11;
-		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_65;
-		L_65 = MotionStorage_3_GetCurveAllocator_m3A3089994AC4E73D788628DE99D1374F1D1968B8(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 64));
-		NativeAnimationCurve_t2949B4B8979B2D99A45497DBD4C2DDADF33BD969 L_66;
-		memset((&L_66), 0, sizeof(L_66));
-		NativeAnimationCurve__ctor_m79972267B1924C44D34A2CAA6BCC66DA165E18C2((&L_66), L_64, L_65, NULL);
-		(&V_0)->___AnimationCurve = L_66;
-		goto IL_01f3;
-	}
-
-IL_01d5:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:305>
-		bool L_67 = V_5;
-		if (!L_67)
-		{
-			goto IL_01f3;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:307>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_68 = ___1_bindData;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_69 = V_0;
-		int32_t L_70 = L_69.___Ease;
-		float L_71;
-		L_71 = EaseUtility_Evaluate_m81A1498D9148087F83081BED41176712D7EC4E50((0.0f), L_70, NULL);
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		MotionStorage_3_InvokeImmediate_m053C13BD9BE42075CF330BC906F77219647DA1E9(L_68, (&V_1), (&V_2), L_71, il2cpp_rgctx_method(method->klass->rgctx_data, 63));
-	}
-
-IL_01f3:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:310>
-		int32_t L_72 = __this->___tail;
-		V_7 = L_72;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:311>
-		int32_t L_73 = V_7;
-		MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_inline(__this, ((int32_t)il2cpp_codegen_add(L_73, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:312>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_74 = __this->___coreArray;
-		int32_t L_75 = V_7;
-		NullCheck(L_74);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_76 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_74)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_75)))->___State);
-		L_76->___Status = (uint8_t)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:313>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_77 = __this->___coreArray;
-		int32_t L_78 = V_7;
-		NullCheck(L_77);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC L_79 = V_0;
-		((L_77)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_78)))->___Parameters = L_79;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:314>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_80 = __this->___valuesArray;
-		int32_t L_81 = V_7;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 L_82 = V_1;
-		NullCheck(L_80);
-		(L_80)->SetAt(static_cast<il2cpp_array_size_t>(L_81), (MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11)L_82);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:315>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_83 = __this->___optionsArray;
-		int32_t L_84 = V_7;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_85 = V_2;
-		NullCheck(L_83);
-		(L_83)->SetAt(static_cast<il2cpp_array_size_t>(L_84), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_85);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:316>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_86 = __this->___bindingArray;
-		int32_t L_87 = V_7;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_88 = V_3;
-		NullCheck(L_86);
-		(L_86)->SetAt(static_cast<il2cpp_array_size_t>(L_87), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_88);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:317>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_89 = __this->___callbackArray;
-		int32_t L_90 = V_7;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_91 = V_4;
-		NullCheck(L_89);
-		(L_89)->SetAt(static_cast<il2cpp_array_size_t>(L_90), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_91);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:318>
-		bool L_92 = V_6;
-		if (!L_92)
-		{
-			goto IL_027b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:318>
-		int32_t L_93 = __this->___customEaseCount;
-		__this->___customEaseCount = ((int32_t)il2cpp_codegen_add(L_93, 1));
-	}
-
-IL_027b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:319>
-		int32_t L_94 = V_7;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_95;
-		L_95 = MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_inline(__this, L_94, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
-		return L_95;
-	}
-}
-// Method Definition Index: 67787
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m053C13BD9BE42075CF330BC906F77219647DA1E9_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___1_values, NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* ___2_options, float ___3_progress, const RuntimeMethod* method) 
-{
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:324>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:325>
-		Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* L_0 = (&V_1);
-		il2cpp_codegen_initobj(L_0, sizeof(Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177));
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_1 = ___1_values;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_2 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_1->___Start);
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_3 = ___1_values;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_4 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_3->___End);
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* L_5 = ___2_options;
-		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		float L_6 = ___3_progress;
-		(&V_2)->___Progress = L_6;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_7;
-		L_7 = Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933(L_0, L_2, L_4, L_5, (&V_2), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 39));
-		V_0 = L_7;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:326>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_8 = ___0_bindData;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 43));
-		MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_inline(L_8, (&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 42));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:327>
-		return;
-	}
-}
-// Method Definition Index: 67788
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:332>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_2;
-		L_2 = SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline(L_0, L_1, NULL);
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:333>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_3 = __this->___sparseIndexLookup;
-		int32_t L_4 = ___0_index;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_5 = V_0;
-		NullCheck(L_3);
-		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:334>
-		int32_t L_6 = ___0_index;
-		__this->___tail = ((int32_t)il2cpp_codegen_add(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:335>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:336>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:337>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:338>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:339>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:340>
-		il2cpp_codegen_initobj((&V_1), sizeof(MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375));
-		int32_t L_7;
-		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_0), NULL);
-		(&V_1)->___Index = L_7;
-		int32_t L_8;
-		L_8 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_0), NULL);
-		(&V_1)->___Version = L_8;
-		int32_t L_9;
-		L_9 = MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
-		(&V_1)->___StorageId = L_9;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = V_1;
-		return L_10;
-	}
-}
-// Method Definition Index: 67789
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m7BB5E1BC59F9FDCA77B2509DB56FDFD19D28F6B1_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_outputPtr, const RuntimeMethod* method) 
-{
-	uint8_t V_0 = 0x0;
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:346>
-		int32_t L_0 = __this->___customEaseCount;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_1 = __this->___coreArray;
-		int32_t L_2 = ___0_denseIndex;
-		NullCheck(L_1);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_3 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2)))->___Parameters);
-		int32_t L_4 = L_3->___Ease;
-		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)31)))))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:348>
-		int32_t L_5 = __this->___customEaseCount;
-		__this->___customEaseCount = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
-	}
-
-IL_0031:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:350>
-		int32_t L_6 = __this->___tail;
-		__this->___tail = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:353>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		int32_t L_8 = ___0_denseIndex;
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_9 = __this->___coreArray;
-		int32_t L_10 = __this->___tail;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		NullCheck(L_7);
-		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399)L_12);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:354>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = __this->___tail;
-		NullCheck(L_13);
-		il2cpp_codegen_initobj(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14))), sizeof(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:355>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_15 = __this->___valuesArray;
-		int32_t L_16 = ___0_denseIndex;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_17 = __this->___valuesArray;
-		int32_t L_18 = __this->___tail;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		NullCheck(L_15);
-		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11)L_20);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:356>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_21 = __this->___valuesArray;
-		int32_t L_22 = __this->___tail;
-		NullCheck(L_21);
-		il2cpp_codegen_initobj(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), sizeof(MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:357>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_23 = __this->___optionsArray;
-		int32_t L_24 = ___0_denseIndex;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_25 = __this->___optionsArray;
-		int32_t L_26 = __this->___tail;
-		NullCheck(L_25);
-		int32_t L_27 = L_26;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
-		NullCheck(L_23);
-		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_28);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:358>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_29 = __this->___optionsArray;
-		int32_t L_30 = __this->___tail;
-		NullCheck(L_29);
-		il2cpp_codegen_initobj(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:359>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_31 = __this->___bindingArray;
-		int32_t L_32 = ___0_denseIndex;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_33 = __this->___bindingArray;
-		int32_t L_34 = __this->___tail;
-		NullCheck(L_33);
-		int32_t L_35 = L_34;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
-		NullCheck(L_31);
-		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_36);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:360>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
-		int32_t L_38 = __this->___tail;
-		NullCheck(L_37);
-		il2cpp_codegen_initobj(((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38))), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:361>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
-		int32_t L_40 = ___0_denseIndex;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_41 = __this->___callbackArray;
-		int32_t L_42 = __this->___tail;
-		NullCheck(L_41);
-		int32_t L_43 = L_42;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
-		NullCheck(L_39);
-		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_44);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:362>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_45 = __this->___callbackArray;
-		int32_t L_46 = __this->___tail;
-		NullCheck(L_45);
-		il2cpp_codegen_initobj(((L_45)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_46))), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:363>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___dispatchFlagsArray;
-		int32_t L_48 = __this->___tail;
-		NullCheck(L_47);
-		int32_t L_49 = L_48;
-		uint8_t L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
-		V_0 = L_50;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:364>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___dispatchFlagsArray;
-		int32_t L_52 = ___0_denseIndex;
-		uint8_t L_53 = V_0;
-		NullCheck(L_51);
-		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(L_52), (uint8_t)L_53);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:365>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = __this->___dispatchFlagsArray;
-		int32_t L_55 = __this->___tail;
-		NullCheck(L_54);
-		(L_54)->SetAt(static_cast<il2cpp_array_size_t>(L_55), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:366>
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_56 = ___1_outputPtr;
-		if ((((intptr_t)L_56) == ((intptr_t)((uintptr_t)0))))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		int32_t L_57 = ___0_denseIndex;
-		int32_t L_58 = __this->___tail;
-		if ((((int32_t)L_57) == ((int32_t)L_58)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		uint8_t L_59 = V_0;
-		if (!((int32_t)((int32_t)L_59&4)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:368>
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_60 = ___1_outputPtr;
-		int32_t L_61 = ___0_denseIndex;
-		uint32_t L_62 = sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_63 = ___1_outputPtr;
-		int32_t L_64 = __this->___tail;
-		uint32_t L_65 = sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_66 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)((Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_64), (int32_t)L_65)))));
-		*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)((Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_61), (int32_t)L_62)))) = L_66;
-	}
-
-IL_01a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:372>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_67 = __this->___sparseIndexLookup;
-		int32_t L_68 = ___0_denseIndex;
-		NullCheck(L_67);
-		int32_t L_69 = L_68;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
-		V_1 = L_70;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:373>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_71 = __this->___sparseIndexLookup;
-		int32_t L_72 = ___0_denseIndex;
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_73 = __this->___sparseIndexLookup;
-		int32_t L_74 = __this->___tail;
-		NullCheck(L_73);
-		int32_t L_75 = L_74;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_76 = (L_73)->GetAt(static_cast<il2cpp_array_size_t>(L_75));
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_77 = L_76;
-		V_3 = L_77;
-		NullCheck(L_71);
-		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(L_72), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_77);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_78 = V_3;
-		V_2 = L_78;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:374>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_79 = __this->___sparseIndexLookup;
-		int32_t L_80 = __this->___tail;
-		NullCheck(L_79);
-		il2cpp_codegen_initobj(((L_79)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_80))), sizeof(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:377>
-		int32_t L_81;
-		L_81 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_2), NULL);
-		if (!L_81)
-		{
-			goto IL_0206;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:379>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_82 = __this->___sparseSetCore;
-		int32_t L_83;
-		L_83 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_2), NULL);
-		NullCheck(L_82);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_84;
-		L_84 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_82, L_83, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:380>
-		int32_t L_85 = ___0_denseIndex;
-		L_84->___DenseIndex = L_85;
-	}
-
-IL_0206:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:384>
-		int32_t L_86;
-		L_86 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_1), NULL);
-		if (!L_86)
-		{
-			goto IL_021b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:386>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_87 = __this->___sparseSetCore;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_88 = V_1;
-		NullCheck(L_87);
-		SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline(L_87, L_88, NULL);
-	}
-
-IL_021b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:388>
-		return;
-	}
-}
-// Method Definition Index: 67790
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_m85AF1876D245AA65F8982F0C51EDA8BB0C8655A3_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* V_1 = NULL;
-	int32_t V_2 = 0;
-	int32_t V_3 = 0;
-	uintptr_t G_B6_0;
-	memset((&G_B6_0), 0, sizeof(G_B6_0));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:392>
-		int32_t L_0 = __this->___layoutVersion;
-		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:393>
-		int32_t L_1 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:394>
-		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_2;
-		L_2 = NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6((&___0_completedIndices), NativeList_1_AsArray_m935271AC90F399A1587B9D82894E71067F6769A6_RuntimeMethod_var);
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
-		V_2 = 0;
-		goto IL_004c;
-	}
-
-IL_0028:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:398>
-		int32_t L_3 = V_2;
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_4 = __this->___sparseIndexLookup;
-		int32_t L_5 = V_2;
-		int32_t L_6;
-		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_5);
-		NullCheck(L_4);
-		int32_t L_7;
-		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline(((L_4)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), NULL);
-		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_3, (L_7));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
-		int32_t L_8 = V_2;
-		V_2 = ((int32_t)il2cpp_codegen_add(L_8, 1));
-	}
-
-IL_004c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:396>
-		int32_t L_9 = V_2;
-		int32_t L_10;
-		L_10 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
-		if ((((int32_t)L_9) < ((int32_t)L_10)))
-		{
-			goto IL_0028;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:401>
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* L_11 = (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8*)(&__this->___updateOutput);
-		bool L_12;
-		L_12 = NativeArray_1_get_IsCreated_mED9E373415C2DF369294129F0C57FDC676521786_inline(L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 12));
-		if (L_12)
-		{
-			goto IL_0067;
-		}
-	}
-	{
-		G_B6_0 = ((uintptr_t)0);
-		goto IL_0072;
-	}
-
-IL_0067:
-	{
-		NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8 L_13 = __this->___updateOutput;
-		void* L_14;
-		L_14 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m2B2259BC16CDEF5D68D4B374C295CEB57703BE69(L_13, il2cpp_rgctx_method(method->klass->rgctx_data, 67));
-		G_B6_0 = ((uintptr_t)(intptr_t)(L_14));
-	}
-
-IL_0072:
-	{
-		V_1 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)G_B6_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
-		V_3 = 0;
-		goto IL_009a;
-	}
-
-IL_0077:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:404>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_15 = __this->___sparseSetCore;
-		int32_t L_16 = V_3;
-		int32_t L_17;
-		L_17 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_0))->___m_Buffer, L_16);
-		NullCheck(L_15);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_18;
-		L_18 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_15, L_17, NULL);
-		int32_t L_19 = L_18->___DenseIndex;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_20 = V_1;
-		MotionStorage_3_RemoveAt_m7BB5E1BC59F9FDCA77B2509DB56FDFD19D28F6B1_inline(__this, L_19, L_20, il2cpp_rgctx_method(method->klass->rgctx_data, 68));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
-		int32_t L_21 = V_3;
-		V_3 = ((int32_t)il2cpp_codegen_add(L_21, 1));
-	}
-
-IL_009a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:402>
-		int32_t L_22 = V_3;
-		int32_t L_23;
-		L_23 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
-		if ((((int32_t)L_22) < ((int32_t)L_23)))
-		{
-			goto IL_0077;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:406>
-		return;
-	}
-}
-// Method Definition Index: 67791
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_m9CEF07CBA10EB1848D984241123AC989238C28E0_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:411>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:412>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:412>
-		return (bool)0;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:413>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
-		int32_t L_8 = L_7->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_10;
-		L_10 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_10)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:413>
-		return (bool)0;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:414>
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67792
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m062EA41FFA13D5C2FB1E1ED2184C432C7155D55E_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_1 = NULL;
-	uint8_t V_2 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:420>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:421>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:421>
-		return (bool)0;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:422>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
-		int32_t L_8 = L_7->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_10;
-		L_10 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_10)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:422>
-		return (bool)0;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:424>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_11 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_12 = V_0;
-		int32_t L_13 = L_12->___DenseIndex;
-		NullCheck(L_11);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
-		V_1 = L_14;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:425>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:426>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = V_1;
-		uint8_t L_16 = L_15->___Status;
-		V_2 = L_16;
-		uint8_t L_17 = V_2;
-		if ((((int32_t)L_17) == ((int32_t)1)))
-		{
-			goto IL_006e;
-		}
-	}
-	{
-		uint8_t L_18 = V_2;
-		if ((((int32_t)L_18) == ((int32_t)2)))
-		{
-			goto IL_006e;
-		}
-	}
-	{
-		uint8_t L_19 = V_2;
-		if ((((int32_t)L_19) == ((int32_t)3)))
-		{
-			goto IL_006e;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_20 = V_1;
-		uint8_t L_21 = L_20->___Status;
-		if ((!(((uint32_t)L_21) == ((uint32_t)4))))
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_22 = V_1;
-		bool L_23 = L_22->___IsPreserved;
-		return L_23;
-	}
-
-IL_006c:
-	{
-		return (bool)0;
-	}
-
-IL_006e:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67793
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_m85BF605789D1A40E63A12968707419D1A1AB4BB5_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	uint8_t V_1 = 0;
-	int32_t G_B8_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:432>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:433>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0022;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:433>
-		return (bool)0;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:434>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_7 = V_0;
-		int32_t L_8 = L_7->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_9 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_10;
-		L_10 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_8, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_10)
-		{
-			goto IL_0032;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:434>
-		return (bool)0;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:436>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_11 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_12 = V_0;
-		int32_t L_13 = L_12->___DenseIndex;
-		NullCheck(L_11);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:437>
-		uint8_t L_15 = L_14->___Status;
-		V_1 = L_15;
-		uint8_t L_16 = V_1;
-		if ((((int32_t)L_16) == ((int32_t)1)))
-		{
-			goto IL_005f;
-		}
-	}
-	{
-		uint8_t L_17 = V_1;
-		if ((((int32_t)L_17) == ((int32_t)2)))
-		{
-			goto IL_005f;
-		}
-	}
-	{
-		uint8_t L_18 = V_1;
-		G_B8_0 = ((((int32_t)((((int32_t)L_18) == ((int32_t)3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		goto IL_0060;
-	}
-
-IL_005f:
-	{
-		G_B8_0 = 0;
-	}
-
-IL_0060:
-	{
-		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67794
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m7B3548B270B2829A866AF0B38E963CAB20E8D1D9_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:442>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCancelCore_m2CF7EE8B4EAB43F5B2697C384F58849CF7C2F69A(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 71));
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67795
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_m15E69DD3626BC150A78F8E7FBE7E7CCC4584C822_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:447>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCancelCore_m2CF7EE8B4EAB43F5B2697C384F58849CF7C2F69A(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 71));
-		V_0 = L_2;
-		int32_t L_3 = V_0;
-		switch (((int32_t)il2cpp_codegen_subtract(L_3, 1)))
-		{
-			case 0:
-			{
-				goto IL_001e;
-			}
-			case 1:
-			{
-				goto IL_0024;
-			}
-			case 2:
-			{
-				goto IL_002a;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_001e:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:450>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:451>
-		return;
-	}
-
-IL_0024:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:453>
-		Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:454>
-		return;
-	}
-
-IL_002a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:456>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:457>
-		return;
-	}
-}
-// Method Definition Index: 67796
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_m2CF7EE8B4EAB43F5B2697C384F58849CF7C2F69A_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	int32_t V_1 = 0;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_2 = NULL;
-	uint8_t V_3 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:463>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:464>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		V_1 = L_5;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:465>
-		int32_t L_6 = V_1;
-		bool L_7;
-		L_7 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_7)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_11;
-		L_11 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_11)
-		{
-			goto IL_0032;
-		}
-	}
-
-IL_0030:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:467>
-		return 1;
-	}
-
-IL_0032:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:470>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_12 = __this->___coreArray;
-		int32_t L_13 = V_1;
-		NullCheck(L_12);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_14 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_12)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___State);
-		V_2 = L_14;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:472>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:473>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = V_2;
-		uint8_t L_16 = L_15->___Status;
-		V_3 = L_16;
-		uint8_t L_17 = V_3;
-		if ((((int32_t)L_17) == ((int32_t)0)))
-		{
-			goto IL_0064;
-		}
-	}
-	{
-		uint8_t L_18 = V_3;
-		if ((((int32_t)L_18) == ((int32_t)5)))
-		{
-			goto IL_0064;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = V_2;
-		uint8_t L_20 = L_19->___Status;
-		if ((!(((uint32_t)L_20) == ((uint32_t)4))))
-		{
-			goto IL_0066;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_21 = V_2;
-		bool L_22 = L_21->___IsPreserved;
-		if (L_22)
-		{
-			goto IL_0066;
-		}
-	}
-
-IL_0064:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:475>
-		return 2;
-	}
-
-IL_0066:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:478>
-		bool L_23 = ___1_checkIsInSequence;
-		if (!L_23)
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_24 = V_2;
-		bool L_25 = L_24->___IsInSequence;
-		if (!L_25)
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:480>
-		return 3;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:483>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_26 = V_2;
-		L_26->___Status = (uint8_t)5;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:484>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___dispatchFlagsArray;
-		int32_t L_28 = V_1;
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:486>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_29 = __this->___callbackArray;
-		int32_t L_30 = V_1;
-		NullCheck(L_29);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:487>
-		MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:489>
-		return 0;
-	}
-}
-// Method Definition Index: 67797
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m62412D716D94CD5FB0C62CE3D6CF621A9E9C75E0_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:494>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCompleteCore_mACBDAEFB092EB9AE8321B63364ABD8822F22EE5F(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 72));
-		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 67798
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_mF8581ABE3A97A19196EEC4C6A28A002CEB9DFC70_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:499>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		int32_t L_2;
-		L_2 = MotionStorage_3_TryCompleteCore_mACBDAEFB092EB9AE8321B63364ABD8822F22EE5F(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 72));
-		V_0 = L_2;
-		int32_t L_3 = V_0;
-		switch (((int32_t)il2cpp_codegen_subtract(L_3, 1)))
-		{
-			case 0:
-			{
-				goto IL_0022;
-			}
-			case 1:
-			{
-				goto IL_0028;
-			}
-			case 2:
-			{
-				goto IL_002e;
-			}
-			case 3:
-			{
-				goto IL_0034;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0022:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:502>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:503>
-		return;
-	}
-
-IL_0028:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:505>
-		Error_MotionHasBeenCanceledOrCompleted_m3C3454BF847862B0F6A8865028A63D439F10BB22(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:506>
-		return;
-	}
-
-IL_002e:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:508>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:509>
-		return;
-	}
-
-IL_0034:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:511>
-		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
-		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFA447AD4515BB77A01BE9445A16972D652C670F0)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
-	}
-}
-// Method Definition Index: 67799
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_mACBDAEFB092EB9AE8321B63364ABD8822F22EE5F_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	int32_t V_1 = 0;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_2 = NULL;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_3 = NULL;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* V_4 = NULL;
-	float V_5 = 0.0f;
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	uint16_t V_7 = 0;
-	uint16_t V_8 = 0;
-	int32_t V_9 = 0;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 V_10;
-	memset((&V_10), 0, sizeof(V_10));
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_11 = NULL;
-	uint8_t V_12 = 0;
-	int32_t V_13 = 0;
-	Exception_t* V_14 = NULL;
-	int32_t V_15 = 0;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B17_0 = NULL;
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B16_0 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B23_0 = NULL;
-	int32_t G_B29_0 = 0;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B32_0 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B31_0 = NULL;
-	uint16_t G_B33_0 = 0;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B33_1 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* G_B37_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:517>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_4 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_3);
-		V_0 = L_4;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:518>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_5 = V_0;
-		int32_t L_6 = L_5.___DenseIndex;
-		V_1 = L_6;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:520>
-		int32_t L_7 = V_1;
-		bool L_8;
-		L_8 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_7, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_8)
-		{
-			goto IL_0035;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_9 = V_0;
-		int32_t L_10 = L_9.___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_12;
-		L_12 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_10, L_11, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_12)
-		{
-			goto IL_0037;
-		}
-	}
-
-IL_0035:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:522>
-		return 1;
-	}
-
-IL_0037:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:525>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = V_1;
-		NullCheck(L_13);
-		V_2 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:526>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_15 = V_2;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_16 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_15->___State);
-		V_3 = L_16;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:527>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_17 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_18 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_17->___Parameters);
-		V_4 = L_18;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:529>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = V_3;
-		uint8_t L_20 = L_19->___Status;
-		V_12 = L_20;
-		uint8_t L_21 = V_12;
-		if ((((int32_t)L_21) == ((int32_t)0)))
-		{
-			goto IL_006a;
-		}
-	}
-	{
-		uint8_t L_22 = V_12;
-		if ((((int32_t)L_22) == ((int32_t)5)))
-		{
-			goto IL_006a;
-		}
-	}
-	{
-		uint8_t L_23 = V_12;
-		if ((!(((uint32_t)L_23) == ((uint32_t)4))))
-		{
-			goto IL_006c;
-		}
-	}
-
-IL_006a:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:531>
-		return 2;
-	}
-
-IL_006c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:534>
-		bool L_24 = ___1_checkIsInSequence;
-		if (!L_24)
-		{
-			goto IL_0079;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_25 = V_3;
-		bool L_26 = L_25->___IsInSequence;
-		if (!L_26)
-		{
-			goto IL_0079;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:536>
-		return 3;
-	}
-
-IL_0079:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:539>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_27 = V_4;
-		int32_t L_28 = L_27->___Loops;
-		if ((((int32_t)L_28) >= ((int32_t)0)))
-		{
-			goto IL_0085;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:541>
-		return 4;
-	}
-
-IL_0085:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:544>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___dispatchFlagsArray;
-		int32_t L_30 = V_1;
-		NullCheck(L_29);
-		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_30), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:545>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_31 = V_2;
-		MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline(L_31, (&V_5), NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:546>
-		int32_t L_32 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_33 = V_3;
-		double L_34 = L_33->___Time;
-		float L_35 = V_5;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_36;
-		L_36 = MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_inline(__this, L_32, L_34, L_35, il2cpp_rgctx_method(method->klass->rgctx_data, 73));
-		V_6 = L_36;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:547>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_37 = V_3;
-		uint16_t L_38 = L_37->___CompletedLoops;
-		V_7 = L_38;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:548>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_39 = V_3;
-		uint16_t L_40 = L_39->___PrevCompletedLoops;
-		V_8 = L_40;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:549>
-		int32_t L_41 = __this->___resetVersion;
-		V_9 = L_41;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:551>
-		il2cpp_codegen_initobj((&V_10), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:552>
-		V_11 = (&V_10);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:553>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_42 = __this->___callbackArray;
-		int32_t L_43 = V_1;
-		NullCheck(L_42);
-		V_11 = ((L_42)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_43)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:555>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_44 = V_4;
-		uint8_t L_45 = L_44->___BindingMeta;
-		if (!((int32_t)((int32_t)L_45&4)))
-		{
-			goto IL_016d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:557>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_46 = V_11;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_47 = (*(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092*)L_46);
-		V_10 = L_47;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:558>
-		int32_t L_48 = __this->___layoutVersion;
-		V_13 = L_48;
-	}
-	try
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:561>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_49 = __this->___bindingArray;
-		int32_t L_50 = V_1;
-		NullCheck(L_49);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_51 = V_4;
-		uint8_t L_52 = L_51->___BindingMeta;
-		MotionBinding_UpdateUnsafe_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m621BF75C1DBFC5B3C5F18084FB710AC73B593FC3_inline(((L_49)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_50))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_52&3))), (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:562>
-		goto IL_012d;
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_0117;
-		}
-		throw e;
-	}
-
-CATCH_0117:
-	{
-		{
-			Exception_t* L_53 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:563>
-			V_14 = L_53;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:565>
-			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MotionDispatcher_t1390D0649134C8A06154D3B03FD2C726E353ED08_il2cpp_TypeInfo_var)));
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_54;
-			L_54 = MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline(NULL);
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_55 = L_54;
-			if (L_55)
-			{
-				G_B17_0 = L_55;
-				goto IL_0124;
-			}
-			G_B16_0 = L_55;
-		}
-		{
-			goto IL_012b;
-		}
-
-IL_0124:
-		{
-			Exception_t* L_56 = V_14;
-			NullCheck(G_B17_0);
-			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(G_B17_0, L_56, NULL);
-		}
-
-IL_012b:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:566>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_012d;
-		}
-	}
-
-IL_012d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:568>
-		int32_t L_57 = __this->___layoutVersion;
-		int32_t L_58 = V_13;
-		if ((((int32_t)L_57) == ((int32_t)L_58)))
-		{
-			goto IL_016d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:570>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_59 = ___0_handle;
-		int32_t L_60 = V_9;
-		int32_t L_61;
-		L_61 = MotionStorage_3_GetCurrentDenseIndex_m358022A4C3978A274F5D5A40043E0158E197FF67(__this, L_59, L_60, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		V_1 = L_61;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:571>
-		int32_t L_62 = V_1;
-		if ((((int32_t)L_62) < ((int32_t)0)))
-		{
-			goto IL_0153;
-		}
-	}
-	{
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_63 = __this->___callbackArray;
-		int32_t L_64 = V_1;
-		NullCheck(L_63);
-		G_B23_0 = ((L_63)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_64)));
-		goto IL_0155;
-	}
-
-IL_0153:
-	{
-		G_B23_0 = (&V_10);
-	}
-
-IL_0155:
-	{
-		V_11 = G_B23_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:572>
-		int32_t L_65 = V_1;
-		if ((((int32_t)L_65) < ((int32_t)0)))
-		{
-			goto IL_016d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:572>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_66 = __this->___coreArray;
-		int32_t L_67 = V_1;
-		NullCheck(L_66);
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_68 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_66)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_67)))->___State);
-		V_3 = L_68;
-	}
-
-IL_016d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:576>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:577>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_69 = V_11;
-		Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* L_70 = L_69->___OnLoopCompleteAction;
-		if (!L_70)
-		{
-			goto IL_01da;
-		}
-	}
-	{
-		int32_t L_71 = V_1;
-		if ((((int32_t)L_71) < ((int32_t)0)))
-		{
-			goto IL_0182;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_72 = V_3;
-		bool L_73;
-		L_73 = MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C(L_72, NULL);
-		G_B29_0 = ((int32_t)(L_73));
-		goto IL_0188;
-	}
-
-IL_0182:
-	{
-		uint16_t L_74 = V_7;
-		uint16_t L_75 = V_8;
-		G_B29_0 = ((((int32_t)L_74) > ((int32_t)L_75))? 1 : 0);
-	}
-
-IL_0188:
-	{
-		if (!G_B29_0)
-		{
-			goto IL_01da;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:579>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_76 = V_11;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_77 = (*(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092*)L_76);
-		V_10 = L_77;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:580>
-		int32_t L_78 = __this->___layoutVersion;
-		V_15 = L_78;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:581>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_79 = V_11;
-		int32_t L_80 = V_1;
-		if ((((int32_t)L_80) < ((int32_t)0)))
-		{
-			G_B32_0 = L_79;
-			goto IL_01a9;
-		}
-		G_B31_0 = L_79;
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_81 = V_3;
-		uint16_t L_82 = L_81->___CompletedLoops;
-		G_B33_0 = L_82;
-		G_B33_1 = G_B31_0;
-		goto IL_01ab;
-	}
-
-IL_01a9:
-	{
-		uint16_t L_83 = V_7;
-		G_B33_0 = L_83;
-		G_B33_1 = G_B32_0;
-	}
-
-IL_01ab:
-	{
-		MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline(G_B33_1, (int32_t)G_B33_0, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:582>
-		int32_t L_84 = __this->___layoutVersion;
-		int32_t L_85 = V_15;
-		if ((((int32_t)L_84) == ((int32_t)L_85)))
-		{
-			goto IL_01da;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:584>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_86 = ___0_handle;
-		int32_t L_87 = V_9;
-		int32_t L_88;
-		L_88 = MotionStorage_3_GetCurrentDenseIndex_m358022A4C3978A274F5D5A40043E0158E197FF67(__this, L_86, L_87, il2cpp_rgctx_method(method->klass->rgctx_data, 75));
-		V_1 = L_88;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:585>
-		int32_t L_89 = V_1;
-		if ((((int32_t)L_89) < ((int32_t)0)))
-		{
-			goto IL_01d6;
-		}
-	}
-	{
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_90 = __this->___callbackArray;
-		int32_t L_91 = V_1;
-		NullCheck(L_90);
-		G_B37_0 = ((L_90)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_91)));
-		goto IL_01d8;
-	}
-
-IL_01d6:
-	{
-		G_B37_0 = (&V_10);
-	}
-
-IL_01d8:
-	{
-		V_11 = G_B37_0;
-	}
-
-IL_01da:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:589>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_92 = V_11;
-		MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline(L_92, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:591>
-		return 0;
-	}
-}
-// Method Definition Index: 67800
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_m358022A4C3978A274F5D5A40043E0158E197FF67_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:596>
-		int32_t L_0 = ___1_versionBeforeCallbacks;
-		int32_t L_1 = __this->___resetVersion;
-		if ((((int32_t)L_0) == ((int32_t)L_1)))
-		{
-			goto IL_000b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:596>
-		return (-1);
-	}
-
-IL_000b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:598>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_2 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_3 = ___0_handle;
-		int32_t L_4 = L_3.___Index;
-		NullCheck(L_2);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_5;
-		L_5 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_2, L_4, NULL);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_6 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_5);
-		V_0 = L_6;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:599>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_7 = V_0;
-		int32_t L_8 = L_7.___DenseIndex;
-		bool L_9;
-		L_9 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_9)
-		{
-			goto IL_003e;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_10 = V_0;
-		int32_t L_11 = L_10.___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_13;
-		L_13 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_13)
-		{
-			goto IL_0040;
-		}
-	}
-
-IL_003e:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:599>
-		return (-1);
-	}
-
-IL_0040:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:601>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_14 = V_0;
-		int32_t L_15 = L_14.___DenseIndex;
-		return L_15;
-	}
-}
-// Method Definition Index: 67801
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mB5AB4465B7378F7EC8446D5603A2DC34DB8EA0FB_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	int32_t V_1 = 0;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_2 = NULL;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_3 = NULL;
-	double V_4 = 0.0;
-	float V_5 = 0.0f;
-	uint8_t V_6 = 0;
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_7 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_8 = NULL;
-	double V_9 = 0.0;
-	bool V_10 = false;
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_11;
-	memset((&V_11), 0, sizeof(V_11));
-	uint8_t V_12 = 0;
-	double V_13 = 0.0;
-	float V_14 = 0.0f;
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_15;
-	memset((&V_15), 0, sizeof(V_15));
-	int32_t V_16 = 0;
-	uint8_t V_17 = 0x0;
-	Exception_t* V_18 = NULL;
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_19;
-	memset((&V_19), 0, sizeof(V_19));
-	int32_t V_20 = 0;
-	MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* V_21 = NULL;
-	MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* V_22 = NULL;
-	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
-	int32_t G_B18_0 = 0;
-	int32_t G_B28_0 = 0;
-	int32_t G_B30_0 = 0;
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 G_B37_0;
-	memset((&G_B37_0), 0, sizeof(G_B37_0));
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B42_0 = NULL;
-	Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* G_B41_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:606>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:608>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		V_1 = L_5;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:609>
-		int32_t L_6 = V_1;
-		bool L_7;
-		L_7 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_6, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (L_7)
-		{
-			goto IL_0030;
-		}
-	}
-	{
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_11;
-		L_11 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_9, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (!L_11)
-		{
-			goto IL_0039;
-		}
-	}
-
-IL_0030:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:611>
-		bool L_12 = ___2_checkIsInSequence;
-		if (!L_12)
-		{
-			goto IL_0038;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:611>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0038:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:612>
-		return;
-	}
-
-IL_0039:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:615>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = V_1;
-		NullCheck(L_13);
-		V_2 = ((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:616>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_15 = V_2;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_16 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_15->___State);
-		V_3 = L_16;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:618>
-		bool L_17 = ___2_checkIsInSequence;
-		if (!L_17)
-		{
-			goto IL_005d;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_18 = V_3;
-		bool L_19 = L_18->___IsInSequence;
-		if (!L_19)
-		{
-			goto IL_005d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:618>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-	}
-
-IL_005d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:619>
-		bool L_20 = ___2_checkIsInSequence;
-		if (L_20)
-		{
-			goto IL_0073;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_21 = V_3;
-		uint8_t L_22 = L_21->___Status;
-		V_12 = L_22;
-		uint8_t L_23 = V_12;
-		if ((((int32_t)L_23) == ((int32_t)5)))
-		{
-			goto IL_0072;
-		}
-	}
-	{
-		uint8_t L_24 = V_12;
-		if ((!(((uint32_t)L_24) == ((uint32_t)6))))
-		{
-			goto IL_0073;
-		}
-	}
-
-IL_0072:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:619>
-		return;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:621>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___dispatchFlagsArray;
-		int32_t L_26 = V_1;
-		NullCheck(L_25);
-		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(L_26), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:622>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_27 = V_3;
-		double L_28 = L_27->___Time;
-		V_4 = L_28;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:624>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_29 = V_3;
-		bool L_30 = L_29->___IsInSequence;
-		if (!L_30)
-		{
-			goto IL_0097;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:624>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_31 = V_2;
-		double L_32 = ___1_time;
-		MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline(L_31, L_32, (&V_5), NULL);
-		goto IL_00a0;
-	}
-
-IL_0097:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:625>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_33 = V_2;
-		double L_34 = ___1_time;
-		MotionData_Update_m5B3BC2C8E45492DB4682325ACCFBC36BE289538F(L_33, L_34, (&V_5), NULL);
-	}
-
-IL_00a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:627>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_35 = V_3;
-		uint8_t L_36 = L_35->___Status;
-		V_6 = L_36;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:628>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
-		int32_t L_38 = V_1;
-		NullCheck(L_37);
-		V_7 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:629>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
-		int32_t L_40 = V_1;
-		NullCheck(L_39);
-		V_8 = ((L_39)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_40)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:631>
-		double L_41 = ___1_time;
-		V_9 = L_41;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:632>
-		uint8_t L_42 = V_6;
-		if ((((int32_t)L_42) == ((int32_t)3)))
-		{
-			goto IL_00d3;
-		}
-	}
-	{
-		uint8_t L_43 = V_6;
-		G_B18_0 = ((((int32_t)L_43) == ((int32_t)4))? 1 : 0);
-		goto IL_00d4;
-	}
-
-IL_00d3:
-	{
-		G_B18_0 = 1;
-	}
-
-IL_00d4:
-	{
-		V_10 = (bool)G_B18_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:633>
-		uint8_t L_44 = V_6;
-		if ((!(((uint32_t)L_44) == ((uint32_t)2))))
-		{
-			goto IL_0160;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:635>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_45 = V_8;
-		bool L_46 = L_45->___SkipValuesDuringDelay;
-		V_10 = (bool)((((int32_t)L_46) == ((int32_t)0))? 1 : 0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:636>
-		bool L_47 = V_10;
-		if (L_47)
-		{
-			goto IL_0160;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_48 = V_3;
-		bool L_49 = L_48->___IsInSequence;
-		if (L_49)
-		{
-			goto IL_0104;
-		}
-	}
-	{
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_50 = V_7;
-		RuntimeObject* L_51 = L_50->___State0;
-		if (!((MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5*)IsInstSealed((RuntimeObject*)L_51, MotionSequenceSource_tB024FDECDC2F42621DD186B74D5850D0174BBCE5_il2cpp_TypeInfo_var)))
-		{
-			goto IL_0160;
-		}
-	}
-
-IL_0104:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:638>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:639>
-		double L_52 = ___1_time;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_53 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_54 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_53->___Parameters);
-		float L_55 = L_54->___Delay;
-		if ((!(((double)L_52) < ((double)((double)L_55)))))
-		{
-			goto IL_0145;
-		}
-	}
-	{
-		double L_56 = V_4;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_57 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_58 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_57->___Parameters);
-		float L_59 = L_58->___Delay;
-		if ((!(((double)L_56) >= ((double)((double)L_59)))))
-		{
-			goto IL_0145;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_60 = V_3;
-		uint8_t L_61 = L_60->___PrevStatus;
-		V_12 = L_61;
-		uint8_t L_62 = V_12;
-		if ((((int32_t)L_62) == ((int32_t)3)))
-		{
-			goto IL_013f;
-		}
-	}
-	{
-		uint8_t L_63 = V_12;
-		if ((((int32_t)L_63) == ((int32_t)4)))
-		{
-			goto IL_013f;
-		}
-	}
-	{
-		uint8_t L_64 = V_12;
-		G_B28_0 = ((((int32_t)((((int32_t)L_64) == ((int32_t)2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-		goto IL_0140;
-	}
-
-IL_013f:
-	{
-		G_B28_0 = 0;
-	}
-
-IL_0140:
-	{
-		G_B30_0 = ((((int32_t)G_B28_0) == ((int32_t)0))? 1 : 0);
-		goto IL_0146;
-	}
-
-IL_0145:
-	{
-		G_B30_0 = 0;
-	}
-
-IL_0146:
-	{
-		V_10 = (bool)G_B30_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:640>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_65 = V_2;
-		double L_66 = ___1_time;
-		bool L_67;
-		L_67 = MotionData_TryGetPreviousLoopEnd_m42F5A9893ED5A1493B996BBAC40705A3F25F77A3(L_65, L_66, (&V_13), (&V_14), NULL);
-		if (!L_67)
-		{
-			goto IL_0160;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:642>
-		double L_68 = V_13;
-		V_9 = L_68;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:643>
-		float L_69 = V_14;
-		V_5 = L_69;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:644>
-		V_10 = (bool)1;
-	}
-
-IL_0160:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:649>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:650>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:651>
-		bool L_70 = V_10;
-		if (L_70)
-		{
-			goto IL_017f;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_71 = V_3;
-		bool L_72 = L_71->___IsInSequence;
-		if (!L_72)
-		{
-			goto IL_017f;
-		}
-	}
-	{
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_73 = ((MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->klass->rgctx_data, 43)))->___CanSkipEvaluationDuringSequenceDelay;
-		if (!L_73)
-		{
-			goto IL_017f;
-		}
-	}
-	{
-		il2cpp_codegen_initobj((&V_15), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_74 = V_15;
-		G_B37_0 = L_74;
-		goto IL_018a;
-	}
-
-IL_017f:
-	{
-		int32_t L_75 = V_1;
-		double L_76 = V_9;
-		float L_77 = V_5;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_78;
-		L_78 = MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_inline(__this, L_75, L_76, L_77, il2cpp_rgctx_method(method->klass->rgctx_data, 73));
-		G_B37_0 = L_78;
-	}
-
-IL_018a:
-	{
-		V_11 = G_B37_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:652>
-		bool L_79 = V_10;
-		if (!L_79)
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:654>
-		int32_t L_80 = __this->___resetVersion;
-		V_16 = L_80;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:655>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_81 = V_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_82 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_81->___Parameters);
-		uint8_t L_83 = L_82->___BindingMeta;
-		V_17 = L_83;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:656>
-		uint8_t L_84 = V_17;
-		if (!((int32_t)((int32_t)L_84&4)))
-		{
-			goto IL_0287;
-		}
-	}
-	try
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:660>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_85 = V_7;
-		uint8_t L_86 = V_17;
-		MotionBinding_UpdateUnsafe_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m621BF75C1DBFC5B3C5F18084FB710AC73B593FC3_inline(L_85, (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_86&3))), (&V_11), il2cpp_rgctx_method(method->klass->rgctx_data, 74));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:661>
-		goto IL_0287;
-	}
-	catch(Il2CppExceptionWrapper& e)
-	{
-		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
-		{
-			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
-			goto CATCH_01c4;
-		}
-		throw e;
-	}
-
-CATCH_01c4:
-	{
-		{
-			Exception_t* L_87 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:662>
-			V_18 = L_87;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:664>
-			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MotionDispatcher_t1390D0649134C8A06154D3B03FD2C726E353ED08_il2cpp_TypeInfo_var)));
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_88;
-			L_88 = MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline(NULL);
-			Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* L_89 = L_88;
-			if (L_89)
-			{
-				G_B42_0 = L_89;
-				goto IL_01d1;
-			}
-			G_B41_0 = L_89;
-		}
-		{
-			goto IL_01d8;
-		}
-
-IL_01d1:
-		{
-			Exception_t* L_90 = V_18;
-			NullCheck(G_B42_0);
-			Action_1_Invoke_m43B5C4C0F292CE3E07CB03B46D8F960ACF7D6A58_inline(G_B42_0, L_90, NULL);
-		}
-
-IL_01d8:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:666>
-			int32_t L_91 = V_16;
-			int32_t L_92 = __this->___resetVersion;
-			if ((((int32_t)L_91) == ((int32_t)L_92)))
-			{
-				goto IL_01e7;
-			}
-		}
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:666>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_01e7:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:667>
-			SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_93 = __this->___sparseSetCore;
-			MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_94 = ___0_handle;
-			int32_t L_95 = L_94.___Index;
-			NullCheck(L_93);
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_96;
-			L_96 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_93, L_95, NULL);
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_97 = (*(Slot_tB6002893C782FCD2D9792AF666F295B90700F710*)L_96);
-			V_19 = L_97;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:668>
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_98 = V_19;
-			int32_t L_99 = L_98.___DenseIndex;
-			V_20 = L_99;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:669>
-			int32_t L_100 = V_20;
-			bool L_101;
-			L_101 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_100, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-			if (L_101)
-			{
-				goto IL_0221;
-			}
-		}
-		{
-			Slot_tB6002893C782FCD2D9792AF666F295B90700F710 L_102 = V_19;
-			int32_t L_103 = L_102.___Version;
-			MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_104 = ___0_handle;
-			il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-			bool L_105;
-			L_105 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_103, L_104, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-			if (!L_105)
-			{
-				goto IL_0226;
-			}
-		}
-
-IL_0221:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:669>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_0226:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:671>
-			MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_106 = __this->___coreArray;
-			int32_t L_107 = V_20;
-			NullCheck(L_106);
-			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_108 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&((L_106)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_107)))->___State);
-			V_21 = L_108;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:672>
-			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_109 = V_21;
-			uint8_t L_110 = L_109->___Status;
-			V_12 = L_110;
-			uint8_t L_111 = V_12;
-			if ((((int32_t)L_111) == ((int32_t)5)))
-			{
-				goto IL_024d;
-			}
-		}
-		{
-			uint8_t L_112 = V_12;
-			if ((!(((uint32_t)L_112) == ((uint32_t)6))))
-			{
-				goto IL_0252;
-			}
-		}
-
-IL_024d:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:672>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_0252:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:674>
-			MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_113 = __this->___callbackArray;
-			int32_t L_114 = V_20;
-			NullCheck(L_113);
-			V_22 = ((L_113)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_114)));
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:675>
-			MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_115 = V_22;
-			bool L_116 = L_115->___CancelOnError;
-			if (!L_116)
-			{
-				goto IL_0285;
-			}
-		}
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:677>
-			MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_117 = V_21;
-			L_117->___Status = (uint8_t)5;
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:678>
-			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_118 = __this->___dispatchFlagsArray;
-			int32_t L_119 = V_20;
-			NullCheck(L_118);
-			(L_118)->SetAt(static_cast<il2cpp_array_size_t>(L_119), (uint8_t)0);
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:679>
-			MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_120 = V_22;
-			MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline(L_120, NULL);
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:680>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_02e1;
-		}
-
-IL_0285:
-		{
-			//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:682>
-			IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
-			goto IL_0287;
-		}
-	}
-
-IL_0287:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:685>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_121 = V_3;
-		uint8_t L_122 = L_121->___Status;
-		uint8_t L_123 = V_6;
-		if ((!(((uint32_t)L_122) == ((uint32_t)L_123))))
-		{
-			goto IL_029f;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_124 = V_3;
-		double* L_125 = (double*)(&L_124->___Time);
-		double L_126 = ___1_time;
-		bool L_127;
-		L_127 = Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138(L_125, L_126, NULL);
-		if (L_127)
-		{
-			goto IL_02a0;
-		}
-	}
-
-IL_029f:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:685>
-		return;
-	}
-
-IL_02a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:687>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_128 = V_3;
-		bool L_129;
-		L_129 = MotionState_get_WasLoopCompleted_m9721F9B229DD0C67B41514B12C81B9F9AA926B8C(L_128, NULL);
-		if (!L_129)
-		{
-			goto IL_02b5;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:689>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_130 = V_8;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_131 = V_3;
-		uint16_t L_132 = L_131->___CompletedLoops;
-		MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline(L_130, (int32_t)L_132, NULL);
-	}
-
-IL_02b5:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:692>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:693>
-		uint8_t L_133 = V_6;
-		if ((!(((uint32_t)L_133) == ((uint32_t)4))))
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_134 = V_3;
-		uint8_t L_135 = L_134->___Status;
-		uint8_t L_136 = V_6;
-		if ((!(((uint32_t)L_135) == ((uint32_t)L_136))))
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_137 = V_3;
-		double* L_138 = (double*)(&L_137->___Time);
-		double L_139 = ___1_time;
-		bool L_140;
-		L_140 = Double_Equals_mAB526D98719C44EA42107A297B23A739F2E14138(L_138, L_139, NULL);
-		if (!L_140)
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_141 = V_3;
-		bool L_142;
-		L_142 = MotionState_get_WasStatusChanged_m9618DFD6BA628253A183FE3C50464674CDCEA95A(L_141, NULL);
-		if (!L_142)
-		{
-			goto IL_02e1;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:695>
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* L_143 = V_8;
-		MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline(L_143, NULL);
-	}
-
-IL_02e1:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:698>
-		return;
-	}
-}
-// Method Definition Index: 67802
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
-{
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* V_0 = NULL;
-	Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:703>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_0 = __this->___valuesArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		V_0 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:704>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:705>
-		Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* L_2 = (&V_1);
-		il2cpp_codegen_initobj(L_2, sizeof(Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177));
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_3 = V_0;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_4 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_3->___Start);
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_5 = V_0;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_6 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_5->___End);
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_7 = __this->___optionsArray;
-		int32_t L_8 = ___0_index;
-		NullCheck(L_7);
-		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		double L_9 = ___1_time;
-		(&V_2)->___Time = L_9;
-		float L_10 = ___2_progress;
-		(&V_2)->___Progress = L_10;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_11;
-		L_11 = Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933(L_2, L_4, L_6, ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8))), (&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		return L_11;
-	}
-}
-// Method Definition Index: 67803
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_m4B718996584C36583BF5612721FEA22CCD0BBC0E_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* V_1 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B2_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B1_0 = NULL;
-	float* G_B4_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B4_1 = NULL;
-	float* G_B3_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B3_1 = NULL;
-	float G_B5_0 = 0.0f;
-	float* G_B5_1 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B5_2 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B7_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* G_B6_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:710>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_1;
-		L_1 = MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_inline(__this, L_0, (bool)1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:711>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_2 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3 = V_0;
-		int32_t L_4 = L_3->___DenseIndex;
-		NullCheck(L_2);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:713>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_5 = ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4)));
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_6 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_5->___State);
-		uint8_t L_7 = L_6->___Status;
-		if ((((int32_t)L_7) == ((int32_t)1)))
-		{
-			G_B2_0 = L_5;
-			goto IL_0033;
-		}
-		G_B1_0 = L_5;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:715>
-		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
-		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4FF70D99DF4B08DDBA7925FBB6293A3B5A6F92B9)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, method);
-	}
-
-IL_0033:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:718>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_9 = G_B2_0;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_10 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_9->___Parameters);
-		V_1 = L_10;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:719>
-		double* L_11 = ___1_motionDuration;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_12 = V_1;
-		double L_13;
-		L_13 = MotionParameters_get_TotalDuration_mB7A505F6BCE808D3071AF959E08FC6B1ECCD9047(L_12, NULL);
-		*((double*)L_11) = (double)L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:720>
-		float* L_14 = ___2_initialDelay;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_15 = __this->___callbackArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_16 = V_0;
-		int32_t L_17 = L_16->___DenseIndex;
-		NullCheck(L_15);
-		bool L_18 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_17)))->___SkipValuesDuringDelay;
-		if (L_18)
-		{
-			G_B4_0 = L_14;
-			G_B4_1 = L_9;
-			goto IL_0062;
-		}
-		G_B3_0 = L_14;
-		G_B3_1 = L_9;
-	}
-	{
-		G_B5_0 = (0.0f);
-		G_B5_1 = G_B3_0;
-		G_B5_2 = G_B3_1;
-		goto IL_0072;
-	}
-
-IL_0062:
-	{
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_19 = V_1;
-		float L_20 = L_19->___Delay;
-		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
-		float L_21;
-		L_21 = Math_Max_mB55ACEA482E7F67E61496C4C7C54FE0BB7BE78EA((0.0f), L_20, NULL);
-		G_B5_0 = L_21;
-		G_B5_1 = G_B4_0;
-		G_B5_2 = G_B4_1;
-	}
-
-IL_0072:
-	{
-		*((float*)G_B5_1) = (float)G_B5_0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:721>
-		double* L_22 = ___1_motionDuration;
-		double L_23 = *((double*)L_22);
-		bool L_24;
-		L_24 = Double_IsInfinity_mF1F2BB1A8094AF95520E754AE9888993EA948B34_inline(L_23, NULL);
-		if (!L_24)
-		{
-			G_B7_0 = G_B5_2;
-			goto IL_0087;
-		}
-		G_B6_0 = G_B5_2;
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:723>
-		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_25 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
-		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_25, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral73BD537365A1E2A7B6C8786081D412B6FEEFBCA8)), NULL);
-		IL2CPP_RAISE_MANAGED_EXCEPTION(L_25, method);
-	}
-
-IL_0087:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:726>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_26 = G_B7_0;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_27 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_26->___State);
-		L_27->___IsPreserved = (bool)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:727>
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_28 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_26->___State);
-		L_28->___IsInSequence = (bool)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:728>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___dispatchFlagsArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_30 = V_0;
-		int32_t L_31 = L_30->___DenseIndex;
-		NullCheck(L_29);
-		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(L_31), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:729>
-		return;
-	}
-}
-// Method Definition Index: 67804
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_m94369D67C9BD2AE79EDAD07EE8619229B8AE6F10_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:733>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
-		L_2 = MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:734>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_3 = __this->___bindingArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		NullCheck(L_3);
-		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
-	}
-}
-// Method Definition Index: 67805
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_mD0178FC1A7AA7EB6D0146BD20387EA12AF8A3C31_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:739>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
-		L_2 = MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:740>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_3 = __this->___callbackArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		NullCheck(L_3);
-		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
-	}
-}
-// Method Definition Index: 67806
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_mDD1D0255100DB045EC2C2BBC9DFBADF14287C93D_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:745>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		bool L_1 = ___1_checkIsInSequence;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_2;
-		L_2 = MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_inline(__this, L_0, L_1, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:746>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_3 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		NullCheck(L_3);
-		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
-	}
-}
-// Method Definition Index: 67807
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_m45BBF378A72C13BD0F8EF14D3D5EBBD1497B58D2_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:751>
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_0 = ___0_handle;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_1;
-		L_1 = MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_inline(__this, L_0, (bool)0, il2cpp_rgctx_method(method->klass->rgctx_data, 76));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:752>
-		int32_t L_2 = L_1->___DenseIndex;
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:753>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:754>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:755>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:756>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:757>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:758>
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_3 = (MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C*)il2cpp_codegen_object_new(MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C_il2cpp_TypeInfo_var);
-		MotionDebugInfo__ctor_mD0436D1CCB3B2E357110455A51A6F80EAE89A23B(L_3, NULL);
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_4 = L_3;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_5 = __this->___valuesArray;
-		int32_t L_6 = V_0;
-		NullCheck(L_5);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_7 = ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)))->___Start;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_8 = L_7;
-		RuntimeObject* L_9 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37), &L_8);
-		NullCheck(L_4);
-		L_4->___StartValue = L_9;
-		Il2CppCodeGenWriteBarrier((void**)(&L_4->___StartValue), (void*)L_9);
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_10 = L_4;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_11 = __this->___valuesArray;
-		int32_t L_12 = V_0;
-		NullCheck(L_11);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_13 = ((L_11)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_12)))->___End;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_14 = L_13;
-		RuntimeObject* L_15 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37), &L_14);
-		NullCheck(L_10);
-		L_10->___EndValue = L_15;
-		Il2CppCodeGenWriteBarrier((void**)(&L_10->___EndValue), (void*)L_15);
-		MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* L_16 = L_10;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_17 = __this->___optionsArray;
-		int32_t L_18 = V_0;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_21 = L_20;
-		RuntimeObject* L_22 = Box(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 34), &L_21);
-		NullCheck(L_16);
-		L_16->___Options = L_22;
-		Il2CppCodeGenWriteBarrier((void**)(&L_16->___Options), (void*)L_22);
-		return L_16;
-	}
-}
-// Method Definition Index: 67808
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_1 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:764>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0025;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:767>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___DenseIndex;
-		NullCheck(L_7);
-		V_1 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:769>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_10 = V_0;
-		int32_t L_11 = L_10->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_13;
-		L_13 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (L_13)
-		{
-			goto IL_0052;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_14 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_14->___State);
-		uint8_t L_16 = L_15->___Status;
-		if (L_16)
-		{
-			goto IL_0057;
-		}
-	}
-
-IL_0052:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:771>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0057:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:774>
-		bool L_17 = ___1_checkIsInSequence;
-		if (!L_17)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_18 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_18->___State);
-		bool L_20 = L_19->___IsInSequence;
-		if (!L_20)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:776>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-	}
-
-IL_006c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:779>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_21 = V_0;
-		return L_21;
-	}
-}
-// Method Definition Index: 67809
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_mA6B57890A8042090ED472B382ACA72D36D009C2B_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_RuntimeMethod_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 V_4;
-	memset((&V_4), 0, sizeof(V_4));
-	Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 V_5;
-	memset((&V_5), 0, sizeof(V_5));
-	Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:784>
-		int32_t L_0 = __this->___resetVersion;
-		__this->___resetVersion = ((int32_t)il2cpp_codegen_add(L_0, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:785>
-		int32_t L_1 = __this->___layoutVersion;
-		__this->___layoutVersion = ((int32_t)il2cpp_codegen_add(L_1, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:786>
-		int32_t L_2 = __this->___dispatchVersion;
-		__this->___dispatchVersion = ((int32_t)il2cpp_codegen_add(L_2, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:787>
-		MotionStorage_3_ReleaseUpdateBuffers_m6D640B691B76BC2A926001F88B7B1CD252CEA2DC(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 10));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:788>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_3 = __this->___sparseSetCore;
-		NullCheck(L_3);
-		SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline(L_3, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:789>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_4 = __this->___sparseIndexLookup;
-		Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B L_5;
-		L_5 = MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_inline(L_4, MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_RuntimeMethod_var);
-		V_0 = L_5;
-		Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_inline((&V_0), Span_1_Clear_m517AE5B700EB6C0B423D6EB9B2E0FF9F55223E4B_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:790>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_6 = __this->___coreArray;
-		Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 L_7;
-		L_7 = MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_inline(L_6, MemoryExtensions_AsSpan_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m134A1D9F96E07599A8EA0B72871FC0D91BD1E2BF_RuntimeMethod_var);
-		V_1 = L_7;
-		Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_inline((&V_1), Span_1_Clear_m99FF9A0DE587A330EB339F063AC8B2A698B17C24_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:791>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_8 = __this->___valuesArray;
-		Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 L_9;
-		L_9 = MemoryExtensions_AsSpan_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_m91A204DC7C63D0BECE8F34306CAB95AB8D24AB79_inline(L_8, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
-		V_2 = L_9;
-		Span_1_Clear_m25EF34F9DFF69365E36A41C3A861AB2A05CAF178_inline((&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 77));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:792>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_10 = __this->___optionsArray;
-		Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 L_11;
-		L_11 = MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_inline(L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 16));
-		V_3 = L_11;
-		Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_inline((&V_3), il2cpp_rgctx_method(method->klass->rgctx_data, 79));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:793>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_12 = __this->___bindingArray;
-		Span_1_tE1DD834731775817490A2465C49CF04BA6AF2D35 L_13;
-		L_13 = MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_inline(L_12, MemoryExtensions_AsSpan_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mE44119438B0256AEAD57F0728E09459F4452ADDB_RuntimeMethod_var);
-		V_4 = L_13;
-		Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_inline((&V_4), Span_1_Clear_m06C19862128955DD309CA7DEA65DEDF402D2AE0D_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:794>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_14 = __this->___callbackArray;
-		Span_1_t4B088BCF3F87BC7E650047E0F232F9D5576AAFA7 L_15;
-		L_15 = MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_inline(L_14, MemoryExtensions_AsSpan_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mE53A9803CAAB99D57B590796DEEC0E2126A50845_RuntimeMethod_var);
-		V_5 = L_15;
-		Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_inline((&V_5), Span_1_Clear_m33AA9EE3549BD8AC033A84F65F0FFFD16F30B056_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:795>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___dispatchFlagsArray;
-		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_17;
-		L_17 = MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_inline(L_16, MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_RuntimeMethod_var);
-		V_6 = L_17;
-		Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_inline((&V_6), Span_1_Clear_m95E8A4114E1E52B458C21B864A802C4A07A96F15_RuntimeMethod_var);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:796>
-		__this->___tail = 0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:797>
-		__this->___customEaseCount = 0;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:798>
-		bool L_18;
-		L_18 = MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 5));
-		if (!L_18)
-		{
-			goto IL_00e9;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:798>
-		AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0* L_19 = (AllocatorHelper_1_tE2F3FBC837659F89E544184EDA24A6DDB9FD35D0*)(&__this->___allocator);
-		RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* L_20;
-		L_20 = AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73(L_19, AllocatorHelper_1_get_Allocator_mEE841E2F458F5CDC66224919E97F8EA9D42CEB73_RuntimeMethod_var);
-		RewindableAllocator_Rewind_m8EB623F05C707C3AF52FF082A7C095FE3A1CE595(L_20, NULL);
-	}
-
-IL_00e9:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:799>
-		return;
-	}
-}
-// Method Definition Index: 67810
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_gshared (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:804>
-		int32_t L_0 = ___0_denseIndex;
-		if ((((int32_t)L_0) < ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_denseIndex;
-		int32_t L_2 = __this->___tail;
-		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67811
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:810>
-		int32_t L_0 = ___0_version;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_2 = ___1_handle;
-		int32_t L_3 = L_2.___Version;
-		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67812
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_m38B05791BC36B041AE47E301D003402C7FC21D4B_gshared (const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DoubleMotionAdapter_t26AD1BF4730C3908B41614B68C3B38E0B310FB5D_0_0_0_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_0_0_0_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	int32_t G_B3_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:60>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:61>
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(InitializedTypeInfo(method->klass)->rgctx_data, 81)) };
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
-		Type_t* L_1;
-		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_2 = { reinterpret_cast<intptr_t> (FloatMotionAdapter_t921836088726C215C673FCA1C985DEB91DD59E6D_0_0_0_var) };
-		Type_t* L_3;
-		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
-		bool L_4;
-		L_4 = Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC(L_1, L_3, NULL);
-		if (L_4)
-		{
-			goto IL_0036;
-		}
-	}
-	{
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_5 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(InitializedTypeInfo(method->klass)->rgctx_data, 81)) };
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_defaults.systemtype_class);
-		Type_t* L_6;
-		L_6 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_5, NULL);
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_7 = { reinterpret_cast<intptr_t> (DoubleMotionAdapter_t26AD1BF4730C3908B41614B68C3B38E0B310FB5D_0_0_0_var) };
-		Type_t* L_8;
-		L_8 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_7, NULL);
-		bool L_9;
-		L_9 = Type_op_Equality_m99930A0E44E420A685FABA60E60BA1CC5FA0EBDC(L_6, L_8, NULL);
-		G_B3_0 = ((int32_t)(L_9));
-		goto IL_0037;
-	}
-
-IL_0036:
-	{
-		G_B3_0 = 1;
-	}
-
-IL_0037:
-	{
-		((MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 43)))->___CanSkipEvaluationDuringSequenceDelay = (bool)G_B3_0;
-		return;
-	}
-}
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 67756
+// Method Definition Index: 67690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mCFDAB337D4019DB7E562244A8E377156ED1182B4_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13044,7 +9641,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_mCFDAB337D4019
 		return L_0;
 	}
 }
-// Method Definition Index: 67757
+// Method Definition Index: 67691
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m9F446DE24CC0C7638D0846E2C40C73F26F63694B_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13053,7 +9650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Count_m9F446DE24C
 		return L_0;
 	}
 }
-// Method Definition Index: 67758
+// Method Definition Index: 67692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_mC7141BC849024DFD43DA1D7B1652A1E33A610FFB_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13062,7 +9659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCustomEase_mC7141
 		return (bool)((((int32_t)L_0) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67759
+// Method Definition Index: 67693
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mEA058AC0C373C04771BD31133FB64AE275B9404F_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13071,7 +9668,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_mE
 		return L_0;
 	}
 }
-// Method Definition Index: 67760
+// Method Definition Index: 67694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m890B2622CD64243AD9C808CC0CC1639A2B2A64B8_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, bool ___0_value, const RuntimeMethod* method) 
 {
 	{
@@ -13081,7 +9678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m8
 		return;
 	}
 }
-// Method Definition Index: 67761
+// Method Definition Index: 67695
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* MotionStorage_3_get_CoreArray_m718594800CCDB509CCEF2B32F1B6510903730F89_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13090,7 +9687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDataU5BU5D_t3AE1951E9609652E537F3878F77
 		return L_0;
 	}
 }
-// Method Definition Index: 67762
+// Method Definition Index: 67696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_t6A480EC830480ED4C98BCE5C6CE67CDA0397E4B8* MotionStorage_3_get_ValuesArray_mEBB87C8DBFC1720D622AFAA21BDF439F46F8B97E_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13099,7 +9696,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionValues_1U5BU5D_t6A480EC830480ED4C98BCE5
 		return L_0;
 	}
 }
-// Method Definition Index: 67763
+// Method Definition Index: 67697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1* MotionStorage_3_get_OptionsArray_mEB6F26D04D7FAA1FC0EA4889054E5ECB4915CFE3_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13108,7 +9705,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericStructTypeU5BU5D_tF
 		return L_0;
 	}
 }
-// Method Definition Index: 67764
+// Method Definition Index: 67698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* MotionStorage_3_get_BindingArray_m54F84B31383D9663643CEC829D6AD95B3AD86DB4_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13117,7 +9714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A0
 		return L_0;
 	}
 }
-// Method Definition Index: 67765
+// Method Definition Index: 67699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* MotionStorage_3_get_DispatchFlagsArray_mD576D81B314EF74D458E58C0E9B7FC277DE0B087_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13126,7 +9723,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		return L_0;
 	}
 }
-// Method Definition Index: 67766
+// Method Definition Index: 67700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_mBACC1C447993FB0FB80D8DC7000E73ACE2C737ED_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13135,7 +9732,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_DispatchVersion_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67767
+// Method Definition Index: 67701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion_m33346B58F6529994756D941DBFE0D78EC666EEDC_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13145,7 +9742,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_IncrementDispatchVersion
 		return;
 	}
 }
-// Method Definition Index: 67768
+// Method Definition Index: 67702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m5C848DC5DF746A8573A140B94FE37F7EEE189A41_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_id, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13206,7 +9803,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__ctor_m5C848DC5DF746A857
 		return;
 	}
 }
-// Method Definition Index: 67769
+// Method Definition Index: 67703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 MotionStorage_3_GetCurveAllocator_m5E208EDB14A658BEFD8C9E7F07928016957159BB_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13246,7 +9843,7 @@ IL_001a:
 		return L_4;
 	}
 }
-// Method Definition Index: 67770
+// Method Definition Index: 67704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 MotionStorage_3_GetUpdateOutput_m04E6671AF3C6C6CEC36A1BA06041D88AE38F48EA_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -13301,7 +9898,7 @@ IL_0037:
 		return L_12;
 	}
 }
-// Method Definition Index: 67771
+// Method Definition Index: 67705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 MotionStorage_3_GetUpdateCompletedIndices_mB43B19C8CAEDCD682793EEA1A36D0105EC39AE85_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13350,7 +9947,7 @@ IL_0036:
 		return L_7;
 	}
 }
-// Method Definition Index: 67772
+// Method Definition Index: 67706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ReleaseUpdateBuffers_mCD9A065A98228BDE700A0FA7B0DCC223ECC43104_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13405,7 +10002,7 @@ IL_0030:
 		return;
 	}
 }
-// Method Definition Index: 67773
+// Method Definition Index: 67707
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773219 MotionStorage_3_GetCoreSpan_m148575C7C2DE30A9E08CA6540A146B9EBB7ED59B_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13422,7 +10019,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AAA1937469E773
 		return L_1;
 	}
 }
-// Method Definition Index: 67774
+// Method Definition Index: 67708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t39CA7B232A4AF30F12F339D3C38A596F4EE1C5BD MotionStorage_3_GetValuesSpan_mD96ADB8BAD27794FA6184F2B03BF983013564BAB_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13433,7 +10030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t39CA7B232A4AF30F12F339D3C38A596F4EE1C
 		return L_1;
 	}
 }
-// Method Definition Index: 67775
+// Method Definition Index: 67709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t3EBD12B39F51F09620FC7421B894677E0D26E0AD MotionStorage_3_GetOptionsSpan_mB9A4C3BAD413EF3A7779846EC88B1E90BFCD6E29_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -13444,7 +10041,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t3EBD12B39F51F09620FC7421B894677E0D26E
 		return L_1;
 	}
 }
-// Method Definition Index: 67776
+// Method Definition Index: 67710
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MotionStorage_3_GetDispatchFlagsSpan_mFB6CB32F3AAC09B7A212306D8B57824DF6247513_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13461,7 +10058,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39
 		return L_1;
 	}
 }
-// Method Definition Index: 67777
+// Method Definition Index: 67711
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* MotionStorage_3_GetStateAt_m92B9AC1C996274F048A5753ABD10E8C443E73788_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -13473,7 +10070,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1
 		return L_2;
 	}
 }
-// Method Definition Index: 67778
+// Method Definition Index: 67712
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataAt_m2555CED3928D4B9450DA52347BFF7EEE52BA0973_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -13484,7 +10081,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67779
+// Method Definition Index: 67713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m111BACB8FA3E4D21BD3B1C8592EB3AB7296827C9_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -13496,7 +10093,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_ClearDispatchFlag_m111BA
 		return;
 	}
 }
-// Method Definition Index: 67780
+// Method Definition Index: 67714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_m2368D5ECAD9946C02724F1D7AED9FB6BA7BE5D0D_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	{
@@ -13521,7 +10118,7 @@ IL_0012:
 		return;
 	}
 }
-// Method Definition Index: 67781
+// Method Definition Index: 67715
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowStorage_mE44908BD55EC5E3B26AD4EFEA6DEE4E3A6BD9BAD_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13578,7 +10175,7 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_GrowSto
 		return;
 	}
 }
-// Method Definition Index: 67782
+// Method Definition Index: 67716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Create_mDD9E590C2F6EE4B36863A8E0C22ADFABB08C8EA9_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionBuilder_3_t969CF8DECD60499B800CFB0F09128902F56368E1* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	{
@@ -13618,7 +10215,7 @@ IL_0014:
 		return L_9;
 	}
 }
-// Method Definition Index: 67783
+// Method Definition Index: 67717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m7A8B6B8C7BA74F823DEA589CDEC93ECD0D52E4CB_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionBuilder_3_t969CF8DECD60499B800CFB0F09128902F56368E1* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_MotionValues_1_t579487EF81EBB01C8C07727CF2EA431E643BFA9F = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 29));
@@ -13814,7 +10411,7 @@ IL_0116:
 		return L_56;
 	}
 }
-// Method Definition Index: 67784
+// Method Definition Index: 67718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_m166997DEB90F5FB59794F56D8AC71004A3CD008D_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
 {
 	{
@@ -13845,7 +10442,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_11;
 	}
 }
-// Method Definition Index: 67785
+// Method Definition Index: 67719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m8F37A0113D2B15964C5399D51614152A6749C393_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Il2CppFullySharedGenericStruct* ___1_value, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_t137D4A4A58FA21D390E1D949B36249A934E636D5 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 37));
@@ -13957,7 +10554,7 @@ IL_0073:
 		return;
 	}
 }
-// Method Definition Index: 67786
+// Method Definition Index: 67720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateConfigured_m49588B3F1629501F4974A7914B5AE27D16C58C3E_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionBuilder_3_t969CF8DECD60499B800CFB0F09128902F56368E1* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, uint8_t ___2_timeKind, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_MotionValues_1_t579487EF81EBB01C8C07727CF2EA431E643BFA9F = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 29));
@@ -14336,7 +10933,7 @@ IL_027b:
 		return L_95;
 	}
 }
-// Method Definition Index: 67787
+// Method Definition Index: 67721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m7ACB8CBF9017F7733BE5EB694E7814166F77814F_gshared (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, MotionValues_1_t4611CFFF94B38FAF8A6E499747E08AAA17679915* ___1_values, Il2CppFullySharedGenericStruct* ___2_options, float ___3_progress, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_t137D4A4A58FA21D390E1D949B36249A934E636D5 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 37));
@@ -14370,7 +10967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeImmediate_m7ACB8CB
 		return;
 	}
 }
-// Method Definition Index: 67788
+// Method Definition Index: 67722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m1526CA15ECBD50F1B1D1A5D7FB080CC5C8596AFE_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
@@ -14414,7 +11011,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A
 		return L_10;
 	}
 }
-// Method Definition Index: 67789
+// Method Definition Index: 67723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m22720DAC3A38DC41957A7AC6CCC0160A43C1B53C_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_denseIndex, Il2CppFullySharedGenericStruct* ___1_outputPtr, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_MotionValues_1_t579487EF81EBB01C8C07727CF2EA431E643BFA9F = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 29));
@@ -14663,7 +11260,7 @@ IL_021b:
 		return;
 	}
 }
-// Method Definition Index: 67790
+// Method Definition Index: 67724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAll_mA81B64030496A8AC0A834DA3CC7811D8FA596679_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213 ___0_completedIndices, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14788,7 +11385,7 @@ IL_009a:
 		return;
 	}
 }
-// Method Definition Index: 67791
+// Method Definition Index: 67725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsValid_m150A8514C4CB515B5FEFE0B23C891FF8B2675654_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -14841,7 +11438,7 @@ IL_0032:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67792
+// Method Definition Index: 67726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsActive_m15AA428E34DF7EE26EDA9C5EA16A55B9AF1E30D9_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -14948,7 +11545,7 @@ IL_006e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67793
+// Method Definition Index: 67727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsPlaying_mDBBF90FBC6370128BAAED38B029FD67FB0B23BC8_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -15037,7 +11634,7 @@ IL_0060:
 		return (bool)((((int32_t)G_B8_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67794
+// Method Definition Index: 67728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m8EDC9019844722F7A6FC934003FBE3743DEB3AF4_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -15049,7 +11646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryCancel_m8EDC901984472
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67795
+// Method Definition Index: 67729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Cancel_m5BD6DA8CCC0F48CFA61D833BD810FE57587A9246_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -15105,7 +11702,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 67796
+// Method Definition Index: 67730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCancelCore_mA85A7237C9B4A332B305FF7CE6F2CBEF08FD1917_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -15244,7 +11841,7 @@ IL_0073:
 		return 0;
 	}
 }
-// Method Definition Index: 67797
+// Method Definition Index: 67731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m316FB0832D35767522DAE56C8AEB900035AEE498_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	{
@@ -15256,7 +11853,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_TryComplete_m316FB0832D3
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 67798
+// Method Definition Index: 67732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Complete_m37C848391B44E5F49449F6B0AACF56C128CE4EE8_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -15324,7 +11921,7 @@ IL_0034:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
 	}
 }
-// Method Definition Index: 67799
+// Method Definition Index: 67733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_TryCompleteCore_mE077C5F3A061527AEB95940072A95301CB49AB71_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TValue_t137D4A4A58FA21D390E1D949B36249A934E636D5 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 37));
@@ -15777,7 +12374,7 @@ IL_01da:
 		return 0;
 	}
 }
-// Method Definition Index: 67800
+// Method Definition Index: 67734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MotionStorage_3_GetCurrentDenseIndex_mBE8C1BD2D47DBBAF4738E45DE031F13114B2CAF2_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, int32_t ___1_versionBeforeCallbacks, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710 V_0;
@@ -15844,7 +12441,7 @@ IL_0040:
 		return L_15;
 	}
 }
-// Method Definition Index: 67801
+// Method Definition Index: 67735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_SetTime_mE54B3D7ACCD18E074D68457EEE828B87654F5AF2_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double ___1_time, bool ___2_checkIsInSequence, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16555,7 +13152,7 @@ IL_02e1:
 		return;
 	}
 }
-// Method Definition Index: 67802
+// Method Definition Index: 67736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Evaluate_m36DDCFA277A377A227B7F3B54341E814546E36FA_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_index, double ___1_time, float ___2_progress, Il2CppFullySharedGenericStruct* il2cppRetVal, const RuntimeMethod* method) 
 {
 	const uint32_t SizeOf_TAdapter_tAC08577EF2AD31E1DAB836D8AA8274043F5B5948 = il2cpp_codegen_sizeof(il2cpp_rgctx_data_no_init(method->klass->rgctx_data, 36));
@@ -16592,7 +13189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Evaluate_m36DDCFA277A377
 		return;
 	}
 }
-// Method Definition Index: 67803
+// Method Definition Index: 67737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_AddToSequence_m61E728632453FAFECC517F9399670BE0914547E4_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, double* ___1_motionDuration, float* ___2_initialDelay, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16731,7 +13328,7 @@ IL_0087:
 		return;
 	}
 }
-// Method Definition Index: 67804
+// Method Definition Index: 67738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* MotionStorage_3_GetBindingRef_mCEC155E7E142558042204FFDC67A4FCF525F788A_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -16750,7 +13347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDD
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67805
+// Method Definition Index: 67739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* MotionStorage_3_GetCallbackDataRef_m27F627605B3A4900599DB8C6C5A67FBFAA856EC0_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -16769,7 +13366,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionCallbackData_t90D59AA43CC78967E2FF753B7
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67806
+// Method Definition Index: 67740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* MotionStorage_3_GetDataRef_mAD3EB76816B170149994273BEAA9DD5122A7918E_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -16788,7 +13385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionData_tA820A6BD10DEA3326A5D51B503754F003
 		return ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
 	}
 }
-// Method Definition Index: 67807
+// Method Definition Index: 67741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B697387B40886CB11C* MotionStorage_3_GetDebugInfo_mE445B740A4A19EB7E2826BF21C29242FCBCBE803_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16850,7 +13447,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MotionDebugInfo_t6200E52AB0BC03492397A5B69738
 		return L_14;
 	}
 }
-// Method Definition Index: 67808
+// Method Definition Index: 67742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m7C823DD1C825949B6AF6646A62649EA769AC3D3B_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
 {
 	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
@@ -16945,7 +13542,7 @@ IL_006c:
 		return L_21;
 	}
 }
-// Method Definition Index: 67809
+// Method Definition Index: 67743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3_Reset_mF97E865F3DBA8C58D123566C3DD9EDF03D8CC70C_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17062,7 +13659,7 @@ IL_00e9:
 		return;
 	}
 }
-// Method Definition Index: 67810
+// Method Definition Index: 67744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_mD025248DB1EE4213BE21EDBD5ECD86192E7B4623_gshared (MotionStorage_3_t29D5B9ED11DDF8CFCA1E056154CD1606134713D3* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -17084,7 +13681,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67811
+// Method Definition Index: 67745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mACAA6A777FC581CC79985E7904AE5FB1F11C6E2D_gshared (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
 {
 	{
@@ -17107,7 +13704,7 @@ IL_0011:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 67812
+// Method Definition Index: 67746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MotionStorage_3__cctor_m6B70DD4AD675673E76B74A840B0A6D7373CBDC04_gshared (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17168,7 +13765,7 @@ IL_0037:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m177565E07CEBBBD8B3D314DE89513BCE1F7B485F_gshared (MotionUpdateJob_3_t48094FC77C867694CEA4FBA766657233F86A3B7D* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17623,7 +14220,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m177565E07CEBBBD8B3D314DE89513BC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mC75E93C0B4E9863AA64EB3267432AC8F24F2D6A7_gshared (MotionUpdateJob_3_t0C1C7390E95A55E7215217F64A928221C33477CF* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18078,7 +14675,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_mC75E93C0B4E9863AA64EB3267432AC8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m8943B05D130389C1E6F25424C27BE07D456069BF_gshared (MotionUpdateJob_3_tA5BBF6DF345C2549BA93D18396A61CE8A4A97CAF* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18533,7 +15130,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m8943B05D130389C1E6F25424C27BE07
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m50635136515FD1A8C54503D97FE11EEA6F07D389_gshared (MotionUpdateJob_3_t3301FA39CA8F96EE56FED5DB551425C12ACE87D7* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18988,7 +15585,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m50635136515FD1A8C54503D97FE11EE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mC0B1E10985A80F8A58616FFC01EC80E5E47B5652_gshared (MotionUpdateJob_3_t78A3A9A513E4203C92D07977CDE263D9C0C73B51* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19443,7 +16040,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_mC0B1E10985A80F8A58616FFC01EC80E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mA933CC1B9EB11C6B8ACE680037CDCB0266A871D6_gshared (MotionUpdateJob_3_t9AA8A73DCFC95E0FFF9D55154DB2F87A904C54EE* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19898,7 +16495,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_mA933CC1B9EB11C6B8ACE680037CDCB0
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m86CE7263A73C906211B69445B1B8F42BB683336B_gshared (MotionUpdateJob_3_t60748D49A146AD56C031848E180206EDFE7D9809* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20353,7 +16950,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m86CE7263A73C906211B69445B1B8F42
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mE3EB9BEEE3C58992952931098BB87F7B1A273AFC_gshared (MotionUpdateJob_3_tFB6678B8E5E3526E615DFF4ED92F132000CB89C6* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20808,7 +17405,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_mE3EB9BEEE3C58992952931098BB87F7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m98A2783ED7D141B672EB0B886C389E642D02834A_gshared (MotionUpdateJob_3_t78AB5C27C4652D41892FCE42BBA915577C441A0D* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21263,7 +17860,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m98A2783ED7D141B672EB0B886C389E6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mB2BDDD97A4C0BF257F32E27EF14CD5B045802CD2_gshared (MotionUpdateJob_3_t076F7AC93A3EBF3075411EF914CE18EDEF36131E* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21718,7 +18315,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_mB2BDDD97A4C0BF257F32E27EF14CD5B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m6335C2020F929FC91E6898B44D4258FD7F2F9A9D_gshared (MotionUpdateJob_3_tC65A6BE8E76D9DEECDC2C6EA0ECB0CF461572D00* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22173,7 +18770,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m6335C2020F929FC91E6898B44D4258F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m5BEC38EFDE535036BB290B56193BE25E95B35C09_gshared (MotionUpdateJob_3_t197041BBFE8D58A59FFECFD2FBA61866F47F1E4E* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22628,7 +19225,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m5BEC38EFDE535036BB290B56193BE25
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m466221B6420A71049F8C6DA2661C0554949EDABA_gshared (MotionUpdateJob_3_t8026CC1197ACC5F6605C0D511FA2F393ACD9FD1D* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23083,7 +19680,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m466221B6420A71049F8C6DA2661C055
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m1CE611503DD12C129CF6A213CD2FC826300878D2_gshared (MotionUpdateJob_3_tB3C3C2D5A075CC24FFB74269CC05902CF5CF3CE2* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23538,7 +20135,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m1CE611503DD12C129CF6A213CD2FC82
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mC7CA9CB9C4E9BBE9645FAA5B07D6224666168DCE_gshared (MotionUpdateJob_3_t31BA846F265F701134C3232D3DC41EA7323C5968* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -23993,7 +20590,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_mC7CA9CB9C4E9BBE9645FAA5B07D6224
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m8518DCC661A879F9603EBE4032909A2390F19CFD_gshared (MotionUpdateJob_3_t3B84D5B604DEC8987EB4CC82A5EEFA0AF1505B58* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24448,7 +21045,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m8518DCC661A879F9603EBE4032909A2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m70B9CC01E6669B36E40E419C21617C105A63B538_gshared (MotionUpdateJob_3_t6F4579C5D2946478D6FB736AADFF4951D71109FC* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -24903,7 +21500,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m70B9CC01E6669B36E40E419C21617C1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m8972401DE8E1025CA9D8CED733ED4BF4B7FDF94A_gshared (MotionUpdateJob_3_t0DBCCD710DB16D66617EF243274C7E5529EA1356* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25358,7 +21955,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m8972401DE8E1025CA9D8CED733ED4BF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m27DC7B92A0DA8696FB3FC5CF33290FA5C6000332_gshared (MotionUpdateJob_3_tE6404D3A373F815AD63C4EF7D180D82E6807EAD5* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -25813,7 +22410,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m27DC7B92A0DA8696FB3FC5CF33290FA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m9679FFF0D9F46772FB72634FC8AF209E8C0CF074_gshared (MotionUpdateJob_3_t8AA26A70E2CD3B19DC20EE68EA1DDF41615A82D6* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26268,7 +22865,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m9679FFF0D9F46772FB72634FC8AF209
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_m060C2AC1B6F09146EBAA3AD71042C1E27080389C_gshared (MotionUpdateJob_3_t83809A0057060CE4C033BA96944D0831BFF26BD2* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -26723,7 +23320,7 @@ IL2CPP_EXTERN_C  void MotionUpdateJob_3_Execute_m060C2AC1B6F09146EBAA3AD71042C1E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 68298
+// Method Definition Index: 68232
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void MotionUpdateJob_3_Execute_mC4397DFBD0928CD48B408CCF2CDEFB5BA9B54BC2_gshared (MotionUpdateJob_3_tA3AD69D68A48F02125062870C4AEED164E040E58* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -28964,7 +25561,7 @@ IL2CPP_EXTERN_C  NativeArray_1_tA250DFA6F2B09B543458A4231692763973E84C57 NativeA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 52759
+// Method Definition Index: 52720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArrayStaticId_1__cctor_m67213AA7112EE9BCD68829DC44441438CB42950A_gshared (const RuntimeMethod* method) 
 {
 	{
@@ -31242,7 +27839,4535 @@ IL_000a:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 53535
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33099
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m94DB1A0F1293F5BAA65533ED74C41E31D71CA979_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	{
+		int32_t L_0 = ___0_length;
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_3 = ___2_options;
+		V_1 = (bool)((((int32_t)((int32_t)((int32_t)L_3&1))) == ((int32_t)1))? 1 : 0);
+		bool L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		void* L_5 = __this->___m_Buffer;
+		int32_t L_6;
+		L_6 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_5, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_6), ((int64_t)L_7))), NULL);
+	}
+
+IL_0037:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m94DB1A0F1293F5BAA65533ED74C41E31D71CA979_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1__ctor_m94DB1A0F1293F5BAA65533ED74C41E31D71CA979(_thisAdjusted, ___0_length, ___1_allocator, ___2_options, method);
+}
+// Method Definition Index: 33100
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m706770F04D53972002A0270E6A36E1F62424F12C_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		int32_t L_0 = ___0_length;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_1 = ___1_label;
+		int32_t L_2 = L_1.___allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_3 = ___1_label;
+		NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311(L_0, L_2, L_3, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_4 = ___2_options;
+		V_0 = (bool)((((int32_t)((int32_t)((int32_t)L_4&1))) == ((int32_t)1))? 1 : 0);
+		bool L_5 = V_0;
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		void* L_6 = __this->___m_Buffer;
+		int32_t L_7;
+		L_7 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_8;
+		L_8 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_6, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_7), ((int64_t)L_8))), NULL);
+	}
+
+IL_0034:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m706770F04D53972002A0270E6A36E1F62424F12C_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1__ctor_m706770F04D53972002A0270E6A36E1F62424F12C(_thisAdjusted, ___0_length, ___1_label, ___2_options, method);
+}
+// Method Definition Index: 33101
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m5454326832911BB54852CF56CF31FC92CDD6F7C2_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_0 = ___0_array;
+		NullCheck(L_0);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311(((int32_t)(((RuntimeArray*)L_0)->max_length)), L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_3 = ___0_array;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_4 = (*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)__this);
+		NativeArray_1_Copy_m167C399ACE743AD4E5EAA638832514D3AE20EB24(L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m5454326832911BB54852CF56CF31FC92CDD6F7C2_AdjustorThunk (RuntimeObject* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1__ctor_m5454326832911BB54852CF56CF31FC92CDD6F7C2(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33102
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m2DF56A9DC07EFC286802B31E6C758635058E1ED8_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_3 = ___0_array;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_4 = (*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)__this);
+		int32_t L_5;
+		L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		NativeArray_1_Copy_m788277D24BE46571C950D7916354337F7B816FF5(L_3, 0, L_4, 0, L_5, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m2DF56A9DC07EFC286802B31E6C758635058E1ED8_AdjustorThunk (RuntimeObject* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1__ctor_m2DF56A9DC07EFC286802B31E6C758635058E1ED8(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33103
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_mB7740D463B9B92B2661D0EB1E5A61208E0C1D311_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___3_array, const RuntimeMethod* method) 
+{
+	int64_t V_0 = 0;
+	{
+		int32_t L_0;
+		L_0 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_1 = ___0_length;
+		V_0 = ((int64_t)il2cpp_codegen_multiply(((int64_t)L_0), ((int64_t)L_1)));
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* L_2 = ___3_array;
+		il2cpp_codegen_initobj(L_2, sizeof(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8));
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* L_3 = ___3_array;
+		int64_t L_4 = V_0;
+		int32_t L_5;
+		L_5 = UnsafeUtility_AlignOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m059BE52CE0384849D9EA7FD74C99AF7F0DC41DD7(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
+		int32_t L_6 = ___1_allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_7 = ___2_label;
+		intptr_t L_8 = L_7.___pointer;
+		void* L_9;
+		L_9 = UnsafeUtility_MallocTracked_mCF8513DB864B6942A8ECC1D06E228D4AEE034EF0(L_4, L_5, L_6, 0, L_8, NULL);
+		L_3->___m_Buffer = L_9;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* L_10 = ___3_array;
+		int32_t L_11 = ___0_length;
+		L_10->___m_Length = L_11;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* L_12 = ___3_array;
+		int32_t L_13 = ___1_allocator;
+		L_12->___m_AllocatorLabel = L_13;
+		return;
+	}
+}
+// Method Definition Index: 33104
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_get_Length_mADC606DA2C38FE54355E8E0A17E030E2F862F678_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Length;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		int32_t L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_get_Length_mADC606DA2C38FE54355E8E0A17E030E2F862F678_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_LENGTH((_thisAdjusted)->___m_Length);
+	return _returnValue;
+}
+// Method Definition Index: 33105
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E NativeArray_1_get_Item_m0CAB43D5373122E5C089ACFA50ED6A8A6509128A_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E L_2;
+		L_2 = UnsafeUtility_ReadArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m54AC3B39A919A4CFAA2AC92FF86573A45CEFB222_inline(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10));
+		V_0 = L_2;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E NativeArray_1_get_Item_m0CAB43D5373122E5C089ACFA50ED6A8A6509128A_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_ITEM(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E, (_thisAdjusted)->___m_Buffer, ___0_index);
+	return _returnValue;
+}
+// Method Definition Index: 33106
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_set_Item_m36DE82AD211E2C44BCA7412BAEE97CE2C1024618_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___1_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E L_2 = ___1_value;
+		UnsafeUtility_WriteArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mF4F143B147157301EC77F0781222DCC7FB3A8AF9_inline(L_0, L_1, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_set_Item_m36DE82AD211E2C44BCA7412BAEE97CE2C1024618_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___1_value, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	IL2CPP_NATIVEARRAY_SET_ITEM(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E, (_thisAdjusted)->___m_Buffer, ___0_index, (___1_value));
+}
+// Method Definition Index: 33107
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33108
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_mDE23364D98F461C925DB28A6A9D5C8580A56FD39_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		goto IL_0077;
+	}
+
+IL_0011:
+	{
+		int32_t L_2 = __this->___m_AllocatorLabel;
+		V_1 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2A0F2085AD146EA87AA0BD98938EE0E35F52E745)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
+	}
+
+IL_002a:
+	{
+		int32_t L_5 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_5) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_7 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, method);
+	}
+
+IL_0047:
+	{
+		int32_t L_8 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_8) > ((int32_t)1))? 1 : 0);
+		bool L_9 = V_3;
+		if (!L_9)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		void* L_10 = __this->___m_Buffer;
+		int32_t L_11 = __this->___m_AllocatorLabel;
+		UnsafeUtility_FreeTracked_mB96B3C035F2CD1517BF8C29218CBD7B710B3279A(L_10, L_11, NULL);
+		__this->___m_AllocatorLabel = (int32_t)0;
+	}
+
+IL_006f:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+	}
+
+IL_0077:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_Dispose_mDE23364D98F461C925DB28A6A9D5C8580A56FD39_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1_Dispose_mDE23364D98F461C925DB28A6A9D5C8580A56FD39(_thisAdjusted, method);
+}
+// Method Definition Index: 33109
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m7ED6FF8C0641D506B813222D5A112A64F7F229BC_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	bool V_3 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2 = ___0_inputDeps;
+		V_1 = L_2;
+		goto IL_009e;
+	}
+
+IL_0016:
+	{
+		int32_t L_3 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_3) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_2;
+		if (!L_4)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_5 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, method);
+	}
+
+IL_0033:
+	{
+		int32_t L_6 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_6) > ((int32_t)1))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB));
+		il2cpp_codegen_initobj((&V_6), sizeof(NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229));
+		void* L_8 = __this->___m_Buffer;
+		(&V_6)->___m_Buffer = L_8;
+		int32_t L_9 = __this->___m_AllocatorLabel;
+		(&V_6)->___m_AllocatorLabel = L_9;
+		NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 L_10 = V_6;
+		(&V_5)->___Data = L_10;
+		NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB L_11 = V_5;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_12 = ___0_inputDeps;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_13;
+		L_13 = IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D(L_11, L_12, IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		V_4 = L_13;
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		__this->___m_AllocatorLabel = (int32_t)0;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_14 = V_4;
+		V_1 = L_14;
+		goto IL_009e;
+	}
+
+IL_0092:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_15 = ___0_inputDeps;
+		V_1 = L_15;
+		goto IL_009e;
+	}
+
+IL_009e:
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_16 = V_1;
+		return L_16;
+	}
+}
+IL2CPP_EXTERN_C  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m7ED6FF8C0641D506B813222D5A112A64F7F229BC_AdjustorThunk (RuntimeObject* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 _returnValue;
+	_returnValue = NativeArray_1_Dispose_m7ED6FF8C0641D506B813222D5A112A64F7F229BC(_thisAdjusted, ___0_inputDeps, method);
+	return _returnValue;
+}
+// Method Definition Index: 33110
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mE2F419B5E3C8A28259955075F3E31EE25E122076_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_0 = ___0_array;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_1 = (*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)__this);
+		NativeArray_1_Copy_m167C399ACE743AD4E5EAA638832514D3AE20EB24(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_mE2F419B5E3C8A28259955075F3E31EE25E122076_AdjustorThunk (RuntimeObject* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1_CopyFrom_mE2F419B5E3C8A28259955075F3E31EE25E122076(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33111
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mBEB3D8F19F0489FBD222333C0F38C7855102EECD_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_array;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_1 = (*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)__this);
+		NativeArray_1_Copy_m70098108D5A8BDDD15A1889C3A31EDC713A41FCE(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_mBEB3D8F19F0489FBD222333C0F38C7855102EECD_AdjustorThunk (RuntimeObject* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1_CopyFrom_mBEB3D8F19F0489FBD222333C0F38C7855102EECD(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33112
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_mC8F11822B8C744CCA214E7739ACB4785508BAD64_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = (*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)__this);
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_1 = ___0_array;
+		NativeArray_1_Copy_m4A6E5CCECDBD2C3CFF57CAC97331D33711A28F16(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyTo_mC8F11822B8C744CCA214E7739ACB4785508BAD64_AdjustorThunk (RuntimeObject* __this, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1_CopyTo_mC8F11822B8C744CCA214E7739ACB4785508BAD64(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33113
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* NativeArray_1_ToArray_m003D564A026C0285840D5EC870749E52621BB842_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* V_0 = NULL;
+	AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* V_1 = NULL;
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_1 = (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*)(AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1*)SZArrayNew(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 16), (uint32_t)L_0);
+		V_0 = L_1;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_2 = (*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)__this);
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_3 = V_0;
+		int32_t L_4;
+		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		NativeArray_1_Copy_mD6450AAB95823920F19413C5B339F4C61DC3D6EC(L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_5 = V_0;
+		V_1 = L_5;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* NativeArray_1_ToArray_m003D564A026C0285840D5EC870749E52621BB842_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* _returnValue;
+	_returnValue = NativeArray_1_ToArray_m003D564A026C0285840D5EC870749E52621BB842(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33114
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m1FAB0C4EE8F2F59F9FF7C80C2ACB1C5D5C7BD14B((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A _returnValue;
+	_returnValue = NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33115
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m6DC8CF2B66C4BD7EB5EC28D5B336EA6D691A1F94_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m1FAB0C4EE8F2F59F9FF7C80C2ACB1C5D5C7BD14B((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m6DC8CF2B66C4BD7EB5EC28D5B336EA6D691A1F94_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m6DC8CF2B66C4BD7EB5EC28D5B336EA6D691A1F94(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33116
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mBEC054758DEF5567CA903F0A2B686F66D18DC3E0_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A L_0;
+		L_0 = NativeArray_1_GetEnumerator_m7A9331D9469935B51180C0474972CA14B59D9184(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 21));
+		Enumerator_t5C9E6E3C5581B7D9C49D851E0A8E2C4C2ED5089A L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mBEC054758DEF5567CA903F0A2B686F66D18DC3E0_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mBEC054758DEF5567CA903F0A2B686F66D18DC3E0(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33117
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_other, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_1 = ___0_other;
+		void* L_2 = L_1.___m_Buffer;
+		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_2))))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		int32_t L_3 = __this->___m_Length;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_4 = ___0_other;
+		int32_t L_5 = L_4.___m_Length;
+		G_B3_0 = ((((int32_t)L_3) == ((int32_t)L_5))? 1 : 0);
+		goto IL_0020;
+	}
+
+IL_001f:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0020:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		bool L_6 = V_0;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59_AdjustorThunk (RuntimeObject* __this, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_other, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59(_thisAdjusted, ___0_other, method);
+	return _returnValue;
+}
+// Method Definition Index: 33118
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m07F0E2CB92B752CACE3C2E40E1EA98A4B9E84D8E_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B5_0 = 0;
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		V_0 = (bool)((((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_000d:
+	{
+		RuntimeObject* L_2 = ___0_obj;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_2, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		RuntimeObject* L_3 = ___0_obj;
+		bool L_4;
+		L_4 = NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59(__this, ((*(NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*)UnBox(L_3, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3)))), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		G_B5_0 = ((int32_t)(L_4));
+		goto IL_0024;
+	}
+
+IL_0023:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0024:
+	{
+		V_1 = (bool)G_B5_0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		bool L_5 = V_1;
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_m07F0E2CB92B752CACE3C2E40E1EA98A4B9E84D8E_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_m07F0E2CB92B752CACE3C2E40E1EA98A4B9E84D8E(_thisAdjusted, ___0_obj, method);
+	return _returnValue;
+}
+// Method Definition Index: 33119
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_m603AF54D97A9C5D7CB291FCC18D9EA9A6DD40B1D_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		V_0 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(((int32_t)(intptr_t)L_0), ((int32_t)397)))^L_1));
+		goto IL_0019;
+	}
+
+IL_0019:
+	{
+		int32_t L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_GetHashCode_m603AF54D97A9C5D7CB291FCC18D9EA9A6DD40B1D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = NativeArray_1_GetHashCode_m603AF54D97A9C5D7CB291FCC18D9EA9A6DD40B1D(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33120
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Equality_m4F990EA80ECCFC018BBBB2DBD219F665CE562891_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_left, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = L_1;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33121
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Inequality_m762FFAB8E8E17D47B79674364350AA3BDB5C2677_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_left, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_m33D25F236CCC428A1E46869AF22255A03866EC59((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33122
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m70098108D5A8BDDD15A1889C3A31EDC713A41FCE_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_src;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33123
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m167C399ACE743AD4E5EAA638832514D3AE20EB24_gshared (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_0 = ___0_src;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_1 = ___1_dst;
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_2 = ___0_src;
+		NullCheck(L_2);
+		NativeArray_1_CopySafe_m809E533703ACB11E61D016626CB820EDCA0623DD(L_0, 0, L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 24));
+		return;
+	}
+}
+// Method Definition Index: 33124
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m4A6E5CCECDBD2C3CFF57CAC97331D33711A28F16_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_src;
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33125
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m5B4396EF8B6556F91B88E381A53CEDB0C3AB66AD_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_src;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33126
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mD6450AAB95823920F19413C5B339F4C61DC3D6EC_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_src;
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33127
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m788277D24BE46571C950D7916354337F7B816FF5_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33128
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mDEBD9081F00BD80BA29623D869384FFCD2552AC6_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33129
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m25B5B160B6838F9358E02AC19BCDB37434E71829_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_0 = ___2_dst;
+		void* L_1 = L_0.___m_Buffer;
+		int32_t L_2 = ___3_dstIndex;
+		int32_t L_3;
+		L_3 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_4 = ___0_src;
+		void* L_5 = L_4.___m_Buffer;
+		int32_t L_6 = ___1_srcIndex;
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_8 = ___4_length;
+		int32_t L_9;
+		L_9 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_1, ((int32_t)il2cpp_codegen_multiply(L_2, L_3)))), ((void*)il2cpp_codegen_add((intptr_t)L_5, ((int32_t)il2cpp_codegen_multiply(L_6, L_7)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_8, L_9))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33130
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m809E533703ACB11E61D016626CB820EDCA0623DD_gshared (AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___0_src, int32_t ___1_srcIndex, NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_0 = ___0_src;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_3 = ___2_dst;
+		void* L_4 = L_3.___m_Buffer;
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		intptr_t L_7 = V_1;
+		void* L_8;
+		L_8 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_7, NULL);
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33131
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m30427044ADE3355B93A2736B86AE144585D8AF0D_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 ___0_src, int32_t ___1_srcIndex, AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		AttachmentDescriptorU5BU5D_tC70107EBD955FE94BA31C7FDC146069EF9C547C1* L_0 = ___2_dst;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		intptr_t L_3 = V_1;
+		void* L_4;
+		L_4 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_3, NULL);
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_7 = ___0_src;
+		void* L_8 = L_7.___m_Buffer;
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33135
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 NativeArray_1_GetSubArray_m31AEBD866D0D8756CF8ED1AA5FC705B6707F79B6_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1;
+		L_1 = UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_2 = ___0_start;
+		int32_t L_3 = ___1_length;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_4;
+		L_4 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mCCC659A0584F7EE8CA5829A8B2B312E741DDB36D(((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)L_2)))))), L_3, (int32_t)1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 26));
+		V_0 = L_4;
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_5 = V_0;
+		V_1 = L_5;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 NativeArray_1_GetSubArray_m31AEBD866D0D8756CF8ED1AA5FC705B6707F79B6_AdjustorThunk (RuntimeObject* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8 _returnValue;
+	_returnValue = NativeArray_1_GetSubArray_m31AEBD866D0D8756CF8ED1AA5FC705B6707F79B6(_thisAdjusted, ___0_start, ___1_length, method);
+	return _returnValue;
+}
+// Method Definition Index: 33136
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 NativeArray_1_AsReadOnly_m75252780E317B76858F4BA1B360CEC237A5509AC_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnly__ctor_mA120EAA050251B020CBB42C82A4BDACD03991D1D((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 28));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 NativeArray_1_AsReadOnly_m75252780E317B76858F4BA1B360CEC237A5509AC_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	ReadOnly_t7A22AF9902ABCE7D7FCE3F5A43B0A95FE577F316 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnly_m75252780E317B76858F4BA1B360CEC237A5509AC(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33137
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Span_1__ctor_m01AAD111BB5AB6F2C7D299CF56F2F99AA0139BF6_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 30));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F _returnValue;
+	_returnValue = NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnlySpan_1__ctor_mBDE80793F64E70DF80D96CAA5A8A1A8C3D03D44D_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 32));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8*>(__this + _offset);
+	ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A _returnValue;
+	_returnValue = NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F NativeArray_1_op_Implicit_mCF87A1E6BC8EDF2AEBAF7CA15B10D51DF70E9A5C_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___0_source, const RuntimeMethod* method) 
+{
+	Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* L_0 = ___0_source;
+		Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F L_1;
+		L_1 = NativeArray_1_AsSpan_mE5AF0D6675250AC7863B28FCC5FD9D342A64719B(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 33));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A NativeArray_1_op_Implicit_mE78414BF1C43B0239A8410ADA9709AFD2A676F7F_gshared (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* ___0_source, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* L_0 = ___0_source;
+		ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A L_1;
+		L_1 = NativeArray_1_AsReadOnlySpan_m38B78A67C8FAB39CDD7D279E1D7D7AE7F51E2060(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 34));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A L_2 = V_0;
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33099
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m765579A2B2BE7DC973D2BE94D684B8275D81092D_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	{
+		int32_t L_0 = ___0_length;
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_3 = ___2_options;
+		V_1 = (bool)((((int32_t)((int32_t)((int32_t)L_3&1))) == ((int32_t)1))? 1 : 0);
+		bool L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		void* L_5 = __this->___m_Buffer;
+		int32_t L_6;
+		L_6 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_5, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_6), ((int64_t)L_7))), NULL);
+	}
+
+IL_0037:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m765579A2B2BE7DC973D2BE94D684B8275D81092D_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1__ctor_m765579A2B2BE7DC973D2BE94D684B8275D81092D(_thisAdjusted, ___0_length, ___1_allocator, ___2_options, method);
+}
+// Method Definition Index: 33100
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m9B8EF7EB79C0E9A650F4F92282234CD3C65F68AD_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		int32_t L_0 = ___0_length;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_1 = ___1_label;
+		int32_t L_2 = L_1.___allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_3 = ___1_label;
+		NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED(L_0, L_2, L_3, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_4 = ___2_options;
+		V_0 = (bool)((((int32_t)((int32_t)((int32_t)L_4&1))) == ((int32_t)1))? 1 : 0);
+		bool L_5 = V_0;
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		void* L_6 = __this->___m_Buffer;
+		int32_t L_7;
+		L_7 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_8;
+		L_8 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_6, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_7), ((int64_t)L_8))), NULL);
+	}
+
+IL_0034:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m9B8EF7EB79C0E9A650F4F92282234CD3C65F68AD_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1__ctor_m9B8EF7EB79C0E9A650F4F92282234CD3C65F68AD(_thisAdjusted, ___0_length, ___1_label, ___2_options, method);
+}
+// Method Definition Index: 33101
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m2D576EBC42257FA7E4D22C39CA3DB208FFA3FD0D_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_0 = ___0_array;
+		NullCheck(L_0);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED(((int32_t)(((RuntimeArray*)L_0)->max_length)), L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_3 = ___0_array;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_4 = (*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)__this);
+		NativeArray_1_Copy_m26B34A79A6C1F72AA850436576663597F6D9DB05(L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m2D576EBC42257FA7E4D22C39CA3DB208FFA3FD0D_AdjustorThunk (RuntimeObject* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1__ctor_m2D576EBC42257FA7E4D22C39CA3DB208FFA3FD0D(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33102
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m8E88CD0FD56B47F74F7D7B0C50C67336DBE6523F_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_3 = ___0_array;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_4 = (*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)__this);
+		int32_t L_5;
+		L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		NativeArray_1_Copy_m31855B3434FFC3822596C0CDA95B5F358A45A779(L_3, 0, L_4, 0, L_5, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m8E88CD0FD56B47F74F7D7B0C50C67336DBE6523F_AdjustorThunk (RuntimeObject* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1__ctor_m8E88CD0FD56B47F74F7D7B0C50C67336DBE6523F(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33103
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_m8BF17D3D308E6413F4B04BFDB3211D2CAE0F88ED_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___3_array, const RuntimeMethod* method) 
+{
+	int64_t V_0 = 0;
+	{
+		int32_t L_0;
+		L_0 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_1 = ___0_length;
+		V_0 = ((int64_t)il2cpp_codegen_multiply(((int64_t)L_0), ((int64_t)L_1)));
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* L_2 = ___3_array;
+		il2cpp_codegen_initobj(L_2, sizeof(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A));
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* L_3 = ___3_array;
+		int64_t L_4 = V_0;
+		int32_t L_5;
+		L_5 = UnsafeUtility_AlignOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m55CBD42505397C2C585C193FA2DB9264910F8D99(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
+		int32_t L_6 = ___1_allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_7 = ___2_label;
+		intptr_t L_8 = L_7.___pointer;
+		void* L_9;
+		L_9 = UnsafeUtility_MallocTracked_mCF8513DB864B6942A8ECC1D06E228D4AEE034EF0(L_4, L_5, L_6, 0, L_8, NULL);
+		L_3->___m_Buffer = L_9;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* L_10 = ___3_array;
+		int32_t L_11 = ___0_length;
+		L_10->___m_Length = L_11;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* L_12 = ___3_array;
+		int32_t L_13 = ___1_allocator;
+		L_12->___m_AllocatorLabel = L_13;
+		return;
+	}
+}
+// Method Definition Index: 33104
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_get_Length_mA245C2A314E3E848522B7095AA7370A2477B6309_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Length;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		int32_t L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_get_Length_mA245C2A314E3E848522B7095AA7370A2477B6309_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_LENGTH((_thisAdjusted)->___m_Length);
+	return _returnValue;
+}
+// Method Definition Index: 33105
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D NativeArray_1_get_Item_m8C64828E047C96D68EDAD3673D0A363A2ACA20E8_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D L_2;
+		L_2 = UnsafeUtility_ReadArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_mAD2E8BB847754DAFE09F5868548BEDDA822A2617_inline(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10));
+		V_0 = L_2;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D NativeArray_1_get_Item_m8C64828E047C96D68EDAD3673D0A363A2ACA20E8_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_ITEM(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D, (_thisAdjusted)->___m_Buffer, ___0_index);
+	return _returnValue;
+}
+// Method Definition Index: 33106
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_set_Item_mD2999AD6B479C6C752169EE77D5C98AD3EDC6B62_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___1_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D L_2 = ___1_value;
+		UnsafeUtility_WriteArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m91B4BE7F47C68D100E0A963FE8AEDB5C491546FA_inline(L_0, L_1, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_set_Item_mD2999AD6B479C6C752169EE77D5C98AD3EDC6B62_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___1_value, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	IL2CPP_NATIVEARRAY_SET_ITEM(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D, (_thisAdjusted)->___m_Buffer, ___0_index, (___1_value));
+}
+// Method Definition Index: 33107
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33108
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m14480A36FA3BBB065BA382F4AA490543F873A64A_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		goto IL_0077;
+	}
+
+IL_0011:
+	{
+		int32_t L_2 = __this->___m_AllocatorLabel;
+		V_1 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2A0F2085AD146EA87AA0BD98938EE0E35F52E745)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
+	}
+
+IL_002a:
+	{
+		int32_t L_5 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_5) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_7 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, method);
+	}
+
+IL_0047:
+	{
+		int32_t L_8 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_8) > ((int32_t)1))? 1 : 0);
+		bool L_9 = V_3;
+		if (!L_9)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		void* L_10 = __this->___m_Buffer;
+		int32_t L_11 = __this->___m_AllocatorLabel;
+		UnsafeUtility_FreeTracked_mB96B3C035F2CD1517BF8C29218CBD7B710B3279A(L_10, L_11, NULL);
+		__this->___m_AllocatorLabel = (int32_t)0;
+	}
+
+IL_006f:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+	}
+
+IL_0077:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_Dispose_m14480A36FA3BBB065BA382F4AA490543F873A64A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1_Dispose_m14480A36FA3BBB065BA382F4AA490543F873A64A(_thisAdjusted, method);
+}
+// Method Definition Index: 33109
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mC66B74CC1F05AD5C12A11A61F4FCBB946E81E236_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	bool V_3 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2 = ___0_inputDeps;
+		V_1 = L_2;
+		goto IL_009e;
+	}
+
+IL_0016:
+	{
+		int32_t L_3 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_3) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_2;
+		if (!L_4)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_5 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, method);
+	}
+
+IL_0033:
+	{
+		int32_t L_6 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_6) > ((int32_t)1))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB));
+		il2cpp_codegen_initobj((&V_6), sizeof(NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229));
+		void* L_8 = __this->___m_Buffer;
+		(&V_6)->___m_Buffer = L_8;
+		int32_t L_9 = __this->___m_AllocatorLabel;
+		(&V_6)->___m_AllocatorLabel = L_9;
+		NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 L_10 = V_6;
+		(&V_5)->___Data = L_10;
+		NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB L_11 = V_5;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_12 = ___0_inputDeps;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_13;
+		L_13 = IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D(L_11, L_12, IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		V_4 = L_13;
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		__this->___m_AllocatorLabel = (int32_t)0;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_14 = V_4;
+		V_1 = L_14;
+		goto IL_009e;
+	}
+
+IL_0092:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_15 = ___0_inputDeps;
+		V_1 = L_15;
+		goto IL_009e;
+	}
+
+IL_009e:
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_16 = V_1;
+		return L_16;
+	}
+}
+IL2CPP_EXTERN_C  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mC66B74CC1F05AD5C12A11A61F4FCBB946E81E236_AdjustorThunk (RuntimeObject* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 _returnValue;
+	_returnValue = NativeArray_1_Dispose_mC66B74CC1F05AD5C12A11A61F4FCBB946E81E236(_thisAdjusted, ___0_inputDeps, method);
+	return _returnValue;
+}
+// Method Definition Index: 33110
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mB17891FD358A726783849F2EFDFBB17AC3C0EFD0_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_0 = ___0_array;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_1 = (*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)__this);
+		NativeArray_1_Copy_m26B34A79A6C1F72AA850436576663597F6D9DB05(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_mB17891FD358A726783849F2EFDFBB17AC3C0EFD0_AdjustorThunk (RuntimeObject* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1_CopyFrom_mB17891FD358A726783849F2EFDFBB17AC3C0EFD0(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33111
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_m2C08FC3588A9136FBEACDF485AF022282F9BA3AE_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_array;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_1 = (*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)__this);
+		NativeArray_1_Copy_m882016F0E10197ACB8A672FD18D028D1480D0510(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_m2C08FC3588A9136FBEACDF485AF022282F9BA3AE_AdjustorThunk (RuntimeObject* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1_CopyFrom_m2C08FC3588A9136FBEACDF485AF022282F9BA3AE(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33112
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_m560754DE24C1E89156AE74BED172CFB60A4B8C5C_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = (*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)__this);
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_1 = ___0_array;
+		NativeArray_1_Copy_m678FCD1F4D6A175A454BF55A58DF5C144EEB3B21(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyTo_m560754DE24C1E89156AE74BED172CFB60A4B8C5C_AdjustorThunk (RuntimeObject* __this, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1_CopyTo_m560754DE24C1E89156AE74BED172CFB60A4B8C5C(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33113
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* NativeArray_1_ToArray_m763350BE2E2D05DEC97365FA17366025F0399C4E_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* V_0 = NULL;
+	BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* V_1 = NULL;
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_1 = (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*)(BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80*)SZArrayNew(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 16), (uint32_t)L_0);
+		V_0 = L_1;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_2 = (*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)__this);
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_3 = V_0;
+		int32_t L_4;
+		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		NativeArray_1_Copy_m4A3B3A61725CDEBA7B955B26E7E56AD03335854B(L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_5 = V_0;
+		V_1 = L_5;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* NativeArray_1_ToArray_m763350BE2E2D05DEC97365FA17366025F0399C4E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* _returnValue;
+	_returnValue = NativeArray_1_ToArray_m763350BE2E2D05DEC97365FA17366025F0399C4E(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33114
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m16F459C6AE63AAE9BFECDA074ECD7009DBA0F027((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 _returnValue;
+	_returnValue = NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33115
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3872E3655912B8F3D6D56F6E37BF0391FB56C1C5_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m16F459C6AE63AAE9BFECDA074ECD7009DBA0F027((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3872E3655912B8F3D6D56F6E37BF0391FB56C1C5_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m3872E3655912B8F3D6D56F6E37BF0391FB56C1C5(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33116
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m62A8908E27B5AC3E208ED48AD7339CA47C6B7D7B_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 L_0;
+		L_0 = NativeArray_1_GetEnumerator_m45378F0DB2E113EC1F5E5311683E040B59FEB831(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 21));
+		Enumerator_t31DE2E84A1DF1E6747307AF8D6384172929656E1 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m62A8908E27B5AC3E208ED48AD7339CA47C6B7D7B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m62A8908E27B5AC3E208ED48AD7339CA47C6B7D7B(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33117
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_other, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_1 = ___0_other;
+		void* L_2 = L_1.___m_Buffer;
+		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_2))))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		int32_t L_3 = __this->___m_Length;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_4 = ___0_other;
+		int32_t L_5 = L_4.___m_Length;
+		G_B3_0 = ((((int32_t)L_3) == ((int32_t)L_5))? 1 : 0);
+		goto IL_0020;
+	}
+
+IL_001f:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0020:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		bool L_6 = V_0;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD_AdjustorThunk (RuntimeObject* __this, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_other, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD(_thisAdjusted, ___0_other, method);
+	return _returnValue;
+}
+// Method Definition Index: 33118
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_mCBA113AA6A6AFE1978E463A20557CCCBBF1BCC17_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B5_0 = 0;
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		V_0 = (bool)((((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_000d:
+	{
+		RuntimeObject* L_2 = ___0_obj;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_2, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		RuntimeObject* L_3 = ___0_obj;
+		bool L_4;
+		L_4 = NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD(__this, ((*(NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*)UnBox(L_3, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3)))), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		G_B5_0 = ((int32_t)(L_4));
+		goto IL_0024;
+	}
+
+IL_0023:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0024:
+	{
+		V_1 = (bool)G_B5_0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		bool L_5 = V_1;
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_mCBA113AA6A6AFE1978E463A20557CCCBBF1BCC17_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_mCBA113AA6A6AFE1978E463A20557CCCBBF1BCC17(_thisAdjusted, ___0_obj, method);
+	return _returnValue;
+}
+// Method Definition Index: 33119
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_m2B9D0E0CDAB1C250E2078E0E6174738D15CADA68_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		V_0 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(((int32_t)(intptr_t)L_0), ((int32_t)397)))^L_1));
+		goto IL_0019;
+	}
+
+IL_0019:
+	{
+		int32_t L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_GetHashCode_m2B9D0E0CDAB1C250E2078E0E6174738D15CADA68_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = NativeArray_1_GetHashCode_m2B9D0E0CDAB1C250E2078E0E6174738D15CADA68(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33120
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Equality_mB1D9D6EE093B55BE93A821439F970E16CB16EAD2_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_left, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = L_1;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33121
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Inequality_mCDF34B324BF59250474F6F084C365D438C02BECD_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_left, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_mC22CBB7C9FD58360D2535D7AF0FEE046B91AFECD((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33122
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m882016F0E10197ACB8A672FD18D028D1480D0510_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_src;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33123
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m26B34A79A6C1F72AA850436576663597F6D9DB05_gshared (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_0 = ___0_src;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_1 = ___1_dst;
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_2 = ___0_src;
+		NullCheck(L_2);
+		NativeArray_1_CopySafe_mEEA500A9030643B44B62ABE9D3859EDFBF47D2E0(L_0, 0, L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 24));
+		return;
+	}
+}
+// Method Definition Index: 33124
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m678FCD1F4D6A175A454BF55A58DF5C144EEB3B21_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_src;
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33125
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m1E07580BC0AAC32D43423CB725FE7A9D54817371_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_src;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33126
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m4A3B3A61725CDEBA7B955B26E7E56AD03335854B_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_src;
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33127
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m31855B3434FFC3822596C0CDA95B5F358A45A779_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33128
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m298BC84B63DC901660CF9271D0E3749DE0477C6D_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33129
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mE22C646240F5D83EBBEF93E35FD8265B8C2A7667_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_0 = ___2_dst;
+		void* L_1 = L_0.___m_Buffer;
+		int32_t L_2 = ___3_dstIndex;
+		int32_t L_3;
+		L_3 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_4 = ___0_src;
+		void* L_5 = L_4.___m_Buffer;
+		int32_t L_6 = ___1_srcIndex;
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_8 = ___4_length;
+		int32_t L_9;
+		L_9 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_1, ((int32_t)il2cpp_codegen_multiply(L_2, L_3)))), ((void*)il2cpp_codegen_add((intptr_t)L_5, ((int32_t)il2cpp_codegen_multiply(L_6, L_7)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_8, L_9))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33130
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mEEA500A9030643B44B62ABE9D3859EDFBF47D2E0_gshared (BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___0_src, int32_t ___1_srcIndex, NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_0 = ___0_src;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_3 = ___2_dst;
+		void* L_4 = L_3.___m_Buffer;
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		intptr_t L_7 = V_1;
+		void* L_8;
+		L_8 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_7, NULL);
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33131
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mF779C41515BEBE78B494B5DA9BAD8B1D446957A3_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A ___0_src, int32_t ___1_srcIndex, BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BatchCullingOutputDrawCommandsU5BU5D_t74BE7663EB19A8F858498AE303D905FBCCF54F80* L_0 = ___2_dst;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		intptr_t L_3 = V_1;
+		void* L_4;
+		L_4 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_3, NULL);
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_7 = ___0_src;
+		void* L_8 = L_7.___m_Buffer;
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33135
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A NativeArray_1_GetSubArray_mEE55F4D8A7D0F2103C1DF595086E1EADEB534006_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1;
+		L_1 = UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_2 = ___0_start;
+		int32_t L_3 = ___1_length;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_4;
+		L_4 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m80E640F909CF44B11BAA14373E8DA1D738DE6976(((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)L_2)))))), L_3, (int32_t)1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 26));
+		V_0 = L_4;
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_5 = V_0;
+		V_1 = L_5;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A NativeArray_1_GetSubArray_mEE55F4D8A7D0F2103C1DF595086E1EADEB534006_AdjustorThunk (RuntimeObject* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A _returnValue;
+	_returnValue = NativeArray_1_GetSubArray_mEE55F4D8A7D0F2103C1DF595086E1EADEB534006(_thisAdjusted, ___0_start, ___1_length, method);
+	return _returnValue;
+}
+// Method Definition Index: 33136
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 NativeArray_1_AsReadOnly_m5CA11FE71BAE0D988BF60E7AD9C9BCFA48077683_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnly__ctor_mE72D2621B312E8F0A922A9F8D22CC11A05C07224((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 28));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 NativeArray_1_AsReadOnly_m5CA11FE71BAE0D988BF60E7AD9C9BCFA48077683_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	ReadOnly_tE9DCEFCD4257701C5EE573478AE8B55CDABA2285 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnly_m5CA11FE71BAE0D988BF60E7AD9C9BCFA48077683(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33137
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Span_1__ctor_mF21BAD08783861F66A5DC64B2008B831D4E70ECD_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 30));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 _returnValue;
+	_returnValue = NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnlySpan_1__ctor_mF08CD0D591791D31E721C8F03DC3632EC611942E_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 32));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A*>(__this + _offset);
+	ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 NativeArray_1_op_Implicit_mB0A0E87545133503CF790952356EAB2DD7C0363C_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___0_source, const RuntimeMethod* method) 
+{
+	Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* L_0 = ___0_source;
+		Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 L_1;
+		L_1 = NativeArray_1_AsSpan_m0803951A1738442306198D59E51801E8BFB68CF0(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 33));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428 L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 NativeArray_1_op_Implicit_m46F3D91F96E91146DCAD0FE66621F3CA25B8DEA2_gshared (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* ___0_source, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* L_0 = ___0_source;
+		ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 L_1;
+		L_1 = NativeArray_1_AsReadOnlySpan_m84883A0B15BB8D09454C5BB1591FFCF3E54E88C9(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 34));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7 L_2 = V_0;
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33099
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mAEE080A594D2B54E62742BCBAC067BD86B62EE90_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	{
+		int32_t L_0 = ___0_length;
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_3 = ___2_options;
+		V_1 = (bool)((((int32_t)((int32_t)((int32_t)L_3&1))) == ((int32_t)1))? 1 : 0);
+		bool L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		void* L_5 = __this->___m_Buffer;
+		int32_t L_6;
+		L_6 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_5, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_6), ((int64_t)L_7))), NULL);
+	}
+
+IL_0037:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_mAEE080A594D2B54E62742BCBAC067BD86B62EE90_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1__ctor_mAEE080A594D2B54E62742BCBAC067BD86B62EE90(_thisAdjusted, ___0_length, ___1_allocator, ___2_options, method);
+}
+// Method Definition Index: 33100
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mC7CCA47774C15E869943C6D056FA8C3F2B53F3EF_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		int32_t L_0 = ___0_length;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_1 = ___1_label;
+		int32_t L_2 = L_1.___allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_3 = ___1_label;
+		NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6(L_0, L_2, L_3, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_4 = ___2_options;
+		V_0 = (bool)((((int32_t)((int32_t)((int32_t)L_4&1))) == ((int32_t)1))? 1 : 0);
+		bool L_5 = V_0;
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		void* L_6 = __this->___m_Buffer;
+		int32_t L_7;
+		L_7 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_8;
+		L_8 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_6, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_7), ((int64_t)L_8))), NULL);
+	}
+
+IL_0034:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_mC7CCA47774C15E869943C6D056FA8C3F2B53F3EF_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1__ctor_mC7CCA47774C15E869943C6D056FA8C3F2B53F3EF(_thisAdjusted, ___0_length, ___1_label, ___2_options, method);
+}
+// Method Definition Index: 33101
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mDF94A03C63782D77B3D5F4F788A424544993BE1F_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_0 = ___0_array;
+		NullCheck(L_0);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6(((int32_t)(((RuntimeArray*)L_0)->max_length)), L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_3 = ___0_array;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_4 = (*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)__this);
+		NativeArray_1_Copy_mC67FAED81D64BC31D0A2A8B8BDFAA8A4261D92BD(L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_mDF94A03C63782D77B3D5F4F788A424544993BE1F_AdjustorThunk (RuntimeObject* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1__ctor_mDF94A03C63782D77B3D5F4F788A424544993BE1F(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33102
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m7702F2DE803145AA671C92F9552169E6DE7A783A_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_3 = ___0_array;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_4 = (*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)__this);
+		int32_t L_5;
+		L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		NativeArray_1_Copy_m719EDACD33408D6890A51AD6868EF6346148DE28(L_3, 0, L_4, 0, L_5, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m7702F2DE803145AA671C92F9552169E6DE7A783A_AdjustorThunk (RuntimeObject* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1__ctor_m7702F2DE803145AA671C92F9552169E6DE7A783A(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33103
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_mC7EF48458D79CF465379FD3F01FC708BC22679D6_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___3_array, const RuntimeMethod* method) 
+{
+	int64_t V_0 = 0;
+	{
+		int32_t L_0;
+		L_0 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_1 = ___0_length;
+		V_0 = ((int64_t)il2cpp_codegen_multiply(((int64_t)L_0), ((int64_t)L_1)));
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* L_2 = ___3_array;
+		il2cpp_codegen_initobj(L_2, sizeof(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5));
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* L_3 = ___3_array;
+		int64_t L_4 = V_0;
+		int32_t L_5;
+		L_5 = UnsafeUtility_AlignOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5B4E32041E8A04E0647429DB897DCBA762A68FD3(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
+		int32_t L_6 = ___1_allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_7 = ___2_label;
+		intptr_t L_8 = L_7.___pointer;
+		void* L_9;
+		L_9 = UnsafeUtility_MallocTracked_mCF8513DB864B6942A8ECC1D06E228D4AEE034EF0(L_4, L_5, L_6, 0, L_8, NULL);
+		L_3->___m_Buffer = L_9;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* L_10 = ___3_array;
+		int32_t L_11 = ___0_length;
+		L_10->___m_Length = L_11;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* L_12 = ___3_array;
+		int32_t L_13 = ___1_allocator;
+		L_12->___m_AllocatorLabel = L_13;
+		return;
+	}
+}
+// Method Definition Index: 33104
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_get_Length_mC9DFE08CFA2BC38390CEEA8AF1893F4EDF74B11C_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Length;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		int32_t L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_get_Length_mC9DFE08CFA2BC38390CEEA8AF1893F4EDF74B11C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_LENGTH((_thisAdjusted)->___m_Length);
+	return _returnValue;
+}
+// Method Definition Index: 33105
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 NativeArray_1_get_Item_m701F8DADD508E0EA66672B7D7B758CF65E82DE07_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 L_2;
+		L_2 = UnsafeUtility_ReadArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m80C61348EC8F9D4F73F0AAA4A69A028E6D599DCD_inline(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10));
+		V_0 = L_2;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 NativeArray_1_get_Item_m701F8DADD508E0EA66672B7D7B758CF65E82DE07_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_ITEM(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770, (_thisAdjusted)->___m_Buffer, ___0_index);
+	return _returnValue;
+}
+// Method Definition Index: 33106
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_set_Item_m5B0C8161F7E7A3828EF3EF5752ED7760D9504B78_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___1_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 L_2 = ___1_value;
+		UnsafeUtility_WriteArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m60CD2C2DE2B559F255B8BEA36B0554E698FF9651_inline(L_0, L_1, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_set_Item_m5B0C8161F7E7A3828EF3EF5752ED7760D9504B78_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___1_value, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	IL2CPP_NATIVEARRAY_SET_ITEM(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770, (_thisAdjusted)->___m_Buffer, ___0_index, (___1_value));
+}
+// Method Definition Index: 33107
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33108
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_m5A2F540B8A0B4672A13EE680EB6884CF762D406F_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		goto IL_0077;
+	}
+
+IL_0011:
+	{
+		int32_t L_2 = __this->___m_AllocatorLabel;
+		V_1 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2A0F2085AD146EA87AA0BD98938EE0E35F52E745)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
+	}
+
+IL_002a:
+	{
+		int32_t L_5 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_5) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_7 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, method);
+	}
+
+IL_0047:
+	{
+		int32_t L_8 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_8) > ((int32_t)1))? 1 : 0);
+		bool L_9 = V_3;
+		if (!L_9)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		void* L_10 = __this->___m_Buffer;
+		int32_t L_11 = __this->___m_AllocatorLabel;
+		UnsafeUtility_FreeTracked_mB96B3C035F2CD1517BF8C29218CBD7B710B3279A(L_10, L_11, NULL);
+		__this->___m_AllocatorLabel = (int32_t)0;
+	}
+
+IL_006f:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+	}
+
+IL_0077:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_Dispose_m5A2F540B8A0B4672A13EE680EB6884CF762D406F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1_Dispose_m5A2F540B8A0B4672A13EE680EB6884CF762D406F(_thisAdjusted, method);
+}
+// Method Definition Index: 33109
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mA25B702D4831A5E474B3F0968F8ED10FCBBC1436_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	bool V_3 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2 = ___0_inputDeps;
+		V_1 = L_2;
+		goto IL_009e;
+	}
+
+IL_0016:
+	{
+		int32_t L_3 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_3) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_2;
+		if (!L_4)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_5 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, method);
+	}
+
+IL_0033:
+	{
+		int32_t L_6 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_6) > ((int32_t)1))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB));
+		il2cpp_codegen_initobj((&V_6), sizeof(NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229));
+		void* L_8 = __this->___m_Buffer;
+		(&V_6)->___m_Buffer = L_8;
+		int32_t L_9 = __this->___m_AllocatorLabel;
+		(&V_6)->___m_AllocatorLabel = L_9;
+		NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 L_10 = V_6;
+		(&V_5)->___Data = L_10;
+		NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB L_11 = V_5;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_12 = ___0_inputDeps;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_13;
+		L_13 = IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D(L_11, L_12, IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		V_4 = L_13;
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		__this->___m_AllocatorLabel = (int32_t)0;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_14 = V_4;
+		V_1 = L_14;
+		goto IL_009e;
+	}
+
+IL_0092:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_15 = ___0_inputDeps;
+		V_1 = L_15;
+		goto IL_009e;
+	}
+
+IL_009e:
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_16 = V_1;
+		return L_16;
+	}
+}
+IL2CPP_EXTERN_C  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_mA25B702D4831A5E474B3F0968F8ED10FCBBC1436_AdjustorThunk (RuntimeObject* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 _returnValue;
+	_returnValue = NativeArray_1_Dispose_mA25B702D4831A5E474B3F0968F8ED10FCBBC1436(_thisAdjusted, ___0_inputDeps, method);
+	return _returnValue;
+}
+// Method Definition Index: 33110
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mA243F322A56D652AE916F01E13D7FDDC6E4B5F51_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_0 = ___0_array;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_1 = (*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)__this);
+		NativeArray_1_Copy_mC67FAED81D64BC31D0A2A8B8BDFAA8A4261D92BD(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_mA243F322A56D652AE916F01E13D7FDDC6E4B5F51_AdjustorThunk (RuntimeObject* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1_CopyFrom_mA243F322A56D652AE916F01E13D7FDDC6E4B5F51(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33111
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_m1F538D41DE097556CBB659298DA245F6DD3ECCFE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_array;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_1 = (*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)__this);
+		NativeArray_1_Copy_mE12A5C5AE6BB1825C92F287C76BE81E7732DC9B9(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_m1F538D41DE097556CBB659298DA245F6DD3ECCFE_AdjustorThunk (RuntimeObject* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1_CopyFrom_m1F538D41DE097556CBB659298DA245F6DD3ECCFE(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33112
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_mA2FEEC24E65B2F9EBB41C6924C094AF55403A210_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = (*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)__this);
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_1 = ___0_array;
+		NativeArray_1_Copy_m3D83074850B629DEE6462BA944D69A040D92EC55(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyTo_mA2FEEC24E65B2F9EBB41C6924C094AF55403A210_AdjustorThunk (RuntimeObject* __this, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1_CopyTo_mA2FEEC24E65B2F9EBB41C6924C094AF55403A210(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33113
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* NativeArray_1_ToArray_mA86F681637D70B5F6A04BB2A900EDB4857D3F7FE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* V_0 = NULL;
+	BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* V_1 = NULL;
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_1 = (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*)(BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963*)SZArrayNew(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 16), (uint32_t)L_0);
+		V_0 = L_1;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_2 = (*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)__this);
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_3 = V_0;
+		int32_t L_4;
+		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		NativeArray_1_Copy_mBBCA7627EBB2A9AC8F2AB7A2E6C12143A57CB226(L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_5 = V_0;
+		V_1 = L_5;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* NativeArray_1_ToArray_mA86F681637D70B5F6A04BB2A900EDB4857D3F7FE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* _returnValue;
+	_returnValue = NativeArray_1_ToArray_mA86F681637D70B5F6A04BB2A900EDB4857D3F7FE(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33114
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m4074495970E9F759894B188DA27268FA1C2992B8((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D _returnValue;
+	_returnValue = NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33115
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m85494DC1F9313590545FC2E840312AB90D6CD6EA_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m4074495970E9F759894B188DA27268FA1C2992B8((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m85494DC1F9313590545FC2E840312AB90D6CD6EA_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_m85494DC1F9313590545FC2E840312AB90D6CD6EA(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33116
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m7D8D02168E25ECD6D9473D02B1AC8E4E264EAC4B_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D L_0;
+		L_0 = NativeArray_1_GetEnumerator_mD8247363F721A516EE364A4392BA65DD50EA5C38(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 21));
+		Enumerator_t68967AD88D53927E18B0E3EB45F2FFE01B0A448D L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m7D8D02168E25ECD6D9473D02B1AC8E4E264EAC4B_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_IEnumerable_GetEnumerator_m7D8D02168E25ECD6D9473D02B1AC8E4E264EAC4B(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33117
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_other, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_1 = ___0_other;
+		void* L_2 = L_1.___m_Buffer;
+		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_2))))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		int32_t L_3 = __this->___m_Length;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_4 = ___0_other;
+		int32_t L_5 = L_4.___m_Length;
+		G_B3_0 = ((((int32_t)L_3) == ((int32_t)L_5))? 1 : 0);
+		goto IL_0020;
+	}
+
+IL_001f:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0020:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		bool L_6 = V_0;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1_AdjustorThunk (RuntimeObject* __this, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_other, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1(_thisAdjusted, ___0_other, method);
+	return _returnValue;
+}
+// Method Definition Index: 33118
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_mE7B003A9B7B79D1345BD2682ADF6C0C551B9C246_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B5_0 = 0;
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		V_0 = (bool)((((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_000d:
+	{
+		RuntimeObject* L_2 = ___0_obj;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_2, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		RuntimeObject* L_3 = ___0_obj;
+		bool L_4;
+		L_4 = NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1(__this, ((*(NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*)UnBox(L_3, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3)))), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		G_B5_0 = ((int32_t)(L_4));
+		goto IL_0024;
+	}
+
+IL_0023:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0024:
+	{
+		V_1 = (bool)G_B5_0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		bool L_5 = V_1;
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_mE7B003A9B7B79D1345BD2682ADF6C0C551B9C246_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_mE7B003A9B7B79D1345BD2682ADF6C0C551B9C246(_thisAdjusted, ___0_obj, method);
+	return _returnValue;
+}
+// Method Definition Index: 33119
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_m8B7B901F76CC0B394CF66C528B30D2A0D173C0FE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		V_0 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(((int32_t)(intptr_t)L_0), ((int32_t)397)))^L_1));
+		goto IL_0019;
+	}
+
+IL_0019:
+	{
+		int32_t L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_GetHashCode_m8B7B901F76CC0B394CF66C528B30D2A0D173C0FE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = NativeArray_1_GetHashCode_m8B7B901F76CC0B394CF66C528B30D2A0D173C0FE(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33120
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Equality_m975B2776174551187708FCD8E547B4C8FAB28484_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_left, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = L_1;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33121
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Inequality_mD86F9E3A9E86DE33900914C4898A1F4C944B93BA_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_left, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_m0571299282DE420F20288E0AE9955F094A1C73E1((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33122
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mE12A5C5AE6BB1825C92F287C76BE81E7732DC9B9_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_src;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33123
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mC67FAED81D64BC31D0A2A8B8BDFAA8A4261D92BD_gshared (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_0 = ___0_src;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_1 = ___1_dst;
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_2 = ___0_src;
+		NullCheck(L_2);
+		NativeArray_1_CopySafe_m3C8445765F2437C76F8176DE03BFB5C1DCF9C2B5(L_0, 0, L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 24));
+		return;
+	}
+}
+// Method Definition Index: 33124
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m3D83074850B629DEE6462BA944D69A040D92EC55_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_src;
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33125
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mCB0FCCCA688457828D73403F0C5C88819DDC1DE8_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_src;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33126
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mBBCA7627EBB2A9AC8F2AB7A2E6C12143A57CB226_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_src;
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33127
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m719EDACD33408D6890A51AD6868EF6346148DE28_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33128
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mEBA5E2A74F183A4018AD77FE2875C8D892438FD3_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33129
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m561C06DC2240D7504024FCD6600554EC9E2C5E3F_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_0 = ___2_dst;
+		void* L_1 = L_0.___m_Buffer;
+		int32_t L_2 = ___3_dstIndex;
+		int32_t L_3;
+		L_3 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_4 = ___0_src;
+		void* L_5 = L_4.___m_Buffer;
+		int32_t L_6 = ___1_srcIndex;
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_8 = ___4_length;
+		int32_t L_9;
+		L_9 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_1, ((int32_t)il2cpp_codegen_multiply(L_2, L_3)))), ((void*)il2cpp_codegen_add((intptr_t)L_5, ((int32_t)il2cpp_codegen_multiply(L_6, L_7)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_8, L_9))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33130
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m3C8445765F2437C76F8176DE03BFB5C1DCF9C2B5_gshared (BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___0_src, int32_t ___1_srcIndex, NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_0 = ___0_src;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_3 = ___2_dst;
+		void* L_4 = L_3.___m_Buffer;
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		intptr_t L_7 = V_1;
+		void* L_8;
+		L_8 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_7, NULL);
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33131
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m32857A1C536F5673CA08177E9D64850C5B5C7707_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 ___0_src, int32_t ___1_srcIndex, BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BatchIDU5BU5D_t24AE29CD511A8C8CBDEBA151173F1FD709792963* L_0 = ___2_dst;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		intptr_t L_3 = V_1;
+		void* L_4;
+		L_4 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_3, NULL);
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_7 = ___0_src;
+		void* L_8 = L_7.___m_Buffer;
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33135
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 NativeArray_1_GetSubArray_m8997C869A1D3EF6D80F17531A422B4D39923A0D9_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1;
+		L_1 = UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_2 = ___0_start;
+		int32_t L_3 = ___1_length;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_4;
+		L_4 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m5CD57FB361E6EBF62A47AA548A0FFE1C0B6506AF(((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)L_2)))))), L_3, (int32_t)1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 26));
+		V_0 = L_4;
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_5 = V_0;
+		V_1 = L_5;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 NativeArray_1_GetSubArray_m8997C869A1D3EF6D80F17531A422B4D39923A0D9_AdjustorThunk (RuntimeObject* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5 _returnValue;
+	_returnValue = NativeArray_1_GetSubArray_m8997C869A1D3EF6D80F17531A422B4D39923A0D9(_thisAdjusted, ___0_start, ___1_length, method);
+	return _returnValue;
+}
+// Method Definition Index: 33136
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 NativeArray_1_AsReadOnly_m2AE5AAA2FDC578AE4D9F1F81445D583F64A14A85_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnly__ctor_mB2462277037DD988324F6A0310DB71EA7291BFAF((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 28));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 NativeArray_1_AsReadOnly_m2AE5AAA2FDC578AE4D9F1F81445D583F64A14A85_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	ReadOnly_tA50A396D2FF0ADEFC61F104D9538EFF6D4EF3D06 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnly_m2AE5AAA2FDC578AE4D9F1F81445D583F64A14A85(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33137
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Span_1__ctor_m9FE72D8E9D60D129E0A6FE327E9982DE56C0EB26_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 30));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 _returnValue;
+	_returnValue = NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnlySpan_1__ctor_m23A2EF1FEC9801997E5F5C73EAB52A57692E7ED4_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 32));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5*>(__this + _offset);
+	ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 NativeArray_1_op_Implicit_m74871CE3ECE135BF551BB56C17CA9D65390C7AEE_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___0_source, const RuntimeMethod* method) 
+{
+	Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* L_0 = ___0_source;
+		Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 L_1;
+		L_1 = NativeArray_1_AsSpan_m374679DD536BD2F474625C64BF198BDACB8FDA4E(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 33));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4 L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 NativeArray_1_op_Implicit_mF1D037172E7B545229BA4F70EBCAE360545077E0_gshared (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* ___0_source, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* L_0 = ___0_source;
+		ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 L_1;
+		L_1 = NativeArray_1_AsReadOnlySpan_m5CB14088B66B0DE98183F03B1FDEA2A9502B0B90(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 34));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0 L_2 = V_0;
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33099
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_m5D9AB1CF4D2E70F87BE8C5DA8BB700B0DBAEC960_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	{
+		int32_t L_0 = ___0_length;
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_3 = ___2_options;
+		V_1 = (bool)((((int32_t)((int32_t)((int32_t)L_3&1))) == ((int32_t)1))? 1 : 0);
+		bool L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		void* L_5 = __this->___m_Buffer;
+		int32_t L_6;
+		L_6 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_5, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_6), ((int64_t)L_7))), NULL);
+	}
+
+IL_0037:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_m5D9AB1CF4D2E70F87BE8C5DA8BB700B0DBAEC960_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1__ctor_m5D9AB1CF4D2E70F87BE8C5DA8BB700B0DBAEC960(_thisAdjusted, ___0_length, ___1_allocator, ___2_options, method);
+}
+// Method Definition Index: 33100
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mA8E5992CF1EAF76831BD9DE55A386B15807E3E99_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		int32_t L_0 = ___0_length;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_1 = ___1_label;
+		int32_t L_2 = L_1.___allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_3 = ___1_label;
+		NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A(L_0, L_2, L_3, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		int32_t L_4 = ___2_options;
+		V_0 = (bool)((((int32_t)((int32_t)((int32_t)L_4&1))) == ((int32_t)1))? 1 : 0);
+		bool L_5 = V_0;
+		if (!L_5)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		void* L_6 = __this->___m_Buffer;
+		int32_t L_7;
+		L_7 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		int32_t L_8;
+		L_8 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemClear_m6C4377117084A11A667A567BC2F5E606A632A7C1(L_6, ((int64_t)il2cpp_codegen_multiply(((int64_t)L_7), ((int64_t)L_8))), NULL);
+	}
+
+IL_0034:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_mA8E5992CF1EAF76831BD9DE55A386B15807E3E99_AdjustorThunk (RuntimeObject* __this, int32_t ___0_length, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___1_label, int32_t ___2_options, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1__ctor_mA8E5992CF1EAF76831BD9DE55A386B15807E3E99(_thisAdjusted, ___0_length, ___1_label, ___2_options, method);
+}
+// Method Definition Index: 33101
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mE40C293BFA24EE41B32F2BFF962F72FAA6012F78_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_0 = ___0_array;
+		NullCheck(L_0);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A(((int32_t)(((RuntimeArray*)L_0)->max_length)), L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_3 = ___0_array;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_4 = (*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)__this);
+		NativeArray_1_Copy_m24815A04281FB260621EF4920B96C4CEE13CAB84(L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_mE40C293BFA24EE41B32F2BFF962F72FAA6012F78_AdjustorThunk (RuntimeObject* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1__ctor_mE40C293BFA24EE41B32F2BFF962F72FAA6012F78(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33102
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1__ctor_mFD309BDAFFD264F33C1712261D516A9F805CD09B_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method) 
+{
+	MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		int32_t L_1 = ___1_allocator;
+		il2cpp_codegen_initobj((&V_0), sizeof(MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2));
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_2 = V_0;
+		NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A(L_0, L_1, L_2, __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 0));
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_3 = ___0_array;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_4 = (*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)__this);
+		int32_t L_5;
+		L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_array))->___m_Length);
+		NativeArray_1_Copy_m1DF6686F643A0470EA0A5075AEF3F0648444B9DF(L_3, 0, L_4, 0, L_5, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 8));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1__ctor_mFD309BDAFFD264F33C1712261D516A9F805CD09B_AdjustorThunk (RuntimeObject* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, int32_t ___1_allocator, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1__ctor_mFD309BDAFFD264F33C1712261D516A9F805CD09B(_thisAdjusted, ___0_array, ___1_allocator, method);
+}
+// Method Definition Index: 33103
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Allocate_m0C62AB2C809D9B9049DAA8295BA58FF3ECCA604A_gshared (int32_t ___0_length, int32_t ___1_allocator, MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 ___2_label, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___3_array, const RuntimeMethod* method) 
+{
+	int64_t V_0 = 0;
+	{
+		int32_t L_0;
+		L_0 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_1 = ___0_length;
+		V_0 = ((int64_t)il2cpp_codegen_multiply(((int64_t)L_0), ((int64_t)L_1)));
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* L_2 = ___3_array;
+		il2cpp_codegen_initobj(L_2, sizeof(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6));
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* L_3 = ___3_array;
+		int64_t L_4 = V_0;
+		int32_t L_5;
+		L_5 = UnsafeUtility_AlignOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mF3C94D338538921769D4BE4B37F358E2B7CC6DAC(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 9));
+		int32_t L_6 = ___1_allocator;
+		MemoryLabel_t29CE7AB312D2ED888B444BBE5D452F7132EC9DB2 L_7 = ___2_label;
+		intptr_t L_8 = L_7.___pointer;
+		void* L_9;
+		L_9 = UnsafeUtility_MallocTracked_mCF8513DB864B6942A8ECC1D06E228D4AEE034EF0(L_4, L_5, L_6, 0, L_8, NULL);
+		L_3->___m_Buffer = L_9;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* L_10 = ___3_array;
+		int32_t L_11 = ___0_length;
+		L_10->___m_Length = L_11;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* L_12 = ___3_array;
+		int32_t L_13 = ___1_allocator;
+		L_12->___m_AllocatorLabel = L_13;
+		return;
+	}
+}
+// Method Definition Index: 33104
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_get_Length_m1DF55285F8DA2A1FF8B0AB62BAB8C123B84F585E_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___m_Length;
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		int32_t L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_get_Length_m1DF55285F8DA2A1FF8B0AB62BAB8C123B84F585E_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_LENGTH((_thisAdjusted)->___m_Length);
+	return _returnValue;
+}
+// Method Definition Index: 33105
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C NativeArray_1_get_Item_mFF6C66CB3BF3A8ED53D32656221EC8E86443311D_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C L_2;
+		L_2 = UnsafeUtility_ReadArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mDE41FFE3160D153E47D8D93EF29E4B9C3DB23D20_inline(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 10));
+		V_0 = L_2;
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C NativeArray_1_get_Item_mFF6C66CB3BF3A8ED53D32656221EC8E86443311D_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C _returnValue;
+	_returnValue = IL2CPP_NATIVEARRAY_GET_ITEM(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C, (_thisAdjusted)->___m_Buffer, ___0_index);
+	return _returnValue;
+}
+// Method Definition Index: 33106
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_set_Item_mA84387866A6E1B4ACE67AA8DEFDB40804136F5EF_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___1_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = ___0_index;
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C L_2 = ___1_value;
+		UnsafeUtility_WriteArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m32FE612078445C09645A5FEFCADD35BF1B5497D3_inline(L_0, L_1, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 12));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_set_Item_mA84387866A6E1B4ACE67AA8DEFDB40804136F5EF_AdjustorThunk (RuntimeObject* __this, int32_t ___0_index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___1_value, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	IL2CPP_NATIVEARRAY_SET_ITEM(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C, (_thisAdjusted)->___m_Buffer, ___0_index, (___1_value));
+}
+// Method Definition Index: 33107
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_inline(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33108
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Dispose_mA3D54D1E44E17257DFC13BBDFE600D925406640A_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		goto IL_0077;
+	}
+
+IL_0011:
+	{
+		int32_t L_2 = __this->___m_AllocatorLabel;
+		V_1 = (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_4 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2A0F2085AD146EA87AA0BD98938EE0E35F52E745)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, method);
+	}
+
+IL_002a:
+	{
+		int32_t L_5 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_5) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_7 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, method);
+	}
+
+IL_0047:
+	{
+		int32_t L_8 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_8) > ((int32_t)1))? 1 : 0);
+		bool L_9 = V_3;
+		if (!L_9)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		void* L_10 = __this->___m_Buffer;
+		int32_t L_11 = __this->___m_AllocatorLabel;
+		UnsafeUtility_FreeTracked_mB96B3C035F2CD1517BF8C29218CBD7B710B3279A(L_10, L_11, NULL);
+		__this->___m_AllocatorLabel = (int32_t)0;
+	}
+
+IL_006f:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+	}
+
+IL_0077:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_Dispose_mA3D54D1E44E17257DFC13BBDFE600D925406640A_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1_Dispose_mA3D54D1E44E17257DFC13BBDFE600D925406640A(_thisAdjusted, method);
+}
+// Method Definition Index: 33109
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m6B313008FBE7D1E8456880F9A2DD0FAF8129BFB7_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	bool V_3 = false;
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		bool L_0;
+		L_0 = NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_inline(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 13));
+		V_0 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2 = ___0_inputDeps;
+		V_1 = L_2;
+		goto IL_009e;
+	}
+
+IL_0016:
+	{
+		int32_t L_3 = __this->___m_AllocatorLabel;
+		V_2 = (bool)((((int32_t)((((int32_t)L_3) < ((int32_t)((int32_t)64)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		bool L_4 = V_2;
+		if (!L_4)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_5 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42653914D9D5B29421A466274EC4BBE59B2BC3C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, method);
+	}
+
+IL_0033:
+	{
+		int32_t L_6 = __this->___m_AllocatorLabel;
+		V_3 = (bool)((((int32_t)L_6) > ((int32_t)1))? 1 : 0);
+		bool L_7 = V_3;
+		if (!L_7)
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		il2cpp_codegen_initobj((&V_5), sizeof(NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB));
+		il2cpp_codegen_initobj((&V_6), sizeof(NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229));
+		void* L_8 = __this->___m_Buffer;
+		(&V_6)->___m_Buffer = L_8;
+		int32_t L_9 = __this->___m_AllocatorLabel;
+		(&V_6)->___m_AllocatorLabel = L_9;
+		NativeArrayDispose_t2E2EF752F7DFB28A2F9F74355156A3BF0D420229 L_10 = V_6;
+		(&V_5)->___Data = L_10;
+		NativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB L_11 = V_5;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_12 = ___0_inputDeps;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_13;
+		L_13 = IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D(L_11, L_12, IJobExtensions_Schedule_TisNativeArrayDisposeJob_tC4C226F42B67C01224F186D06868C7BCB828E9FB_mEE31E423140F9522C11C5AD17CFD10207E4F8A1D_RuntimeMethod_var);
+		V_4 = L_13;
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		__this->___m_AllocatorLabel = (int32_t)0;
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_14 = V_4;
+		V_1 = L_14;
+		goto IL_009e;
+	}
+
+IL_0092:
+	{
+		__this->___m_Buffer = (void*)((uintptr_t)0);
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_15 = ___0_inputDeps;
+		V_1 = L_15;
+		goto IL_009e;
+	}
+
+IL_009e:
+	{
+		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_16 = V_1;
+		return L_16;
+	}
+}
+IL2CPP_EXTERN_C  JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 NativeArray_1_Dispose_m6B313008FBE7D1E8456880F9A2DD0FAF8129BFB7_AdjustorThunk (RuntimeObject* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 _returnValue;
+	_returnValue = NativeArray_1_Dispose_m6B313008FBE7D1E8456880F9A2DD0FAF8129BFB7(_thisAdjusted, ___0_inputDeps, method);
+	return _returnValue;
+}
+// Method Definition Index: 33110
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_mB280BE00676AC7061938256BE15F071EA1FA6BEB_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_0 = ___0_array;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_1 = (*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)__this);
+		NativeArray_1_Copy_m24815A04281FB260621EF4920B96C4CEE13CAB84(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 7));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_mB280BE00676AC7061938256BE15F071EA1FA6BEB_AdjustorThunk (RuntimeObject* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1_CopyFrom_mB280BE00676AC7061938256BE15F071EA1FA6BEB(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33111
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyFrom_m9CE7A36D39B4BD7E21871A64A539C886705938DB_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_array;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_1 = (*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)__this);
+		NativeArray_1_Copy_m972AAB1C884C3E9E75569E28E6C04D2ED34F19F8(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 14));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyFrom_m9CE7A36D39B4BD7E21871A64A539C886705938DB_AdjustorThunk (RuntimeObject* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1_CopyFrom_m9CE7A36D39B4BD7E21871A64A539C886705938DB(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33112
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopyTo_m7C2CE7192DF7C11808F0E59E3814C642FF638552_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = (*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)__this);
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_1 = ___0_array;
+		NativeArray_1_Copy_m548042D914E974E7CA957FF7101282FB991C4C61(L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 15));
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void NativeArray_1_CopyTo_m7C2CE7192DF7C11808F0E59E3814C642FF638552_AdjustorThunk (RuntimeObject* __this, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_array, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1_CopyTo_m7C2CE7192DF7C11808F0E59E3814C642FF638552(_thisAdjusted, ___0_array, method);
+}
+// Method Definition Index: 33113
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* NativeArray_1_ToArray_mEC1F0E0F1B19D66C039FE58BEC70693B8CFE33D6_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* V_0 = NULL;
+	BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* V_1 = NULL;
+	{
+		int32_t L_0;
+		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_1 = (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*)(BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4*)SZArrayNew(il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 16), (uint32_t)L_0);
+		V_0 = L_1;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_2 = (*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)__this);
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_3 = V_0;
+		int32_t L_4;
+		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH((__this)->___m_Length);
+		NativeArray_1_Copy_mECD5F888874C3E5DA1D9B72DFD575AD28873DC03(L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_5 = V_0;
+		V_1 = L_5;
+		goto IL_0024;
+	}
+
+IL_0024:
+	{
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* NativeArray_1_ToArray_mEC1F0E0F1B19D66C039FE58BEC70693B8CFE33D6_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* _returnValue;
+	_returnValue = NativeArray_1_ToArray_mEC1F0E0F1B19D66C039FE58BEC70693B8CFE33D6(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33114
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m057BA2EDF328C403363A959B25DBE16392E4A769((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		V_0 = L_0;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE L_1 = V_0;
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C  Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE _returnValue;
+	_returnValue = NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33115
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF18F8C59ADB557B2A812CBCCBC7D859857B85996_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Enumerator__ctor_m057BA2EDF328C403363A959B25DBE16392E4A769((&L_0), __this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 19));
+		Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF18F8C59ADB557B2A812CBCCBC7D859857B85996_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_Generic_IEnumerableU3CTU3E_GetEnumerator_mF18F8C59ADB557B2A812CBCCBC7D859857B85996(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33116
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mE51C75193DA4FBB2EFD70CF2BF5E0CA55245A768_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	RuntimeObject* V_0 = NULL;
+	{
+		Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE L_0;
+		L_0 = NativeArray_1_GetEnumerator_mB6125B210DB6C56F77213FDD8F02E389E53875B9(__this, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 21));
+		Enumerator_tFDF8B313B8714114E69C3E5B70827AAF362E26DE L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data_no_init(InitializedTypeInfo(method->klass)->rgctx_data, 18), &L_1);
+		V_0 = (RuntimeObject*)L_2;
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mE51C75193DA4FBB2EFD70CF2BF5E0CA55245A768_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	RuntimeObject* _returnValue;
+	_returnValue = NativeArray_1_System_Collections_IEnumerable_GetEnumerator_mE51C75193DA4FBB2EFD70CF2BF5E0CA55245A768(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33117
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_other, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t G_B3_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_1 = ___0_other;
+		void* L_2 = L_1.___m_Buffer;
+		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_2))))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		int32_t L_3 = __this->___m_Length;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_4 = ___0_other;
+		int32_t L_5 = L_4.___m_Length;
+		G_B3_0 = ((((int32_t)L_3) == ((int32_t)L_5))? 1 : 0);
+		goto IL_0020;
+	}
+
+IL_001f:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0020:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		bool L_6 = V_0;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021_AdjustorThunk (RuntimeObject* __this, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_other, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021(_thisAdjusted, ___0_other, method);
+	return _returnValue;
+}
+// Method Definition Index: 33118
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_Equals_m7EC89C70E2C12383C39A543253DE9DF1DB595B64_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	bool V_1 = false;
+	int32_t G_B5_0 = 0;
+	{
+		RuntimeObject* L_0 = ___0_obj;
+		V_0 = (bool)((((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		V_1 = (bool)0;
+		goto IL_0027;
+	}
+
+IL_000d:
+	{
+		RuntimeObject* L_2 = ___0_obj;
+		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_2, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		RuntimeObject* L_3 = ___0_obj;
+		bool L_4;
+		L_4 = NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021(__this, ((*(NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*)UnBox(L_3, il2cpp_rgctx_data(InitializedTypeInfo(method->klass)->rgctx_data, 3)))), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		G_B5_0 = ((int32_t)(L_4));
+		goto IL_0024;
+	}
+
+IL_0023:
+	{
+		G_B5_0 = 0;
+	}
+
+IL_0024:
+	{
+		V_1 = (bool)G_B5_0;
+		goto IL_0027;
+	}
+
+IL_0027:
+	{
+		bool L_5 = V_1;
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C  bool NativeArray_1_Equals_m7EC89C70E2C12383C39A543253DE9DF1DB595B64_AdjustorThunk (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	bool _returnValue;
+	_returnValue = NativeArray_1_Equals_m7EC89C70E2C12383C39A543253DE9DF1DB595B64(_thisAdjusted, ___0_obj, method);
+	return _returnValue;
+}
+// Method Definition Index: 33119
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeArray_1_GetHashCode_mFA621939446DAED58E8B2145FFF16877BEB4430D_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		V_0 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(((int32_t)(intptr_t)L_0), ((int32_t)397)))^L_1));
+		goto IL_0019;
+	}
+
+IL_0019:
+	{
+		int32_t L_2 = V_0;
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C  int32_t NativeArray_1_GetHashCode_mFA621939446DAED58E8B2145FFF16877BEB4430D_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	int32_t _returnValue;
+	_returnValue = NativeArray_1_GetHashCode_mFA621939446DAED58E8B2145FFF16877BEB4430D(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33120
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Equality_m4191C75ACCFF76AD4609E0B96943544281F8D512_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_left, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = L_1;
+		goto IL_000c;
+	}
+
+IL_000c:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33121
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeArray_1_op_Inequality_m9C9E7425AE3583952C7F4FBA916040B4E396012E_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_left, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_right, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___1_right;
+		bool L_1;
+		L_1 = NativeArray_1_Equals_m2C734970A4CE6540150490037CE1C08B6941B021((&___0_left), L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 22));
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		goto IL_000f;
+	}
+
+IL_000f:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33122
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m972AAB1C884C3E9E75569E28E6C04D2ED34F19F8_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_src;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33123
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m24815A04281FB260621EF4920B96C4CEE13CAB84_gshared (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_0 = ___0_src;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_1 = ___1_dst;
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_2 = ___0_src;
+		NullCheck(L_2);
+		NativeArray_1_CopySafe_mF869FF2FAAF65EC38681298D46710BFC16354BD3(L_0, 0, L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 24));
+		return;
+	}
+}
+// Method Definition Index: 33124
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m548042D914E974E7CA957FF7101282FB991C4C61_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___1_dst, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_src;
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_1 = ___1_dst;
+		int32_t L_2;
+		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_src))->___m_Length);
+		NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33125
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mFA10FCC3C9899A247A11FBD9B810F3DA8AEDCCCD_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_src;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33126
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_mECD5F888874C3E5DA1D9B72DFD575AD28873DC03_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___1_dst, int32_t ___2_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_src;
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_1 = ___1_dst;
+		int32_t L_2 = ___2_length;
+		NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992(L_0, 0, L_1, 0, L_2, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33127
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m1DF6686F643A0470EA0A5075AEF3F0648444B9DF_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 23));
+		return;
+	}
+}
+// Method Definition Index: 33128
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_Copy_m2D691567773348116F55123E72BCE1DEAB75102A_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___0_src;
+		int32_t L_1 = ___1_srcIndex;
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_2 = ___2_dst;
+		int32_t L_3 = ___3_dstIndex;
+		int32_t L_4 = ___4_length;
+		NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992(L_0, L_1, L_2, L_3, L_4, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 25));
+		return;
+	}
+}
+// Method Definition Index: 33129
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mD0E59C03E7BCC5840E3C97D12166F05182A35BD6_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_0 = ___2_dst;
+		void* L_1 = L_0.___m_Buffer;
+		int32_t L_2 = ___3_dstIndex;
+		int32_t L_3;
+		L_3 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_4 = ___0_src;
+		void* L_5 = L_4.___m_Buffer;
+		int32_t L_6 = ___1_srcIndex;
+		int32_t L_7;
+		L_7 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_8 = ___4_length;
+		int32_t L_9;
+		L_9 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_1, ((int32_t)il2cpp_codegen_multiply(L_2, L_3)))), ((void*)il2cpp_codegen_add((intptr_t)L_5, ((int32_t)il2cpp_codegen_multiply(L_6, L_7)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_8, L_9))), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33130
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_mF869FF2FAAF65EC38681298D46710BFC16354BD3_gshared (BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___0_src, int32_t ___1_srcIndex, NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_0 = ___0_src;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_3 = ___2_dst;
+		void* L_4 = L_3.___m_Buffer;
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		intptr_t L_7 = V_1;
+		void* L_8;
+		L_8 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_7, NULL);
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33131
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeArray_1_CopySafe_m7AE5C055707A8DAF9B351161DE3C18D271C79992_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 ___0_src, int32_t ___1_srcIndex, BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* ___2_dst, int32_t ___3_dstIndex, int32_t ___4_length, const RuntimeMethod* method) 
+{
+	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BatchMaterialIDU5BU5D_t1BB9C44B8702FE3181CA6D28B265734E5FE7ABE4* L_0 = ___2_dst;
+		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
+		L_1 = GCHandle_Alloc_m3BFD398427352FC756FFE078F01A504B681352EC((RuntimeObject*)L_0, (int32_t)3, NULL);
+		V_0 = L_1;
+		intptr_t L_2;
+		L_2 = GCHandle_AddrOfPinnedObject_m9C047E154D6F0FE66BE003AB99F0B67A2CA953A6((&V_0), NULL);
+		V_1 = L_2;
+		intptr_t L_3 = V_1;
+		void* L_4;
+		L_4 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_3, NULL);
+		int32_t L_5 = ___3_dstIndex;
+		int32_t L_6;
+		L_6 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_7 = ___0_src;
+		void* L_8 = L_7.___m_Buffer;
+		int32_t L_9 = ___1_srcIndex;
+		int32_t L_10;
+		L_10 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_11 = ___4_length;
+		int32_t L_12;
+		L_12 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(((void*)il2cpp_codegen_add((intptr_t)L_4, ((int32_t)il2cpp_codegen_multiply(L_5, L_6)))), ((void*)il2cpp_codegen_add((intptr_t)L_8, ((int32_t)il2cpp_codegen_multiply(L_9, L_10)))), ((int64_t)((int32_t)il2cpp_codegen_multiply(L_11, L_12))), NULL);
+		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 33135
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 NativeArray_1_GetSubArray_mAAFCAE95043FA0C2D484830944798CA9663DA2FD_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1;
+		L_1 = UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
+		int32_t L_2 = ___0_start;
+		int32_t L_3 = ___1_length;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_4;
+		L_4 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mBFB234403D303902894FFB4EB54A5E18967E992C(((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)L_2)))))), L_3, (int32_t)1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 26));
+		V_0 = L_4;
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_5 = V_0;
+		V_1 = L_5;
+		goto IL_001e;
+	}
+
+IL_001e:
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 L_6 = V_1;
+		return L_6;
+	}
+}
+IL2CPP_EXTERN_C  NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 NativeArray_1_GetSubArray_mAAFCAE95043FA0C2D484830944798CA9663DA2FD_AdjustorThunk (RuntimeObject* __this, int32_t ___0_start, int32_t ___1_length, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6 _returnValue;
+	_returnValue = NativeArray_1_GetSubArray_mAAFCAE95043FA0C2D484830944798CA9663DA2FD(_thisAdjusted, ___0_start, ___1_length, method);
+	return _returnValue;
+}
+// Method Definition Index: 33136
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 NativeArray_1_AsReadOnly_m75BDCB4A006A1524203A98AE5EAB0950E8C429E7_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnly__ctor_mA5963D85C7E9D7EB5E0E9730BD37485A1675D6EE((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 28));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 NativeArray_1_AsReadOnly_m75BDCB4A006A1524203A98AE5EAB0950E8C429E7_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	ReadOnly_t3F7D706EB6A1EC4ABF1CEC65902722074EDF2DA1 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnly_m75BDCB4A006A1524203A98AE5EAB0950E8C429E7(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33137
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Span_1__ctor_m5920942D03E19FCD04594BB9B2A9C7A2AE3F7072_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 30));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF _returnValue;
+	_returnValue = NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		void* L_0 = __this->___m_Buffer;
+		int32_t L_1 = __this->___m_Length;
+		ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		ReadOnlySpan_1__ctor_m1C14A30AB208DABA8FE2D42B54BAA260A4191F01_inline((&L_2), L_0, L_1, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 32));
+		V_0 = L_2;
+		goto IL_0015;
+	}
+
+IL_0015:
+	{
+		ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 L_3 = V_0;
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C  ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6*>(__this + _offset);
+	ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 _returnValue;
+	_returnValue = NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 33139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF NativeArray_1_op_Implicit_m9B3AEB9E48214A700D1B89BAA478C6177B3A1CC2_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___0_source, const RuntimeMethod* method) 
+{
+	Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* L_0 = ___0_source;
+		Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF L_1;
+		L_1 = NativeArray_1_AsSpan_mB3AEE06E4E1FDF3926A543433B3BD82371777144(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 33));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF L_2 = V_0;
+		return L_2;
+	}
+}
+// Method Definition Index: 33140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 NativeArray_1_op_Implicit_mAE5B076799A2B3A9EB6C9F639C0864534763591C_gshared (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* ___0_source, const RuntimeMethod* method) 
+{
+	ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* L_0 = ___0_source;
+		ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 L_1;
+		L_1 = NativeArray_1_AsReadOnlySpan_mE42BA3C0106FB34BBB99FF273FE38AE05B1293BB(L_0, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 34));
+		V_0 = L_1;
+		goto IL_000a;
+	}
+
+IL_000a:
+	{
+		ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130 L_2 = V_0;
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 53496
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 RewindableAllocator_get_Handle_mF81EDA2102485C46965AAB56347E8F64FE551D9E_inline (RewindableAllocator_tB18F8ADC8F2EE36E1F51FCCCFF0AC093108EF254* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31251,7 +32376,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AllocatorHandle_t3CA09720B1F89F91
 		return L_0;
 	}
 }
-// Method Definition Index: 42973
+// Method Definition Index: 42934
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_ceilpow2_mA00505409975D36AB3D7658687AC3BD5A26F3769_inline (int32_t ___0_x, const RuntimeMethod* method) 
 {
 	{
@@ -31283,7 +32408,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_ceilpow2_mA005054099
 		return ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 }
-// Method Definition Index: 42404
+// Method Definition Index: 42365
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m9083201D37A8ED0157B127B5878D9B7F3A2A40BE_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -31306,7 +32431,7 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 67925
+// Method Definition Index: 67859
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -31373,7 +32498,7 @@ IL_0056:
 		return L_16;
 	}
 }
-// Method Definition Index: 67916
+// Method Definition Index: 67850
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31382,7 +32507,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Index_m7B
 		return L_0;
 	}
 }
-// Method Definition Index: 67917
+// Method Definition Index: 67851
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31391,7 +32516,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SparseIndex_get_Version_m
 		return L_0;
 	}
 }
-// Method Definition Index: 67927
+// Method Definition Index: 67861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	{
@@ -31402,7 +32527,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F
 		return ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 	}
 }
-// Method Definition Index: 67926
+// Method Definition Index: 67860
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC ___0_sparseIndex, const RuntimeMethod* method) 
 {
 	{
@@ -31428,7 +32553,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Free_m9A287946
 		return;
 	}
 }
-// Method Definition Index: 67694
+// Method Definition Index: 67628
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnCancel_mE33DAA011C7B771CB1D2A3766FCF2F1A2C98A128_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -31519,7 +32644,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67701
+// Method Definition Index: 67635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_Complete_m734EE33FAC8939EC5F4DFADDD1BA62B42DE7F1C0_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float* ___0_progress, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -31634,7 +32759,7 @@ IL_0098:
 		return;
 	}
 }
-// Method Definition Index: 68144
+// Method Definition Index: 68078
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015D5EFB3E69A9F26F04* MotionDispatcher_GetUnhandledExceptionHandler_m6040B471623FBA1B3355419491D59F1D35A78988_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -31650,7 +32775,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Action_1_tAFBD759E01ADE1CCF9C2015
 		return L_0;
 	}
 }
-// Method Definition Index: 67696
+// Method Definition Index: 67630
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnLoopComplete_mB1A854F5C0A60169D741C9A215630800251BBDA9_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, int32_t ___0_completedLoops, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -31742,7 +32867,7 @@ IL_0028:
 		return;
 	}
 }
-// Method Definition Index: 67695
+// Method Definition Index: 67629
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionCallbackData_InvokeOnComplete_m3611657B6460894E921EF6347A5F464EA8DB9981_inline (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092* __this, const RuntimeMethod* method) 
 {
 	Exception_t* V_0 = NULL;
@@ -31833,7 +32958,7 @@ IL_0027:
 		return;
 	}
 }
-// Method Definition Index: 67698
+// Method Definition Index: 67632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionData_UpdateSequence_mB453CCC50619334680CF196676A5B52C5B7BBE9B_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, double ___0_time, float* ___1_progress, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -32023,7 +33148,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Double_IsInfinity_mF1F2BB1A8
 		return (bool)((((int64_t)((int64_t)(L_1&((int64_t)(std::numeric_limits<int64_t>::max)())))) == ((int64_t)((int64_t)9218868437227405312LL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 67928
+// Method Definition Index: 67862
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SparseSetCore_Reset_m7B88F0AE3BA9306CCA105631FBE24194A8DA6E19_inline (SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* __this, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -32118,7 +33243,7 @@ IL_0047:
 		return;
 	}
 }
-// Method Definition Index: 35435
+// Method Definition Index: 35419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
@@ -32136,7 +33261,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
-// Method Definition Index: 35434
+// Method Definition Index: 35418
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
 	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
@@ -32162,7 +33287,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventBase_set_propagation_m1
 		return;
 	}
 }
-// Method Definition Index: 35436
+// Method Definition Index: 35420
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -32194,39 +33319,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventBase_set_elementTarget_
 		return;
 	}
 }
-// Method Definition Index: 67759
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_get_HasCurveAllocator_m6B89D3848B4E8DB5DE87B8FCE980B22AFE55F839_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = __this->___U3CHasCurveAllocatorU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67760
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_set_HasCurveAllocator_m4C09862C814FFA1B859C7B161AAD07F84CCE7E26_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, bool ___0_value, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:66>
-		bool L_0 = ___0_value;
-		__this->___U3CHasCurveAllocatorU3Ek__BackingField = L_0;
-		return;
-	}
-}
-// Method Definition Index: 52935
+// Method Definition Index: 52896
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeList_1_get_IsCreated_m78B7C2B2827151A332E74D3019F98073EC9F90E1_gshared_inline (NativeList_1_t0EA735A94E6EBF8FE7F3B79411C98BF692EA2213* __this, const RuntimeMethod* method) 
 {
 	{
 		//<source_info:./Library/PackageCache/com.unity.collections@aea9d3bd5e19/Unity.Collections/NativeList.cs:493>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_0 = __this->___m_ListData;
-		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-}
-// Method Definition Index: 33107
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mED9E373415C2DF369294129F0C57FDC676521786_gshared_inline (NativeArray_1_t1319594EE236701FE431CF2885AEB88373076DA8* __this, const RuntimeMethod* method) 
-{
-	{
-		void* L_0 = __this->___m_Buffer;
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
@@ -32243,30 +33341,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tFFE6CD7FC552BDC1A6D57C9AA
 	}
 }
 // Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 MemoryExtensions_AsSpan_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_m91A204DC7C63D0BECE8F34306CAB95AB8D24AB79_gshared_inline (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___0_array, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	{
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_0 = ___0_array;
-		Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_m1611C5A684767CDE7860763CC9FFD14974BE21C4_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 13530
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 MemoryExtensions_AsSpan_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mE0635462DAD754823E2391543F9E8388FF087BBD_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	{
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_0 = ___0_array;
-		Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0 L_1;
-		memset((&L_1), 0, sizeof(L_1));
-		Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_inline((&L_1), L_0, il2cpp_rgctx_method(method->rgctx_data, 2));
-		return L_1;
-	}
-}
-// Method Definition Index: 13530
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 MemoryExtensions_AsSpan_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mBCE30232D474E79CB7F5C723174D4BC22D93094A_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32278,7 +33352,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C4581091
 		return L_1;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_m425809AFA6AFEE432B34D18DB8A980939D679185_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32348,7 +33422,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399_m5CAE7CB080514AF680BE05E5A41AA69CC00CBF85_gshared_inline (MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32418,147 +33492,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mA1642FCD6159111064A3CD70F82FAE7544BCD31E_gshared_inline (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** L_0 = ___0_array;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_1 = *((MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_4 = (MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5*)(MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** L_5 = ___0_array;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_6 = *((MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisMotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11_mE48E17DF097FE10F96640B818D000718C8E2E5DC(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 67544
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_mA517C8AB12E774A1A5A6134D4F5FDDB49FDA869C_gshared_inline (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	int32_t V_0 = 0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:13>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_0 = ___0_array;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_1 = *((NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)L_0);
-		if (L_1)
-		{
-			goto IL_000d;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:15>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_2 = ___0_array;
-		int32_t L_3 = ___1_minimumCapacity;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_4 = (NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)(NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_3);
-		*((RuntimeObject**)L_2) = (RuntimeObject*)L_4;
-		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_2, (void*)(RuntimeObject*)L_4);
-		return;
-	}
-
-IL_000d:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:19>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_5 = ___0_array;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_6 = *((NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA**)L_5);
-		NullCheck(L_6);
-		V_0 = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		int32_t L_7 = V_0;
-		int32_t L_8 = ___1_minimumCapacity;
-		if ((((int32_t)L_7) < ((int32_t)L_8)))
-		{
-			goto IL_001b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:20>
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:24>
-		int32_t L_9 = V_0;
-		V_0 = ((int32_t)il2cpp_codegen_multiply(L_9, 2));
-	}
-
-IL_001b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:22>
-		int32_t L_10 = V_0;
-		int32_t L_11 = ___1_minimumCapacity;
-		if ((((int32_t)L_10) < ((int32_t)L_11)))
-		{
-			goto IL_0017;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:27>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA** L_12 = ___0_array;
-		int32_t L_13 = V_0;
-		Array_Resize_TisNoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13_m201077888E311E16D471EAAD0D5715591B31572F(L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ArrayHelper.cs:29>
-		return;
-	}
-}
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562_mF0C1CF8B120DC2C668A7AD6721E3AA0395594DA6_gshared_inline (MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32628,7 +33562,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisMotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092_mFF94CE5AABF9AAB14E17414D74B72FB3CBAA5DE4_gshared_inline (MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32698,7 +33632,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 67544
+// Method Definition Index: 67478
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayHelper_EnsureCapacity_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1863A3FB829CFC7293EEB9BFA529189B5569B8A1_gshared_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, int32_t ___1_minimumCapacity, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -32768,1101 +33702,11 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 68071
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_HasConfiguration_m2E86F5BCB905B07E8B0C4CD63E410FEC3A6D805F_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:138>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&1))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 67783
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_CreateDefault_m4AEC9C3852D20B3EB2A2289FE202EBE11D551291_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* ___0_builder, MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___1_bindData, const RuntimeMethod* method) 
-{
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	float V_1 = 0.0f;
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	int32_t V_3 = 0;
-	MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* V_4 = NULL;
-	int32_t V_5 = 0;
-	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_6;
-	memset((&V_6), 0, sizeof(V_6));
-	Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177 V_7;
-	memset((&V_7), 0, sizeof(V_7));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_8;
-	memset((&V_8), 0, sizeof(V_8));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:194>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___1_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		if (L_1)
-		{
-			goto IL_003c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:196>
-		int32_t L_2 = __this->___tail;
-		V_5 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:197>
-		int32_t L_3 = V_5;
-		MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_inline(__this, ((int32_t)il2cpp_codegen_add(L_3, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:198>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_4 = ___0_builder;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_5 = __this->___valuesArray;
-		int32_t L_6 = V_5;
-		NullCheck(L_5);
-		MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_inline(L_4, ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6))), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:199>
-		int32_t L_7 = V_5;
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_8 = ___0_builder;
-		float L_9 = L_8->___Duration;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10;
-		L_10 = MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_inline(__this, L_7, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_10;
-	}
-
-IL_003c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:202>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_11 = ___0_builder;
-		MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_inline(L_11, (&V_0), il2cpp_rgctx_method(method->klass->rgctx_data, 30));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:203>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_12 = ___0_builder;
-		float L_13 = L_12->___Duration;
-		V_1 = L_13;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:204>
-		il2cpp_codegen_initobj((&V_2), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:205>
-		MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* L_14 = ___0_builder;
-		bool L_15;
-		L_15 = MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_inline(L_14, il2cpp_rgctx_method(method->klass->rgctx_data, 35));
-		if (!L_15)
-		{
-			goto IL_0092;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:207>
-		Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* L_16 = (&V_7);
-		il2cpp_codegen_initobj(L_16, sizeof(Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177));
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_17 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&(&V_0)->___Start);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_18 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&(&V_0)->___End);
-		MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9* L_19 = (&V_8);
-		il2cpp_codegen_initobj(L_19, sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_20;
-		L_20 = Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933(L_16, L_17, L_18, (&V_2), L_19, il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		V_6 = L_20;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:208>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___1_bindData;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_inline(L_21, (&V_6), il2cpp_rgctx_method(method->klass->rgctx_data, 42));
-	}
-
-IL_0092:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:211>
-		int32_t L_22 = __this->___tail;
-		V_3 = L_22;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:212>
-		int32_t L_23 = V_3;
-		MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_inline(__this, ((int32_t)il2cpp_codegen_add(L_23, 1)), il2cpp_rgctx_method(method->klass->rgctx_data, 28));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:213>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_24 = __this->___valuesArray;
-		int32_t L_25 = V_3;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 L_26 = V_0;
-		NullCheck(L_24);
-		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11)L_26);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:214>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_27 = __this->___optionsArray;
-		int32_t L_28 = V_3;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_29 = V_2;
-		NullCheck(L_27);
-		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(L_28), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_29);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:215>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_30 = __this->___bindingArray;
-		int32_t L_31 = V_3;
-		NullCheck(L_30);
-		V_4 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:216>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_32 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_33 = ___1_bindData;
-		RuntimeObject* L_34 = L_33->___UpdateAction;
-		L_32->___UpdateAction = L_34;
-		Il2CppCodeGenWriteBarrier((void**)(&L_32->___UpdateAction), (void*)L_34);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_35 = ___1_bindData;
-		RuntimeObject* L_36 = L_35->___State0;
-		if (!L_36)
-		{
-			goto IL_00ec;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:217>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_37 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_38 = ___1_bindData;
-		RuntimeObject* L_39 = L_38->___State0;
-		L_37->___State0 = L_39;
-		Il2CppCodeGenWriteBarrier((void**)(&L_37->___State0), (void*)L_39);
-	}
-
-IL_00ec:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_40 = ___1_bindData;
-		RuntimeObject* L_41 = L_40->___State1;
-		if (!L_41)
-		{
-			goto IL_0101;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:218>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_42 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_43 = ___1_bindData;
-		RuntimeObject* L_44 = L_43->___State1;
-		L_42->___State1 = L_44;
-		Il2CppCodeGenWriteBarrier((void**)(&L_42->___State1), (void*)L_44);
-	}
-
-IL_0101:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_45 = ___1_bindData;
-		RuntimeObject* L_46 = L_45->___State2;
-		if (!L_46)
-		{
-			goto IL_0116;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:219>
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* L_47 = V_4;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_48 = ___1_bindData;
-		RuntimeObject* L_49 = L_48->___State2;
-		L_47->___State2 = L_49;
-		Il2CppCodeGenWriteBarrier((void**)(&L_47->___State2), (void*)L_49);
-	}
-
-IL_0116:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:220>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_50 = __this->___coreArray;
-		int32_t L_51 = V_3;
-		NullCheck(L_50);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_52 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_50)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_51)))->___Parameters);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_53 = ___1_bindData;
-		uint8_t L_54 = L_53->___StateCount;
-		L_52->___BindingMeta = (uint8_t)((int32_t)(uint8_t)((int32_t)(4|(int32_t)L_54)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:222>
-		int32_t L_55 = V_3;
-		float L_56 = V_1;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_57;
-		L_57 = MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_inline(__this, L_55, L_56, il2cpp_rgctx_method(method->klass->rgctx_data, 33));
-		return L_57;
-	}
-}
-// Method Definition Index: 67780
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_EnsureCapacity_mFD517105515D7B19A8F8AE52661436312029D500_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_minimumCapacity, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:163>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_0 = __this->___bindingArray;
-		NullCheck(L_0);
-		int32_t L_1 = ___0_minimumCapacity;
-		if ((((int32_t)((int32_t)(((RuntimeArray*)L_0)->max_length))) >= ((int32_t)L_1)))
-		{
-			goto IL_0012;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:164>
-		int32_t L_2 = ___0_minimumCapacity;
-		MotionStorage_3_GrowStorage_m890D6ADEE194C9381B7096BC1A182C2E91E2FBEA(__this, L_2, il2cpp_rgctx_method(method->klass->rgctx_data, 18));
-	}
-
-IL_0012:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:165>
-		return;
-	}
-}
-// Method Definition Index: 68083
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBuilder_3_ReadValues_m49EFB9447EA0D1DCACED182ED3C9CCEB20E9B252_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* ___0_values, const RuntimeMethod* method) 
-{
-	InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292* V_0 = NULL;
-	InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292* V_1 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:213>
-		bool L_0;
-		L_0 = MotionBuilder_3_get_UsesPooledValues_mD7BBCDA33592B9612F2E493C08287C90ADC1F766_inline(il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 5));
-		if (!L_0)
-		{
-			goto IL_001a;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:215>
-		PooledValues_t9CD7C4B87776FA8E06F54CD8C7EC350B21AB4DD5* L_1 = __this->___pooledValues;
-		int32_t L_2 = __this->___valuesVersion;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_3 = ___0_values;
-		NullCheck(L_1);
-		PooledValues_Read_mBC7A34B869C8D8C6135190CD691B86A4895CAFBF(L_1, L_2, L_3, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 17));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:216>
-		return;
-	}
-
-IL_001a:
-	{
-		InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292* L_4 = (InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292*)(&__this->___inlineValues);
-		V_1 = L_4;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:219>
-		InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292* L_5 = V_1;
-		V_0 = (InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292*)((uintptr_t)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:220>
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_6 = ___0_values;
-		InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292* L_7 = V_0;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 L_8 = (*(MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11*)L_7);
-		*(MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11*)L_6 = L_8;
-		V_1 = (InlineValues_tEAA533A9ABECA0BDF633A885F2EADCA5A3147292*)((uintptr_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:221>
-		return;
-	}
-}
-// Method Definition Index: 67784
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_RegisterDefault_mE7AD4C63C09D8854C3505E410978CED98F15C4AD_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, float ___1_duration, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:229>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_0 = __this->___coreArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:230>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_3 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_2->___State);
-		L_3->___Status = (uint8_t)1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:231>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_4 = L_2;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_5 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_4->___Parameters);
-		L_5->___PlaybackSpeed = (1.0f);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:232>
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_6 = L_4;
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_7 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		float L_8 = ___1_duration;
-		L_7->___Duration = L_8;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:233>
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_9 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&L_6->___Parameters);
-		L_9->___Loops = 1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:234>
-		int32_t L_10 = ___0_index;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_11;
-		L_11 = MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_inline(__this, L_10, il2cpp_rgctx_method(method->klass->rgctx_data, 44));
-		return L_11;
-	}
-}
-// Method Definition Index: 68077
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_ImmediateBind_m5B5673F21CF0BA75A65D0EA430E457721A11EEFA_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:162>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&8))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 67785
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_InvokeBinding_m7BDC4B5DA8B0129B391BC192831F783AAD20B5A6_gshared_inline (MotionBindData_tEC26E82716468225475648374331AC1843C49231* ___0_bindData, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method) 
-{
-	RuntimeObject* V_0 = NULL;
-	uint8_t V_1 = 0x0;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:240>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_0 = ___0_bindData;
-		RuntimeObject* L_1 = L_0->___UpdateAction;
-		V_0 = L_1;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:241>
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_2 = ___0_bindData;
-		uint8_t L_3 = L_2->___StateCount;
-		V_1 = L_3;
-		uint8_t L_4 = V_1;
-		switch (L_4)
-		{
-			case 0:
-			{
-				goto IL_0025;
-			}
-			case 1:
-			{
-				goto IL_0039;
-			}
-			case 2:
-			{
-				goto IL_0053;
-			}
-			case 3:
-			{
-				goto IL_0073;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF** L_5;
-		L_5 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_t84D0CA347FC997E1202ECA3ED828B057841444EF_m4C069123CD119069A3B79ACD3538EFFDD6AA3B99_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 45));
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* L_6 = *((Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF**)L_5);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_7 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_8 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_7);
-		NullCheck(L_6);
-		Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_inline(L_6, L_8, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 48));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:243>
-		return;
-	}
-
-IL_0039:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A** L_9;
-		L_9 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A_m25642B22A58E0C00A075FB5568690FDBC6AF7184_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 49));
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* L_10 = *((Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A**)L_9);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_11 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_12 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_11);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_13 = ___0_bindData;
-		RuntimeObject* L_14 = L_13->___State0;
-		NullCheck(L_10);
-		Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_inline(L_10, L_12, L_14, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 52));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:244>
-		return;
-	}
-
-IL_0053:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471** L_15;
-		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471_m3349236EE14149975C0157AB2F0FDD77A0444548_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 53));
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* L_16 = *((Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471**)L_15);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_17 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_18 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_17);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_19 = ___0_bindData;
-		RuntimeObject* L_20 = L_19->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_21 = ___0_bindData;
-		RuntimeObject* L_22 = L_21->___State1;
-		NullCheck(L_16);
-		Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_inline(L_16, L_18, L_20, L_22, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 56));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:245>
-		return;
-	}
-
-IL_0073:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:246>
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2** L_23;
-		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2_mEEA68CAB124714DFB7E02AF75AEB4E490BB9B279_inline((&V_0), il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 57));
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* L_24 = *((Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2**)L_23);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_25 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_26 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_25);
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_27 = ___0_bindData;
-		RuntimeObject* L_28 = L_27->___State0;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_29 = ___0_bindData;
-		RuntimeObject* L_30 = L_29->___State1;
-		MotionBindData_tEC26E82716468225475648374331AC1843C49231* L_31 = ___0_bindData;
-		RuntimeObject* L_32 = L_31->___State2;
-		NullCheck(L_24);
-		Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_inline(L_24, L_26, L_28, L_30, L_32, il2cpp_rgctx_method(InitializedTypeInfo(method->klass)->rgctx_data, 60));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:248>
-		return;
-	}
-}
-// Method Definition Index: 67788
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 MotionStorage_3_Register_m6113DBE16A577E41F734AD1747F9AD78E91E7419_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, const RuntimeMethod* method) 
-{
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:332>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_2;
-		L_2 = SparseSetCore_Alloc_m999734CBD13AF233BB03B873D596C80C3AB0E250_inline(L_0, L_1, NULL);
-		V_0 = L_2;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:333>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_3 = __this->___sparseIndexLookup;
-		int32_t L_4 = ___0_index;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_5 = V_0;
-		NullCheck(L_3);
-		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_5);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:334>
-		int32_t L_6 = ___0_index;
-		__this->___tail = ((int32_t)il2cpp_codegen_add(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:335>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:336>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:337>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:338>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:339>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:340>
-		il2cpp_codegen_initobj((&V_1), sizeof(MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375));
-		int32_t L_7;
-		L_7 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_0), NULL);
-		(&V_1)->___Index = L_7;
-		int32_t L_8;
-		L_8 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_0), NULL);
-		(&V_1)->___Version = L_8;
-		int32_t L_9;
-		L_9 = MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_inline(__this, il2cpp_rgctx_method(method->klass->rgctx_data, 65));
-		(&V_1)->___StorageId = L_9;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_10 = V_1;
-		return L_10;
-	}
-}
-// Method Definition Index: 33264
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject** UnsafeUtility_As_TisRuntimeObject_TisRuntimeObject_m427D45188F037E6A44060E2DC34BCD470560D8C9_gshared_inline (RuntimeObject** ___0_from, const RuntimeMethod* method) 
-{
-	{
-		RuntimeObject** L_0 = ___0_from;
-		return (RuntimeObject**)(L_0);
-	}
-}
-// Method Definition Index: 12415
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_gshared_inline (Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_obj, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 12417
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_gshared_inline (Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 12419
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_gshared_inline (Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 12421
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_gshared_inline (Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_arg1, RuntimeObject* ___1_arg2, RuntimeObject* ___2_arg3, RuntimeObject* ___3_arg4, const RuntimeMethod* method) 
-{
-	typedef void (*FunctionPointerType) (RuntimeObject*, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3, RuntimeObject*, RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
-	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, ___2_arg3, ___3_arg4, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 68073
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_CancelOnError_mAC5C42CB7A41252D3BCA38764128F727BECF95E3_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:146>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&2))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 68075
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_SkipValuesDuringDelay_mDA1E237A86BE1B322C349FB3805C900FACFB9ACE_gshared_inline (MotionBuilder_3_t5C0EF044786B39E50C4F5BB96DA657F8C8CBF157* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:154>
-		uint8_t L_0 = __this->___flags;
-		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&4))) <= ((uint32_t)0)))? 1 : 0);
-	}
-}
-// Method Definition Index: 67756
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MotionStorage_3_get_Id_m885A3EBB14EDEBADD1911EFA088A6B5851485306_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:63>
-		int32_t L_0 = __this->___U3CIdU3Ek__BackingField;
-		return L_0;
-	}
-}
-// Method Definition Index: 67789
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionStorage_3_RemoveAt_m7BB5E1BC59F9FDCA77B2509DB56FDFD19D28F6B1_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_outputPtr, const RuntimeMethod* method) 
-{
-	uint8_t V_0 = 0x0;
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC V_3;
-	memset((&V_3), 0, sizeof(V_3));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:346>
-		int32_t L_0 = __this->___customEaseCount;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_1 = __this->___coreArray;
-		int32_t L_2 = ___0_denseIndex;
-		NullCheck(L_1);
-		MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC* L_3 = (MotionParameters_t10035140520E621AB2F4681BE05799BE3F754DDC*)(&((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2)))->___Parameters);
-		int32_t L_4 = L_3->___Ease;
-		if ((!(((uint32_t)L_4) == ((uint32_t)((int32_t)31)))))
-		{
-			goto IL_0031;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:348>
-		int32_t L_5 = __this->___customEaseCount;
-		__this->___customEaseCount = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
-	}
-
-IL_0031:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:350>
-		int32_t L_6 = __this->___tail;
-		__this->___tail = ((int32_t)il2cpp_codegen_subtract(L_6, 1));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:353>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		int32_t L_8 = ___0_denseIndex;
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_9 = __this->___coreArray;
-		int32_t L_10 = __this->___tail;
-		NullCheck(L_9);
-		int32_t L_11 = L_10;
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399 L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
-		NullCheck(L_7);
-		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399)L_12);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:354>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_13 = __this->___coreArray;
-		int32_t L_14 = __this->___tail;
-		NullCheck(L_13);
-		il2cpp_codegen_initobj(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14))), sizeof(MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:355>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_15 = __this->___valuesArray;
-		int32_t L_16 = ___0_denseIndex;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_17 = __this->___valuesArray;
-		int32_t L_18 = __this->___tail;
-		NullCheck(L_17);
-		int32_t L_19 = L_18;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 L_20 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_19));
-		NullCheck(L_15);
-		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11)L_20);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:356>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_21 = __this->___valuesArray;
-		int32_t L_22 = __this->___tail;
-		NullCheck(L_21);
-		il2cpp_codegen_initobj(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), sizeof(MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:357>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_23 = __this->___optionsArray;
-		int32_t L_24 = ___0_denseIndex;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_25 = __this->___optionsArray;
-		int32_t L_26 = __this->___tail;
-		NullCheck(L_25);
-		int32_t L_27 = L_26;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
-		NullCheck(L_23);
-		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13)L_28);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:358>
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_29 = __this->___optionsArray;
-		int32_t L_30 = __this->___tail;
-		NullCheck(L_29);
-		il2cpp_codegen_initobj(((L_29)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_30))), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:359>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_31 = __this->___bindingArray;
-		int32_t L_32 = ___0_denseIndex;
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_33 = __this->___bindingArray;
-		int32_t L_34 = __this->___tail;
-		NullCheck(L_33);
-		int32_t L_35 = L_34;
-		MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
-		NullCheck(L_31);
-		(L_31)->SetAt(static_cast<il2cpp_array_size_t>(L_32), (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562)L_36);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:360>
-		MotionBindingU5BU5D_t445EEF8AB89FA1CFEBE389A067C32C71C4AA7C61* L_37 = __this->___bindingArray;
-		int32_t L_38 = __this->___tail;
-		NullCheck(L_37);
-		il2cpp_codegen_initobj(((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_38))), sizeof(MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:361>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_39 = __this->___callbackArray;
-		int32_t L_40 = ___0_denseIndex;
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_41 = __this->___callbackArray;
-		int32_t L_42 = __this->___tail;
-		NullCheck(L_41);
-		int32_t L_43 = L_42;
-		MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092 L_44 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_43));
-		NullCheck(L_39);
-		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(L_40), (MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092)L_44);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:362>
-		MotionCallbackDataU5BU5D_tDE1C9092681E9D400760775A2A6B4A1962B5A8AE* L_45 = __this->___callbackArray;
-		int32_t L_46 = __this->___tail;
-		NullCheck(L_45);
-		il2cpp_codegen_initobj(((L_45)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_46))), sizeof(MotionCallbackData_t90D59AA43CC78967E2FF753B772C4872F822B092));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:363>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___dispatchFlagsArray;
-		int32_t L_48 = __this->___tail;
-		NullCheck(L_47);
-		int32_t L_49 = L_48;
-		uint8_t L_50 = (L_47)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
-		V_0 = L_50;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:364>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___dispatchFlagsArray;
-		int32_t L_52 = ___0_denseIndex;
-		uint8_t L_53 = V_0;
-		NullCheck(L_51);
-		(L_51)->SetAt(static_cast<il2cpp_array_size_t>(L_52), (uint8_t)L_53);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:365>
-		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = __this->___dispatchFlagsArray;
-		int32_t L_55 = __this->___tail;
-		NullCheck(L_54);
-		(L_54)->SetAt(static_cast<il2cpp_array_size_t>(L_55), (uint8_t)0);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:366>
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_56 = ___1_outputPtr;
-		if ((((intptr_t)L_56) == ((intptr_t)((uintptr_t)0))))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		int32_t L_57 = ___0_denseIndex;
-		int32_t L_58 = __this->___tail;
-		if ((((int32_t)L_57) == ((int32_t)L_58)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		uint8_t L_59 = V_0;
-		if (!((int32_t)((int32_t)L_59&4)))
-		{
-			goto IL_01a0;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:368>
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_60 = ___1_outputPtr;
-		int32_t L_61 = ___0_denseIndex;
-		uint32_t L_62 = sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_63 = ___1_outputPtr;
-		int32_t L_64 = __this->___tail;
-		uint32_t L_65 = sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3);
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_66 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)((Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)il2cpp_codegen_add((intptr_t)L_63, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_64), (int32_t)L_65)))));
-		*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)((Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)il2cpp_codegen_add((intptr_t)L_60, ((intptr_t)il2cpp_codegen_multiply(((intptr_t)L_61), (int32_t)L_62)))) = L_66;
-	}
-
-IL_01a0:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:372>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_67 = __this->___sparseIndexLookup;
-		int32_t L_68 = ___0_denseIndex;
-		NullCheck(L_67);
-		int32_t L_69 = L_68;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
-		V_1 = L_70;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:373>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_71 = __this->___sparseIndexLookup;
-		int32_t L_72 = ___0_denseIndex;
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_73 = __this->___sparseIndexLookup;
-		int32_t L_74 = __this->___tail;
-		NullCheck(L_73);
-		int32_t L_75 = L_74;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_76 = (L_73)->GetAt(static_cast<il2cpp_array_size_t>(L_75));
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_77 = L_76;
-		V_3 = L_77;
-		NullCheck(L_71);
-		(L_71)->SetAt(static_cast<il2cpp_array_size_t>(L_72), (SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC)L_77);
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_78 = V_3;
-		V_2 = L_78;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:374>
-		SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* L_79 = __this->___sparseIndexLookup;
-		int32_t L_80 = __this->___tail;
-		NullCheck(L_79);
-		il2cpp_codegen_initobj(((L_79)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_80))), sizeof(SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:377>
-		int32_t L_81;
-		L_81 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_2), NULL);
-		if (!L_81)
-		{
-			goto IL_0206;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:379>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_82 = __this->___sparseSetCore;
-		int32_t L_83;
-		L_83 = SparseIndex_get_Index_m7BD01B8761FC3B8060E009BBB229CEE4061D6712_inline((&V_2), NULL);
-		NullCheck(L_82);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_84;
-		L_84 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_82, L_83, NULL);
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:380>
-		int32_t L_85 = ___0_denseIndex;
-		L_84->___DenseIndex = L_85;
-	}
-
-IL_0206:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:384>
-		int32_t L_86;
-		L_86 = SparseIndex_get_Version_m0485D8AA73020E06308E9D86963AB6F8ADE78D0D_inline((&V_1), NULL);
-		if (!L_86)
-		{
-			goto IL_021b;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:386>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_87 = __this->___sparseSetCore;
-		SparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC L_88 = V_1;
-		NullCheck(L_87);
-		SparseSetCore_Free_m9A287946704E380B12E7752060A66DADFA5361D0_inline(L_87, L_88, NULL);
-	}
-
-IL_021b:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:388>
-		return;
-	}
-}
-// Method Definition Index: 67810
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_denseIndex, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:804>
-		int32_t L_0 = ___0_denseIndex;
-		if ((((int32_t)L_0) < ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_denseIndex;
-		int32_t L_2 = __this->___tail;
-		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)L_2))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67811
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_gshared_inline (int32_t ___0_version, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___1_handle, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:810>
-		int32_t L_0 = ___0_version;
-		if ((((int32_t)L_0) <= ((int32_t)0)))
-		{
-			goto IL_0011;
-		}
-	}
-	{
-		int32_t L_1 = ___0_version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_2 = ___1_handle;
-		int32_t L_3 = L_2.___Version;
-		return (bool)((((int32_t)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0)) == ((int32_t)0))? 1 : 0);
-	}
-
-IL_0011:
-	{
-		return (bool)1;
-	}
-}
-// Method Definition Index: 67802
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 MotionStorage_3_Evaluate_m6967291B3B2DF1229FD9AD33CADF17670BAA7406_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, int32_t ___0_index, double ___1_time, float ___2_progress, const RuntimeMethod* method) 
-{
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* V_0 = NULL;
-	Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177 V_1;
-	memset((&V_1), 0, sizeof(V_1));
-	MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9 V_2;
-	memset((&V_2), 0, sizeof(V_2));
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:703>
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_0 = __this->___valuesArray;
-		int32_t L_1 = ___0_index;
-		NullCheck(L_0);
-		V_0 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:704>
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:705>
-		Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177* L_2 = (&V_1);
-		il2cpp_codegen_initobj(L_2, sizeof(Vector4MotionAdapter_t81F2F48B2BDAD955F10E33A00851A289522C5177));
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_3 = V_0;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_4 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_3->___Start);
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_5 = V_0;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_6 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_5->___End);
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_7 = __this->___optionsArray;
-		int32_t L_8 = ___0_index;
-		NullCheck(L_7);
-		il2cpp_codegen_initobj((&V_2), sizeof(MotionEvaluationContext_t4A402DA7D02926D2DA29C3DC5394B5EC8D1530D9));
-		double L_9 = ___1_time;
-		(&V_2)->___Time = L_9;
-		float L_10 = ___2_progress;
-		(&V_2)->___Progress = L_10;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_11;
-		L_11 = Vector4MotionAdapter_LitMotion_IMotionAdapterU3CUnityEngine_Vector4U2CLitMotion_NoOptionsU3E_Evaluate_m5FC2465D84F86A4883BC16259504B0D3FDFED933(L_2, L_4, L_6, ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8))), (&V_2), il2cpp_rgctx_method(method->klass->rgctx_data, 39));
-		return L_11;
-	}
-}
-// Method Definition Index: 67693
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MotionBinding_UpdateUnsafe_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m621BF75C1DBFC5B3C5F18084FB710AC73B593FC3_gshared_inline (MotionBinding_t76F26A778F99EB8AC6DF3D1BD46FDDC557973562* __this, uint8_t ___0_stateCount, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* ___1_value, const RuntimeMethod* method) 
-{
-	il2cpp_rgctx_method_init(method);
-	Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* G_B4_0 = NULL;
-	Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* G_B3_0 = NULL;
-	Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* G_B7_0 = NULL;
-	Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* G_B6_0 = NULL;
-	Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* G_B10_0 = NULL;
-	Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* G_B9_0 = NULL;
-	Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* G_B13_0 = NULL;
-	Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* G_B12_0 = NULL;
-	{
-		uint8_t L_0 = ___0_stateCount;
-		switch (L_0)
-		{
-			case 0:
-			{
-				goto IL_0017;
-			}
-			case 1:
-			{
-				goto IL_0034;
-			}
-			case 2:
-			{
-				goto IL_0057;
-			}
-			case 3:
-			{
-				goto IL_0080;
-			}
-		}
-	}
-	{
-		return;
-	}
-
-IL_0017:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:131>
-		RuntimeObject** L_1 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF** L_2;
-		L_2 = UnsafeUtility_As_TisRuntimeObject_TisAction_1_t84D0CA347FC997E1202ECA3ED828B057841444EF_m4C069123CD119069A3B79ACD3538EFFDD6AA3B99_inline(L_1, il2cpp_rgctx_method(method->rgctx_data, 0));
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* L_3 = *((Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF**)L_2);
-		Action_1_t84D0CA347FC997E1202ECA3ED828B057841444EF* L_4 = L_3;
-		if (L_4)
-		{
-			G_B4_0 = L_4;
-			goto IL_0028;
-		}
-		G_B3_0 = L_4;
-	}
-	{
-		return;
-	}
-
-IL_0028:
-	{
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_5 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_6 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_5);
-		NullCheck(G_B4_0);
-		Action_1_Invoke_m9293612C0DEA13BB9B5CADE956F799DE325BBD4B_inline(G_B4_0, L_6, il2cpp_rgctx_method(method->rgctx_data, 5));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:132>
-		return;
-	}
-
-IL_0034:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:134>
-		RuntimeObject** L_7 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A** L_8;
-		L_8 = UnsafeUtility_As_TisRuntimeObject_TisAction_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A_m25642B22A58E0C00A075FB5568690FDBC6AF7184_inline(L_7, il2cpp_rgctx_method(method->rgctx_data, 6));
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* L_9 = *((Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A**)L_8);
-		Action_2_t92B2AB6BA5EB56B31342A3DB2FA51AD54C760C2A* L_10 = L_9;
-		if (L_10)
-		{
-			G_B7_0 = L_10;
-			goto IL_0045;
-		}
-		G_B6_0 = L_10;
-	}
-	{
-		return;
-	}
-
-IL_0045:
-	{
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_11 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_12 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_11);
-		RuntimeObject* L_13 = __this->___State0;
-		NullCheck(G_B7_0);
-		Action_2_Invoke_m55FD1B9A4FFE9C6370FCED5DD2AE5D687B6CF9FE_inline(G_B7_0, L_12, L_13, il2cpp_rgctx_method(method->rgctx_data, 9));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:135>
-		return;
-	}
-
-IL_0057:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:137>
-		RuntimeObject** L_14 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471** L_15;
-		L_15 = UnsafeUtility_As_TisRuntimeObject_TisAction_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471_m3349236EE14149975C0157AB2F0FDD77A0444548_inline(L_14, il2cpp_rgctx_method(method->rgctx_data, 10));
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* L_16 = *((Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471**)L_15);
-		Action_3_tE468DE95FA9AEBF8A3A64755560336BD2D920471* L_17 = L_16;
-		if (L_17)
-		{
-			G_B10_0 = L_17;
-			goto IL_0068;
-		}
-		G_B9_0 = L_17;
-	}
-	{
-		return;
-	}
-
-IL_0068:
-	{
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_18 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_19 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_18);
-		RuntimeObject* L_20 = __this->___State0;
-		RuntimeObject* L_21 = __this->___State1;
-		NullCheck(G_B10_0);
-		Action_3_Invoke_mD3E8AC8EB47129CFC17100C132C88CB5DBF468A4_inline(G_B10_0, L_19, L_20, L_21, il2cpp_rgctx_method(method->rgctx_data, 13));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:138>
-		return;
-	}
-
-IL_0080:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:140>
-		RuntimeObject** L_22 = (RuntimeObject**)(&__this->___UpdateAction);
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2** L_23;
-		L_23 = UnsafeUtility_As_TisRuntimeObject_TisAction_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2_mEEA68CAB124714DFB7E02AF75AEB4E490BB9B279_inline(L_22, il2cpp_rgctx_method(method->rgctx_data, 14));
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* L_24 = *((Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2**)L_23);
-		Action_4_tF7FC88E0244C20B315EC265F7E0B03718DEB11B2* L_25 = L_24;
-		if (L_25)
-		{
-			G_B13_0 = L_25;
-			goto IL_0091;
-		}
-		G_B12_0 = L_25;
-	}
-	{
-		return;
-	}
-
-IL_0091:
-	{
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_26 = ___1_value;
-		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_27 = (*(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)L_26);
-		RuntimeObject* L_28 = __this->___State0;
-		RuntimeObject* L_29 = __this->___State1;
-		RuntimeObject* L_30 = __this->___State2;
-		NullCheck(G_B13_0);
-		Action_4_Invoke_m10BDF82A6C66987902BFCC9FF14941B36454356C_inline(G_B13_0, L_27, L_28, L_29, L_30, il2cpp_rgctx_method(method->rgctx_data, 17));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/ManagedMotionData.cs:143>
-		return;
-	}
-}
 // Method Definition Index: 12415
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
-}
-// Method Definition Index: 67808
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Slot_tB6002893C782FCD2D9792AF666F295B90700F710* MotionStorage_3_GetSlotWithVarify_m6DF3CE884EF5CC8F1F28DAE63ED0A3FE79866F8F_gshared_inline (MotionStorage_3_t8F1EAB38104174A02C0A8C0BE012C804002805F3* __this, MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 ___0_handle, bool ___1_checkIsInSequence, const RuntimeMethod* method) 
-{
-	Slot_tB6002893C782FCD2D9792AF666F295B90700F710* V_0 = NULL;
-	MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* V_1 = NULL;
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:764>
-		SparseSetCore_t6E20EEAEE5CB7F7DAC1D3F359413A58BF438327F* L_0 = __this->___sparseSetCore;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_1 = ___0_handle;
-		int32_t L_2 = L_1.___Index;
-		NullCheck(L_0);
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_3;
-		L_3 = SparseSetCore_GetSlotRefUnchecked_mE1AE7761033A09AD4A57D0454325803FC7F88CFD_inline(L_0, L_2, NULL);
-		V_0 = L_3;
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_4 = V_0;
-		int32_t L_5 = L_4->___DenseIndex;
-		bool L_6;
-		L_6 = MotionStorage_3_IsDenseIndexOutOfRange_m0560EEA4014D2367E91EF5FB740347FC97F9D294_inline(__this, L_5, il2cpp_rgctx_method(method->klass->rgctx_data, 69));
-		if (!L_6)
-		{
-			goto IL_0025;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:765>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0025:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:767>
-		MotionDataU5BU5D_t3AE1951E9609652E537F3878F775576831FE115E* L_7 = __this->___coreArray;
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_8 = V_0;
-		int32_t L_9 = L_8->___DenseIndex;
-		NullCheck(L_7);
-		V_1 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)));
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:769>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_10 = V_0;
-		int32_t L_11 = L_10->___Version;
-		MotionHandle_tF5525498887D8DE6166542E3ADEE38A547B84375 L_12 = ___0_handle;
-		il2cpp_codegen_runtime_class_init_inline(il2cpp_rgctx_data(method->klass->rgctx_data, 43));
-		bool L_13;
-		L_13 = MotionStorage_3_IsInvalidVersion_mD533D8B6732AD8F56CEDC7BCBFADCB6E617A39A4_inline(L_11, L_12, il2cpp_rgctx_method(method->klass->rgctx_data, 70));
-		if (L_13)
-		{
-			goto IL_0052;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_14 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_15 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_14->___State);
-		uint8_t L_16 = L_15->___Status;
-		if (L_16)
-		{
-			goto IL_0057;
-		}
-	}
-
-IL_0052:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:771>
-		Error_MotionNotExists_mADC1B81D88E6BEAA6C8AAD7F28014791F98B403C(NULL);
-	}
-
-IL_0057:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:774>
-		bool L_17 = ___1_checkIsInSequence;
-		if (!L_17)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* L_18 = V_1;
-		MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D* L_19 = (MotionState_t92DCDE8373525507DED2EAF6EA7B9AB1F409C46D*)(&L_18->___State);
-		bool L_20 = L_19->___IsInSequence;
-		if (!L_20)
-		{
-			goto IL_006c;
-		}
-	}
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:776>
-		Error_MotionIsInSequence_m043546EF891B183DFC74DC8F7296634959B44FCE(NULL);
-	}
-
-IL_006c:
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/Internal/MotionStorage.cs:779>
-		Slot_tB6002893C782FCD2D9792AF666F295B90700F710* L_21 = V_0;
-		return L_21;
-	}
 }
 // Method Definition Index: 13530
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t3BE5344A9B3DEF695D629D8C4ABC98DA615CB48B MemoryExtensions_AsSpan_TisSparseIndex_tA899DB8C9A9CC9AC749A879719183AA9A6D722BC_mAF9A5AEB9F292ECB12602BC6AA045A81B82C2567_gshared_inline (SparseIndexU5BU5D_t054201DAB7AC2CF3D001CCB50130E561316792DB* ___0_array, const RuntimeMethod* method) 
@@ -33920,54 +33764,6 @@ IL_0034:
 		int32_t L_3 = __this->____length;
 		int32_t L_4;
 		L_4 = il2cpp_unsafe_sizeof<MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m25EF34F9DFF69365E36A41C3A861AB2A05CAF178_gshared_inline (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_tFF1840DBC1B9CB14BB34E90D824F324E4E83CF68 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_tFF1840DBC1B9CB14BB34E90D824F324E4E83CF68 L_0 = __this->____pointer;
-		V_0 = L_0;
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11>();
-		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
-		return;
-	}
-}
-// Method Definition Index: 13818
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1_Clear_m8E7315D48D320DC8E43536F9526B4148C3FC6EF3_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, const RuntimeMethod* method) 
-{
-	ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		goto IL_0034;
-	}
-
-IL_0034:
-	{
-		ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 L_0 = __this->____pointer;
-		V_0 = L_0;
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* L_1;
-		L_1 = IL2CPP_BY_REFERENCE_GET_VALUE(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13, (Il2CppByReference*)(&V_0));
-		uint8_t* L_2;
-		L_2 = il2cpp_unsafe_as_ref<uint8_t>(L_1);
-		int32_t L_3 = __this->____length;
-		int32_t L_4;
-		L_4 = il2cpp_unsafe_sizeof<NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13>();
 		SpanHelpers_ClearWithoutReferences_m65DB2925AE7A5FF88BB3EA1BF90513C9ADF0653D(L_2, (uint64_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_3), ((int64_t)L_4))), NULL);
 		return;
 	}
@@ -34390,13 +34186,433 @@ IL_001f:
 		return;
 	}
 }
+// Method Definition Index: 33263
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mFD918734B0F08F168CDB05A5D50515DFED0806AA_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		uint32_t L_0 = sizeof(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E);
+		return (int32_t)L_0;
+	}
+}
+// Method Definition Index: 33258
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E UnsafeUtility_ReadArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_m54AC3B39A919A4CFAA2AC92FF86573A45CEFB222_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E);
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E L_3 = (*(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))));
+		return L_3;
+	}
+}
+// Method Definition Index: 33260
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisAttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E_mF4F143B147157301EC77F0781222DCC7FB3A8AF9_gshared_inline (void* ___0_destination, int32_t ___1_index, AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E ___2_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E);
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E L_3 = ___2_value;
+		*(AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))) = L_3;
+		return;
+	}
+}
+// Method Definition Index: 33107
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_mA8595B8D6695E9384ABBA20DA713AD9EC55C23DD_gshared_inline (NativeArray_1_t39BA841475121E3F8A81F9BCA6646FD6FD6A32A8* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 13814
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m01AAD111BB5AB6F2C7D299CF56F2F99AA0139BF6_gshared_inline (Span_1_t2C9AA907638CB470B09906158320B84B0A895F8F* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E* L_2;
+		L_2 = il2cpp_unsafe_as_ref<AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E>((uint8_t*)L_1);
+		ByReference_1_t26243582FF89D42B585A7CF3EC7ACAE740843415 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 13723
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mBDE80793F64E70DF80D96CAA5A8A1A8C3D03D44D_gshared_inline (ReadOnlySpan_1_tBA07559B531DF8D3C488A21E738503C11F05E17A* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E* L_2;
+		L_2 = il2cpp_unsafe_as_ref<AttachmentDescriptor_tBAC9B26B50BB0838C5C0CC22BB296F9DFF41276E>((uint8_t*)L_1);
+		ByReference_1_t26243582FF89D42B585A7CF3EC7ACAE740843415 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 33263
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m012D9D895FCD4DFB1B9CD8A5C7DA209064892673_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		uint32_t L_0 = sizeof(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D);
+		return (int32_t)L_0;
+	}
+}
+// Method Definition Index: 33258
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D UnsafeUtility_ReadArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_mAD2E8BB847754DAFE09F5868548BEDDA822A2617_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D);
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D L_3 = (*(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))));
+		return L_3;
+	}
+}
+// Method Definition Index: 33260
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisBatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D_m91B4BE7F47C68D100E0A963FE8AEDB5C491546FA_gshared_inline (void* ___0_destination, int32_t ___1_index, BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D ___2_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D);
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D L_3 = ___2_value;
+		*(BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))) = L_3;
+		return;
+	}
+}
+// Method Definition Index: 33107
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m1B1F4576267E5E2475ADBAE3DB6A8DAF04A5820E_gshared_inline (NativeArray_1_tBEE3484B4ABC271CFAB65039F1439061D5DF806A* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 13814
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_mF21BAD08783861F66A5DC64B2008B831D4E70ECD_gshared_inline (Span_1_t36B7E942A80FDA89A0043D5EDED0559212667428* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D* L_2;
+		L_2 = il2cpp_unsafe_as_ref<BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D>((uint8_t*)L_1);
+		ByReference_1_t6B219462DA620514530122E206E21B814BB5AE56 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 13723
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mF08CD0D591791D31E721C8F03DC3632EC611942E_gshared_inline (ReadOnlySpan_1_tE73282FE39C46EDD2EE2F61A9E3E69BE943784B7* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D* L_2;
+		L_2 = il2cpp_unsafe_as_ref<BatchCullingOutputDrawCommands_t61DD68A8D702A9468AF6D5DDF4529CE7BD5A636D>((uint8_t*)L_1);
+		ByReference_1_t6B219462DA620514530122E206E21B814BB5AE56 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 33263
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_mB2CB6E63B2A9ADC4B397794AEAB1FA144F863E5A_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		uint32_t L_0 = sizeof(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770);
+		return (int32_t)L_0;
+	}
+}
+// Method Definition Index: 33258
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 UnsafeUtility_ReadArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m80C61348EC8F9D4F73F0AAA4A69A028E6D599DCD_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770);
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 L_3 = (*(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))));
+		return L_3;
+	}
+}
+// Method Definition Index: 33260
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisBatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770_m60CD2C2DE2B559F255B8BEA36B0554E698FF9651_gshared_inline (void* ___0_destination, int32_t ___1_index, BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 ___2_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770);
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770 L_3 = ___2_value;
+		*(BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))) = L_3;
+		return;
+	}
+}
+// Method Definition Index: 33107
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m0A65BFFBF4E1C2E0D461018215979D61D1BB198C_gshared_inline (NativeArray_1_t60C2883F9133642CF381234B3DD254605DD4F0A5* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 13814
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m9FE72D8E9D60D129E0A6FE327E9982DE56C0EB26_gshared_inline (Span_1_tB868D1067505FDF0417857AA95EA5D823B53B5A4* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770* L_2;
+		L_2 = il2cpp_unsafe_as_ref<BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770>((uint8_t*)L_1);
+		ByReference_1_tEF24E456D72D33C809936E2CB2A6D54892C8004E L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 13723
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_m23A2EF1FEC9801997E5F5C73EAB52A57692E7ED4_gshared_inline (ReadOnlySpan_1_t3D56DFE8743E7EF0665F38A59DA5B99E0F9425B0* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770* L_2;
+		L_2 = il2cpp_unsafe_as_ref<BatchID_t884E3C204D1F4C18FFD2361FC14A1E64CFBD8770>((uint8_t*)L_1);
+		ByReference_1_tEF24E456D72D33C809936E2CB2A6D54892C8004E L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 33263
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m7FE723659342C3BD3C87CD89FEE7B708CF8EA925_gshared_inline (const RuntimeMethod* method) 
+{
+	{
+		uint32_t L_0 = sizeof(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C);
+		return (int32_t)L_0;
+	}
+}
+// Method Definition Index: 33258
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C UnsafeUtility_ReadArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_mDE41FFE3160D153E47D8D93EF29E4B9C3DB23D20_gshared_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_source;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C);
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C L_3 = (*(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))));
+		return L_3;
+	}
+}
+// Method Definition Index: 33260
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeUtility_WriteArrayElement_TisBatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C_m32FE612078445C09645A5FEFCADD35BF1B5497D3_gshared_inline (void* ___0_destination, int32_t ___1_index, BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C ___2_value, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = ___0_destination;
+		int32_t L_1 = ___1_index;
+		uint32_t L_2 = sizeof(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C);
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C L_3 = ___2_value;
+		*(BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C*)((void*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)((int64_t)il2cpp_codegen_multiply(((int64_t)L_1), ((int64_t)((int32_t)L_2))))))) = L_3;
+		return;
+	}
+}
+// Method Definition Index: 33107
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m883FF4EF74B9A4EC18B51890176C91DD6B7AEC21_gshared_inline (NativeArray_1_tB7D9C79EBF3AEA35F54C11110B41E68AE0A214F6* __this, const RuntimeMethod* method) 
+{
+	{
+		void* L_0 = __this->___m_Buffer;
+		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)((uintptr_t)0)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 13814
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m5920942D03E19FCD04594BB9B2A9C7A2AE3F7072_gshared_inline (Span_1_tB76E894F042295F45DE7894F6C2292C4EA100EBF* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C* L_2;
+		L_2 = il2cpp_unsafe_as_ref<BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C>((uint8_t*)L_1);
+		ByReference_1_t8259D993E2FEA587D7C8768B6C2E9B5F2BC6BAD7 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
+// Method Definition Index: 13723
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_m1C14A30AB208DABA8FE2D42B54BAA260A4191F01_gshared_inline (ReadOnlySpan_1_t92B77B310CC53A58C3C04B20E0B7F18C2EEFB130* __this, void* ___0_pointer, int32_t ___1_length, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0016;
+	}
+
+IL_0016:
+	{
+		int32_t L_0 = ___1_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ThrowHelper_ThrowArgumentOutOfRangeException_mD7D90276EDCDF9394A8EA635923E3B48BB71BD56(NULL);
+	}
+
+IL_001f:
+	{
+		void* L_1 = ___0_pointer;
+		BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C* L_2;
+		L_2 = il2cpp_unsafe_as_ref<BatchMaterialID_tF9E95833BB1C35A6D14D47CF4EC8A6EB7D15D65C>((uint8_t*)L_1);
+		ByReference_1_t8259D993E2FEA587D7C8768B6C2E9B5F2BC6BAD7 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_3), L_2);
+		__this->____pointer = L_3;
+		int32_t L_4 = ___1_length;
+		__this->____length = L_4;
+		return;
+	}
+}
 // Method Definition Index: 12413
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
 {
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 67703
+// Method Definition Index: 67637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MotionData_GetEasedValue_mDE2CC8C13F67B1B2D52651726F564695895E9360_inline (MotionData_tA820A6BD10DEA3326A5D51B503754F003CE7D399* __this, float ___0_value, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
@@ -34444,7 +34660,7 @@ IL_0038:
 		return L_10;
 	}
 }
-// Method Definition Index: 42484
+// Method Definition Index: 42445
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_clamp_m39FE4EA2420B8DF536A1344B16D9E39EF5B7155F_inline (double ___0_valueToClamp, double ___1_lowerBound, double ___2_upperBound, const RuntimeMethod* method) 
 {
 	{
@@ -34515,88 +34731,6 @@ IL_0037:
 	}
 }
 // Method Definition Index: 13812
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m1611C5A684767CDE7860763CC9FFD14974BE21C4_gshared_inline (Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4* __this, MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* ___0_array, const RuntimeMethod* method) 
-{
-	MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_0 = ___0_array;
-		if (L_0)
-		{
-			goto IL_000b;
-		}
-	}
-	{
-		il2cpp_codegen_initobj(__this, sizeof(Span_1_t86812C6CE2EB60D751EF6EFDD1AA8227AA5404F4));
-		return;
-	}
-
-IL_000b:
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11));
-		goto IL_0037;
-	}
-
-IL_0037:
-	{
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_2 = ___0_array;
-		NullCheck((RuntimeArray*)L_2);
-		uint8_t* L_3;
-		L_3 = Array_GetRawSzArrayData_m2F8F5B2A381AEF971F12866D9C0A6C4FBA59F6BB_inline((RuntimeArray*)L_2, NULL);
-		MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11* L_4;
-		L_4 = il2cpp_unsafe_as_ref<MotionValues_1_tD213689A4BBD4CACC6F2E13C4587E132535B7D11>(L_3);
-		ByReference_1_tFF1840DBC1B9CB14BB34E90D824F324E4E83CF68 L_5;
-		memset((&L_5), 0, sizeof(L_5));
-		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_5), L_4);
-		__this->____pointer = L_5;
-		MotionValues_1U5BU5D_tD744AE9A65D8A5CFB5326B8CEBE34A183948F0F5* L_6 = ___0_array;
-		NullCheck(L_6);
-		__this->____length = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		return;
-	}
-}
-// Method Definition Index: 13812
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m15D604AD3B2D588477F939237C6693B31359310A_gshared_inline (Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0* __this, NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* ___0_array, const RuntimeMethod* method) 
-{
-	NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13 V_0;
-	memset((&V_0), 0, sizeof(V_0));
-	{
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_0 = ___0_array;
-		if (L_0)
-		{
-			goto IL_000b;
-		}
-	}
-	{
-		il2cpp_codegen_initobj(__this, sizeof(Span_1_t5C9B6C75C22348B0B371C4AB4CC4540227DAB4F0));
-		return;
-	}
-
-IL_000b:
-	{
-		il2cpp_codegen_initobj((&V_0), sizeof(NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13));
-		goto IL_0037;
-	}
-
-IL_0037:
-	{
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_2 = ___0_array;
-		NullCheck((RuntimeArray*)L_2);
-		uint8_t* L_3;
-		L_3 = Array_GetRawSzArrayData_m2F8F5B2A381AEF971F12866D9C0A6C4FBA59F6BB_inline((RuntimeArray*)L_2, NULL);
-		NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13* L_4;
-		L_4 = il2cpp_unsafe_as_ref<NoOptions_t7F036E20F8ED9230BFEF6EDF7C39EDD013A70C13>(L_3);
-		ByReference_1_tCF197C11C03669BD9AAA480C51E8AD7F35FB6664 L_5;
-		memset((&L_5), 0, sizeof(L_5));
-		il2cpp_codegen_by_reference_constructor((Il2CppByReference*)(&L_5), L_4);
-		__this->____pointer = L_5;
-		NoOptionsU5BU5D_t528093E7FF1CCEF97704C639C4798A22CA2563BA* L_6 = ___0_array;
-		NullCheck(L_6);
-		__this->____length = ((int32_t)(((RuntimeArray*)L_6)->max_length));
-		return;
-	}
-}
-// Method Definition Index: 13812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Span_1__ctor_m513968BDBFF3CFCE89F3F77FE44CAB22CA474EF9_gshared_inline (Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) 
 {
 	uint8_t V_0 = 0x0;
@@ -34634,15 +34768,6 @@ IL_0037:
 		NullCheck(L_6);
 		__this->____length = ((int32_t)(((RuntimeArray*)L_6)->max_length));
 		return;
-	}
-}
-// Method Definition Index: 68080
-IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool MotionBuilder_3_get_UsesPooledValues_mD7BBCDA33592B9612F2E493C08287C90ADC1F766_gshared_inline (const RuntimeMethod* method) 
-{
-	{
-		//<source_info:./Packages/com.annulusgames.lit-motion/Runtime/MotionBuilder.cs:176>
-		uint32_t L_0 = sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3);
-		return (bool)((((int32_t)L_0) > ((int32_t)((int32_t)16)))? 1 : 0);
 	}
 }
 // Method Definition Index: 13812
@@ -34768,7 +34893,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 42400
+// Method Definition Index: 42361
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_min_m29A6A5FB36524D911D13DDB4866FF005C7BF00D5_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
 	{
@@ -34800,7 +34925,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 42418
+// Method Definition Index: 42379
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_max_m8830F8721EFC73BCF991CD497115A103B86BF3BE_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
 	{

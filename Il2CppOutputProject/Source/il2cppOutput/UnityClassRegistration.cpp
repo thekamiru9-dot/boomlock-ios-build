@@ -227,7 +227,6 @@ class SpriteShapeRenderer; template <> void RegisterUnityClass<SpriteShapeRender
 class Terrain; template <> void RegisterUnityClass<Terrain>(const char*);
 class TerrainData; template <> void RegisterUnityClass<TerrainData>(const char*);
 namespace TextRendering { class Font; } template <> void RegisterUnityClass<TextRendering::Font>(const char*);
-namespace TextRenderingPrivate { class TextMesh; } template <> void RegisterUnityClass<TextRenderingPrivate::TextMesh>(const char*);
 class Tilemap; template <> void RegisterUnityClass<Tilemap>(const char*);
 class TilemapRenderer; template <> void RegisterUnityClass<TilemapRenderer>(const char*);
 namespace UI { class Canvas; } template <> void RegisterUnityClass<UI::Canvas>(const char*);
@@ -245,7 +244,7 @@ void RegisterAllClasses()
 {
 void RegisterBuiltinTypes();
 RegisterBuiltinTypes();
-	//Total: 98 non stripped classes
+	//Total: 97 non stripped classes
 	//0. Animator
 	RegisterUnityClass<Animator>("Animation");
 	//1. AnimatorController
@@ -416,31 +415,29 @@ RegisterBuiltinTypes();
 	RegisterUnityClass<TerrainData>("Terrain");
 	//84. Font
 	RegisterUnityClass<TextRendering::Font>("TextRendering");
-	//85. TextMesh
-	RegisterUnityClass<TextRenderingPrivate::TextMesh>("TextRendering");
-	//86. Tilemap
+	//85. Tilemap
 	RegisterUnityClass<Tilemap>("Tilemap");
-	//87. TilemapRenderer
+	//86. TilemapRenderer
 	RegisterUnityClass<TilemapRenderer>("Tilemap");
-	//88. Canvas
+	//87. Canvas
 	RegisterUnityClass<UI::Canvas>("UI");
-	//89. CanvasGroup
+	//88. CanvasGroup
 	RegisterUnityClass<UI::CanvasGroup>("UI");
-	//90. CanvasRenderer
+	//89. CanvasRenderer
 	RegisterUnityClass<UI::CanvasRenderer>("UI");
-	//91. UIRenderer
+	//90. UIRenderer
 	RegisterUnityClass<UIRenderer>("UIElements");
-	//92. UnityConnectSettings
+	//91. UnityConnectSettings
 	RegisterUnityClass<UnityConnectSettings>("UnityConnect");
-	//93. VFXManager
+	//92. VFXManager
 	RegisterUnityClass<VFXManager>("VFX");
-	//94. VFXRenderer
+	//93. VFXRenderer
 	RegisterUnityClass<VFXRenderer>("VFX");
-	//95. VisualEffect
+	//94. VisualEffect
 	RegisterUnityClass<VisualEffect>("VFX");
-	//96. VisualEffectAsset
+	//95. VisualEffectAsset
 	RegisterUnityClass<VisualEffectAsset>("VFX");
-	//97. VisualEffectObject
+	//96. VisualEffectObject
 	RegisterUnityClass<VisualEffectObject>("VFX");
 
 }
